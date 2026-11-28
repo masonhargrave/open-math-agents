@@ -96,7 +96,7 @@ theorem child_available_of_fixed_supplier {P F U : Finset ℕ}
 def childEdge (p q : ℕ) : Prop := q.Prime ∧ 3<q ∧ q ∣ p+1
 
 /-- The full descendant data attached to a genuine candidate stays in its actual
-support. This also covers charged vertices in the fixed prefix. -/
+support. This also covers charged vertices in the fixed selected. -/
 theorem descendant_mem {P : Finset ℕ}
     (closure : ∀ p ∈ P, ∀ q, q.Prime → 3<q → q ∣ p+1 → q∈P)
     {p s : ℕ} (hp : p∈P) (h : Relation.ReflTransGen childEdge p s) : s∈P := by
@@ -199,6 +199,69 @@ theorem support_enumeration_finite
   exact tests K (boundedSets_complete xs _ K (Subset.trans hK listC) entries dsmall)
     i (mem_range.mpr (by omega)) p shape hT hp h3 hi good
 
+/-- A streaming, sorted implementation of bounded-subset checking. No powerset
+is allocated. Once the least remaining factor exceeds the budget, the only
+possible extension by positive factors is empty. -/
+def checkSortedSubsets (test : Finset ℕ → Bool) : List ℕ → ℕ → Finset ℕ → Bool
+  | [], _, selected => test selected
+  | q::xs,b,selected =>
+    if q > b then test selected
+    else checkSortedSubsets test xs b selected &&
+      checkSortedSubsets test xs (b/q) (insert q selected)
+
+theorem checkSortedSubsets_complete (test : Finset ℕ → Bool) (xs : List ℕ)
+    (sorted : xs.Pairwise (·≤·)) (b : ℕ) (A K : Finset ℕ) (sub : K⊆xs.toFinset)
+    (pos : ∀ q∈K,0<q) (bound : (∏ q ∈ K,q) ≤ b)
+    (passed : checkSortedSubsets test xs b A = true) : test (A∪K) = true := by
+  induction xs generalizing b A K with
+  | nil =>
+    have z : K=∅ := by simpa using sub
+    simpa [checkSortedSubsets,z] using passed
+  | cons q xs ih =>
+    have sort := List.pairwise_cons.mp sorted
+    simp only [List.toFinset_cons] at sub
+    simp only [checkSortedSubsets] at passed
+    split at passed
+    · rename_i high
+      have z : K=∅ := by
+        apply eq_empty_iff_forall_notMem.mpr
+        intro v hv
+        have vq : q≤v := by
+          rcases mem_insert.mp (sub hv) with e|rest
+          · exact le_of_eq e.symm
+          · exact sort.1 v (List.mem_toFinset.mp rest)
+        have positive : 0 < ∏ z ∈ K.erase v,z :=
+          prod_pos (fun z hz => pos z (mem_of_mem_erase hz))
+        have splitv := mul_prod_erase K (fun z : ℕ => z) hv
+        have lower := Nat.le_mul_of_pos_right v positive
+        change v * (∏ z ∈ K.erase v,z) = ∏ z ∈ K,z at splitv
+        omega
+      simpa [checkSortedSubsets,z] using passed
+    · obtain ⟨skipped,taken⟩ := Bool.and_eq_true_iff.mp passed
+      by_cases qK : q∈K
+      · let L := K.erase q
+        have subL : L⊆xs.toFinset := by
+          intro z hz
+          exact (mem_insert.mp (sub (mem_of_mem_erase hz))).resolve_left (ne_of_mem_erase hz)
+        have posL (z : ℕ) (hz : z∈L) := pos z (mem_of_mem_erase hz)
+        have splitq : q*(∏ z ∈ L,z) = ∏ z ∈ K,z := mul_prod_erase _ (fun z : ℕ => z) qK
+        have small : (∏ z ∈ L,z) ≤ b/q := by
+          apply (Nat.le_div_iff_mul_le (pos q qK)).mpr
+          rw [Nat.mul_comm,splitq]
+          exact bound
+        have hit := ih sort.2 (b/q) (insert q A) L subL posL small taken
+        have sets : insert q A ∪ L = A∪K := by
+          ext z
+          by_cases eq : z=q
+          · simp [eq,qK]
+          · simp [L,eq]
+        rwa [sets] at hit
+      · have small : K⊆xs.toFinset := by
+          intro z hz
+          exact (mem_insert.mp (sub hz)).resolve_left (fun eq => qK (eq ▸ hz))
+        exact ih sort.2 b A K small pos bound skipped
+
+#print axioms checkSortedSubsets_complete
 #print axioms support_enumeration_finite
 
 #print axioms descendant_sources_agree
