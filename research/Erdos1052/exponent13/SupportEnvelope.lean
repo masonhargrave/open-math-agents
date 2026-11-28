@@ -6,14 +6,14 @@ namespace Erdos1052.Research
 open Finset
 open OMA.ExponentThirteenParent (firstParent uncharged_parent_weight_le)
 
-private def factor (p : ℕ) : ℚ := ((p:ℚ)+1)/p
-private def cont (T : ℕ) (B : ℕ → ℚ) (p : ℕ) : ℚ :=
+def supportFactor (p : ℕ) : ℚ := ((p:ℚ)+1)/p
+def supportContinuation (T : ℕ) (B : ℕ → ℚ) (p : ℕ) : ℚ :=
   if p≤T then B p else (p:ℚ)/(p-1 : ℚ)
 
 private theorem large_factor {p : ℕ} (h : 3 < p) :
-    factor p * ((p:ℚ)/(p-1 : ℚ)) = ((p:ℚ)+1)/(p-1 : ℚ) := by
+    supportFactor p * ((p:ℚ)/(p-1 : ℚ)) = ((p:ℚ)+1)/(p-1 : ℚ) := by
   have hp : (0:ℚ) < p := by exact_mod_cast (by omega : 0<p)
-  unfold factor
+  unfold supportFactor
   field_simp
 
 /-- The local inequality for the two-cutoff parent recurrence. A parent above
@@ -24,7 +24,7 @@ theorem parent_envelope_edge {T c p : ℕ} {B : ℕ → ℚ}
     (small : p≤T → ((p:ℚ)+1)/p * B p ≤ B c)
     (cross : c≤T → T<p →
       ((firstParent T c:ℚ)+1)/((firstParent T c:ℚ)-1) ≤ B c) :
-    factor p * cont T B p ≤ cont T B c := by
+    supportFactor p * supportContinuation T B p ≤ supportContinuation T B c := by
   obtain ⟨k,hk,_,_⟩ := OMA.ExponentThirteenParent.uncharged_parent_parameter cp c3 pp pm edge
   have pk : 0<k := by
     by_contra! hn
@@ -36,13 +36,13 @@ theorem parent_envelope_edge {T c p : ℕ} {B : ℕ → ℚ}
     simpa using Nat.mul_le_mul_right (2*c) pk
   by_cases hp : p≤T
   · have hc : c≤T := by omega
-    simpa [cont,hp,hc,factor] using small hp
+    simpa [supportContinuation,hp,hc,supportFactor] using small hp
   · have ht : T<p := by omega
-    rw [cont,if_neg hp,large_factor p3]
+    rw [supportContinuation,if_neg hp,large_factor p3]
     by_cases hc : c≤T
-    · rw [cont,if_pos hc]
+    · rw [supportContinuation,if_pos hc]
       exact (uncharged_parent_weight_le cp c3 pp ht pm edge).trans (cross hc ht)
-    · rw [cont,if_neg hc]
+    · rw [supportContinuation,if_neg hc]
       have h1 : (1:ℚ)<p := by exact_mod_cast (by omega : 1<p)
       have h2 : (1:ℚ)<c := by exact_mod_cast (by omega : 1<c)
       have grow : 2*(c:ℚ) ≤ p+1 := by exact_mod_cast growth
@@ -54,7 +54,7 @@ supply the same child. An available included child contributes at most its
 continuation, and a terminal contributes its factor times its continuation. -/
 theorem support_envelope {P I free leaves : Finset ℕ} {A B : ℕ → ℚ}
     (childOrLeaf : ∀ p ∈ P \ I, (∃ c∈P, 3<c ∧ c∣p+1) ∨ p∈leaves)
-    (unique : ∀ p∈P \ I, ∀ q∈P \ I, ∀ c, 3<c → c∣p+1 → c∣q+1 → p=q)
+    (unique : ∀ p∈P \ I, ∀ q∈P \ I, ∀ c∈P, 3<c → c∣p+1 → c∣q+1 → p=q)
     (available : ∀ p∈P \ I, ∀ c∈I, 3<c → c∣p+1 → c∈free)
     (edgeBound : ∀ p∈P \ I, ∀ c∈P, 3<c → c∣p+1 → A p*B p ≤ B c)
     (pa : ∀ p∈P \ I, 0≤A p) (cb : ∀ p∈P \ I, 1≤B p)
@@ -84,7 +84,7 @@ theorem support_envelope {P I free leaves : Finset ℕ} {A B : ℕ → ℚ}
     · have same : next p=next q := by
         by_cases pi : next p∈I <;> by_cases qi : next q∈I <;> simpa [slot,ph,qh,pi,qi] using he
       have ep := (spec ph).2
-      exact unique p hp q hq _ ep.1 ep.2 (same ▸ (spec qh).2.2)
+      exact unique p hp q hq _ (spec ph).1 ep.1 ep.2 (same ▸ (spec qh).2.2)
     · by_cases pi : next p∈I <;> simp [slot,ph,qh,pi] at he
     · by_cases qi : next q∈I <;> simp [slot,ph,qh,qi] at he
     · simpa [slot,ph,qh] using he
