@@ -1,0 +1,101 @@
+r=0 cutoff=100000000 possible=247 nodes=11 excluded=True
+r=191 cutoff=100000000 possible=298 nodes=27 excluded=True
+r=257 cutoff=100000000 possible=221 nodes=15 excluded=True
+r=281 cutoff=100000000 possible=207 nodes=72 excluded=False
+r=317 cutoff=100000000 possible=134 nodes=1 excluded=True
+r=383 cutoff=100000000 possible=363 nodes=54 excluded=False
+r=563 cutoff=100000000 possible=199 nodes=9 excluded=True
+r=761 cutoff=100000000 possible=210 nodes=7 excluded=True
+r=1031 cutoff=100000000 possible=173 nodes=17 excluded=True
+r=1523 cutoff=100000000 possible=218 nodes=19 excluded=True
+r=1697 cutoff=100000000 possible=148 nodes=9 excluded=True
+r=2063 cutoff=100000000 possible=173 nodes=11 excluded=True
+r=2531 cutoff=100000000 possible=134 nodes=1 excluded=True
+r=2543 cutoff=100000000 possible=119 nodes=1 excluded=True
+r=3407 cutoff=100000000 possible=160 nodes=1 excluded=True
+r=4127 cutoff=100000000 possible=159 nodes=11 excluded=True
+r=5051 cutoff=100000000 possible=123 nodes=7 excluded=True
+r=5087 cutoff=100000000 possible=128 nodes=1 excluded=True
+r=6143 cutoff=100000000 possible=260 nodes=11 excluded=True
+r=6791 cutoff=100000000 possible=142 nodes=9 excluded=True
+r=9011 cutoff=100000000 possible=158 nodes=9 excluded=True
+r=10103 cutoff=100000000 possible=118 nodes=7 excluded=True
+r=18047 cutoff=100000000 possible=157 nodes=1 excluded=True
+r=20021 cutoff=100000000 possible=77 nodes=1 excluded=True
+r=24251 cutoff=100000000 possible=86 nodes=1 excluded=True
+r=33023 cutoff=100000000 possible=158 nodes=11 excluded=True
+r=40037 cutoff=100000000 possible=79 nodes=1 excluded=True
+r=48767 cutoff=100000000 possible=192 nodes=9 excluded=True
+r=54101 cutoff=100000000 possible=105 nodes=1 excluded=True
+r=54437 cutoff=100000000 possible=68 nodes=1 excluded=True
+r=66047 cutoff=100000000 possible=154 nodes=11 excluded=True
+r=73013 cutoff=100000000 possible=102 nodes=9 excluded=True
+r=80831 cutoff=100000000 possible=117 nodes=7 excluded=True
+r=81023 cutoff=100000000 possible=119 nodes=1 excluded=True
+r=81371 cutoff=100000000 possible=119 nodes=1 excluded=True
+r=81401 cutoff=100000000 possible=116 nodes=1 excluded=True
+r=97007 cutoff=100000000 possible=84 nodes=1 excluded=True
+r=108203 cutoff=100000000 possible=108 nodes=1 excluded=True
+r=109391 cutoff=100000000 possible=65 nodes=1 excluded=True
+r=131063 cutoff=100000000 possible=122 nodes=9 excluded=True
+r=132071 cutoff=100000000 possible=155 nodes=11 excluded=True
+r=144167 cutoff=100000000 possible=158 nodes=9 excluded=True
+r=144383 cutoff=100000000 possible=156 nodes=1 excluded=True
+r=146021 cutoff=100000000 possible=102 nodes=9 excluded=True
+r=146543 cutoff=100000000 possible=100 nodes=1 excluded=True
+r=160781 cutoff=100000000 possible=78 nodes=1 excluded=True
+r=161543 cutoff=100000000 possible=75 nodes=1 excluded=True
+r=180617 cutoff=100000000 possible=62 nodes=1 excluded=True
+r=180623 cutoff=100000000 possible=58 nodes=1 excluded=True
+r=193757 cutoff=100000000 possible=86 nodes=9 excluded=True
+r=195071 cutoff=100000000 possible=186 nodes=9 excluded=True
+r=196583 cutoff=100000000 possible=233 nodes=11 excluded=True
+r=216401 cutoff=100000000 possible=105 nodes=1 excluded=True
+r=218111 cutoff=100000000 possible=141 nodes=1 excluded=True
+r=218783 cutoff=100000000 possible=65 nodes=1 excluded=True
+Remaining at cutoff 100000000: [281, 383]
+r=281 cutoff=100000000000000 possible=8321 nodes=821 excluded=True
+r=383 cutoff=100000000000000 possible=26692 nodes=1264 excluded=False
+Remaining at cutoff 100000000000000: [383]
+Candidate singleton seeds with q <= 100000000000000: 36
+Small root q=61058827 t=1130719 excluded=True nodes=1
+Small root q=3508206523 t=584701087 excluded=True nodes=1
+Small root q=55315033387 t=151133971 excluded=True nodes=3
+Small root q=55446383347 t=9241063891 excluded=True nodes=11
+Small root q=57027418963 t=9504569827 excluded=True nodes=1
+Small root q=184716147787 t=30786024631 excluded=True nodes=1
+Small root q=252824729803 t=42137454967 excluded=True nodes=1
+Small root q=275308345483 t=45884724247 excluded=True nodes=1
+Small root q=1336974451963 t=222829075327 excluded=True nodes=5
+Small root q=1357314129043 t=226219021507 excluded=True nodes=1
+Small root q=1814137082467 t=302356180411 excluded=True nodes=1
+Small root q=2209161020683 t=4781733811 excluded=True nodes=1
+Small root q=3941979550603 t=874829017 excluded=True nodes=1
+Small root q=5309758764763 t=884959794127 excluded=True nodes=1
+Small root q=5309951383123 t=884991897187 excluded=True nodes=1
+Small root q=7874815996843 t=1312469332807 excluded=True nodes=1
+Small root q=8049578340787 t=1341596390131 excluded=True nodes=1
+Small root q=8802968302123 t=1467161383687 excluded=True nodes=1
+Small root q=8825829157603 t=490323842089 excluded=True nodes=1
+Small root q=10771220687587 t=1795203447931 excluded=True nodes=1
+Small root q=15998699220523 t=2666449870087 excluded=True nodes=1
+Small root q=17598194540683 t=419004631921 excluded=True nodes=1
+Small root q=17678057738227 t=2946342956371 excluded=True nodes=11
+Small root q=19449239899003 t=3241539983167 excluded=True nodes=9
+Small root q=21335553784483 t=507989375821 excluded=True nodes=1
+Small root q=32148072913003 t=5358012152167 excluded=True nodes=3
+Small root q=35235471907267 t=5872578651211 excluded=True nodes=1
+Small root q=47454488275867 t=1129868768473 excluded=True nodes=1
+Small root q=47550643062667 t=7925107177111 excluded=True nodes=1
+Small root q=47707995577147 t=7951332596191 excluded=True nodes=1
+Small root q=69846840443707 t=113020777417 excluded=True nodes=7
+Small root q=70452503303803 t=11742083883967 excluded=True nodes=1
+Small root q=70829205838387 t=11804867639731 excluded=True nodes=1
+Small root q=85890210479323 t=14315035079887 excluded=True nodes=3
+Small root q=93919913059003 t=15653318843167 excluded=True nodes=1
+Small root q=94598662733683 t=15766443788947 excluded=True nodes=1
+Large root supplying 47 excluded=True nodes=179
+Large root supplying 53 excluded=True nodes=1
+Large root supplying 71 excluded=True nodes=319
+Large root supplying 383 excluded=True nodes=11
+No admissible odd exponent in the branch lacking both 23 and 31.
