@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "35f6c907119af81fb5f7f10636cbf2d5953db0dc500e585c384290c9ff24de54",
+  "dependencies": {
+    "HighOddRows": "4a7ab035841c2aef294a4d3d76a50fcee63980840da3f9a1c38b00e292894fb2",
+    "TripleOddTrimmed": "eae192bed6115ece6ac958e9f2a601df41c323c507180c33131d68d6d67d14da",
+    "Final2591": "02c4d7fa999c7b7ae99164f904276de4d8567f6d68178fffaeff33161ad50749",
+    "TripleOddLeast14": "09f5120e0d5e674c265888d240627cff513ab31c40b8ffb8b2ab940e0eba4950"
+  },
+  "source_sha256": "9a16bd9cb7736440d5c3853cafa045fa3b2a3509ca445f280701bbf245f25c99",
+  "log_sha256": "21a8d541abbb29db7b5c16c98c3c1d2014d6fadb73cbbd93fecff1978e2d3cf1"
+}

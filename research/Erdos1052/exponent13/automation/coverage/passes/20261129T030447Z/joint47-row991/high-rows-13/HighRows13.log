@@ -1,0 +1,15 @@
+HighRows13.lean:12:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [remainingHighRows, List.mem_cons, List.not_mem_nil, or_false] at hp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.Erdos1052.JointOddWindow.high_case_1_has_remaining_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos1052.JointOddWindow.high_case_2_has_remaining_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Erdos1052.JointOddWindow.odd_joint47_bounded_of_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+real 3.77
+user 2.71
+sys 0.96
