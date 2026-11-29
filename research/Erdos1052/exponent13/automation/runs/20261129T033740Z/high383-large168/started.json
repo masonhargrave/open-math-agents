@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-11-29T03:37:40Z",
+  "owner": "masonhargrave",
+  "target": "EvenSharp383Large168",
+  "scheduler": "dedicated fourth independent compute lane, all three other lanes exclude descendants of 168C03",
+  "source_sha256": "8f24cc2dbe66b59dbd301a2a9a0d3b43ab911ebff5b86f7d8e1b6702d190c83b",
+  "input_commit": "0f524ffdc655f6c11ca34c17899daf7e43cf24df",
+  "canonical_index_git": "e640ab569962b2fcd0952b511193c9b36917d41c",
+  "readiness": "Target missing at 312. Every directly required module has a validated receipt. Source has 196170 bytes. No legacy pass.",
+  "command": "Use the pinned dependency-aware replay.py --target EvenSharp383Large168 --object-audit, record GNU time -v, then canonical checkpoint.py build and reconcile. Count zero until compile and kernel audit both succeed."
+}
