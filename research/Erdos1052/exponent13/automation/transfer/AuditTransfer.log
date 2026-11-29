@@ -1,0 +1,5 @@
+'OMA.PrimePowerTransfer.incoming_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimePowerTransfer.outside_not_dvd_of_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimePowerTransfer.successor_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimePowerTransfer.five_two_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimePowerTransfer.mod17_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
