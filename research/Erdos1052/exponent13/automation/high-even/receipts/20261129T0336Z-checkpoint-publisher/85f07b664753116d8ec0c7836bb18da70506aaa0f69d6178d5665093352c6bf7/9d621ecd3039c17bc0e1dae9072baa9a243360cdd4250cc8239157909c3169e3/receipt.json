@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "9d621ecd3039c17bc0e1dae9072baa9a243360cdd4250cc8239157909c3169e3",
+  "files": [
+    {
+      "bytes": 0,
+      "file": "EvenW383091C03.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2107,
+      "file": "publication-timings.json",
+      "sha256": "8767f24d9beea383d40ebd7fa111be64052f64f8287998f319375e820cbe0000"
+    },
+    {
+      "bytes": 5020,
+      "file": "replay.log",
+      "sha256": "e2c265ae8b71c0673a822d3e6210ea65bd713ea7da9c85f19d54ddee615285bb"
+    }
+  ],
+  "index_sha256": "85f07b664753116d8ec0c7836bb18da70506aaa0f69d6178d5665093352c6bf7",
+  "module_count": 311,
+  "parts": [
+    {
+      "bytes": 1999,
+      "file": "evidence.zip",
+      "sha256": "9d621ecd3039c17bc0e1dae9072baa9a243360cdd4250cc8239157909c3169e3"
+    }
+  ],
+  "run": "20261129T0336Z-checkpoint-publisher",
+  "source_sha256": "91705cf46f7a3e36577a35f07275654fdf0baac4bd72e8fcb00403c81eb9c7a5"
+}
