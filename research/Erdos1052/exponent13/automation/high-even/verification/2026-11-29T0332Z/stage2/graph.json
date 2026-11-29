@@ -1,0 +1,15 @@
+{
+  "manifest_count": 444,
+  "reachable_without_donors": 440,
+  "pending_after_full_pre_donor_pass": [
+    "EvenSharp383Final",
+    "EvenSharp383Large168",
+    "EvenW383168C03",
+    "HighEvenFinal"
+  ],
+  "target_audits": [
+    "ProjectOnly383",
+    "EvenSharp383Final",
+    "HighEvenFinal"
+  ]
+}
