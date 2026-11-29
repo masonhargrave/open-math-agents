@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import subprocess
+import shutil
 import sys
 from urllib.parse import quote
 
@@ -22,13 +23,24 @@ def api(path, data=None, method='POST', allow_missing=False):
     cmd = ['gh','api',path]
     if data is not None:
         cmd += ['--method',method,'--input','-']
-    result = subprocess.run(cmd,input=json.dumps(data) if data is not None else None,
-                            text=True,capture_output=True,timeout=90)
-    if result.returncode:
+    if shutil.which('gh'):
+        result = subprocess.run(cmd,input=json.dumps(data) if data is not None else None,
+                                text=True,capture_output=True,timeout=90)
+        if result.returncode==0:
+            return json.loads(result.stdout)
         if allow_missing and 'HTTP 404' in result.stderr:
             return None
-        raise RuntimeError(result.stderr.strip())
-    return json.loads(result.stdout)
+        error=result.stderr.strip()
+    else:
+        error='GitHub CLI is unavailable'
+    if data is None and path.startswith(API+'/'):
+        public=subprocess.run(['curl','-qfsSL','--retry','2','--max-time','40','https://api.github.com/'+path],
+                              capture_output=True,text=True)
+        if public.returncode==0:
+            return json.loads(public.stdout)
+        if allow_missing and '404' in public.stderr:return None
+        raise RuntimeError(error+'; public GET: '+public.stderr.strip())
+    raise RuntimeError(error)
 
 def key(value):
     p=PurePosixPath(value)
