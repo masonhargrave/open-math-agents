@@ -1,0 +1,106 @@
+{
+  "submitted": false,
+  "standaloneOfficialCandidate": false,
+  "componentBytes": 365962,
+  "stageCount": 348,
+  "blockCount": 978,
+  "nativeChecks": "all 348 stage transfers and all 978 blocks",
+  "stageKernelControls": 26,
+  "depthBlockKernelControls": [
+    [
+      25,
+      0
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      25,
+      238
+    ],
+    [
+      297,
+      0
+    ],
+    [
+      305,
+      0
+    ]
+  ],
+  "slimKernelChecked": [
+    "ExactShape",
+    "RootTable",
+    "SlimSound",
+    "SlimHintWitness",
+    "BoundFromNumbers",
+    "SlimFirst",
+    "ScopedCompactSearch",
+    "ScopedCompactDecode",
+    "ScopedSupportEnumeration",
+    "ScopedBranchTools",
+    "ScopedSupportProduct",
+    "ScopedUnchargedParentCutoff",
+    "ScopedSupportEnvelope",
+    "ScopedStateEnvelope",
+    "ScopedMersenneLeafTail",
+    "ScopedSharpLeafTail",
+    "ScopedSharpNode",
+    "ScopedAdaptiveParent",
+    "ScopedCertifiedParentFloor",
+    "ScopedCompletedRow",
+    "ScopedSharpLocal",
+    "ScopedCompactWeights",
+    "ScopedCompactGraph",
+    "ScopedCompactLocal",
+    "ScopedCompactClassifier",
+    "ScopedFastSupport",
+    "HintWitness",
+    "ActualToSeeds"
+  ],
+  "slimScopes": [
+    "ScopedCompactSearch",
+    "ScopedCompactDecode",
+    "ScopedSupportEnumeration",
+    "ScopedBranchTools",
+    "ScopedSupportProduct",
+    "ScopedUnchargedParentCutoff",
+    "ScopedSupportEnvelope",
+    "ScopedStateEnvelope",
+    "ScopedMersenneLeafTail",
+    "ScopedSharpLeafTail",
+    "ScopedSharpNode",
+    "ScopedAdaptiveParent",
+    "ScopedCertifiedParentFloor",
+    "ScopedCompletedRow",
+    "ScopedSharpLocal",
+    "ScopedCompactWeights",
+    "ScopedCompactGraph",
+    "ScopedCompactLocal",
+    "ScopedCompactClassifier",
+    "ScopedFastSupport",
+    "ScopedAdaptiveStage",
+    "ScopedStagePacket",
+    "ScopedCompactTable",
+    "ScopedCompleteContent",
+    "ScopedCompactMixed",
+    "ScopedCompactHints",
+    "ScopedCompactLinear",
+    "ScopedCompactWords",
+    "ScopedDepthEnvelope",
+    "ScopedDepthClassifier",
+    "ScopedDepthLeaf",
+    "ScopedAllDepth",
+    "ScopedAllDepthSound"
+  ],
+  "officialModule": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H1_R2.H2",
+  "detailedOriginalSHA256": "be06ff433a49feb63ea613e34af6334421219b04efbd36096137a80e97f4eff2",
+  "zipSHA256": "4c9be8e8d1d0bee3c25798e83fd0205da82a7b8b499bc2ef9a3f7a5b334281ab",
+  "bytes": 2966923,
+  "priorFork": "f502be8c9773a550388522430ee347df23dded7f",
+  "restore": "Extract the self-contained ZIP, run python3 REPRODUCE_SLIM.py. Replay the checked original-number-to-finite-claims bridge with python3 build_objects.py --project /absolute/pinned/project ExactShape."
+}
