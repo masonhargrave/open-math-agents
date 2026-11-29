@@ -1,0 +1,1 @@
+'OMA.RegisteredAbsenceJoin.present_of_high_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
