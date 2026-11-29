@@ -1,0 +1,10 @@
+{
+  "earlierSourceBytes": 508025,
+  "projectStaticVerdict": "ok",
+  "officialKernelVerdict": "pending",
+  "beforeKernel": "The single-file proof enters seven finite checks. The exact-source official checker is required for a verdict.",
+  "sourceSHA256": "c00400524211c1c13323e15c844bbabce71974ffd0fdd8fb0f00943bdded34e9",
+  "firstSHA256": "c1bf30a41a15e26e0cc292921833f4e175663663255696660870634c3e676861",
+  "prior": "a382296d548a8631135871f04c5826bcc8d18d18",
+  "sourceBranch": "proof/erdos1052-odd-h2"
+}
