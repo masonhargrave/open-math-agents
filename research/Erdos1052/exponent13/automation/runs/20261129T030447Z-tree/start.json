@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-29T03:04:47Z",
+  "fork_snapshot": "67074352186baebb9ae3c09c863be00e0fe58434",
+  "upstream_snapshot": "040b7e646746148f8381389dc47aea3666447c0c",
+  "bootstrap": [
+    "automation/README.md",
+    "SUBMISSIONS.md",
+    "automation/coverage",
+    "automation/high-even/cache/index.json"
+  ],
+  "agenda": [
+    "Record merged reductions and registered children, opened only under Mason if permission permits",
+    "Archive two immutable research certificates",
+    "Publish full case register, researchers, and fair allocation",
+    "Validate high-even checkpoint and take one disjoint verification task"
+  ],
+  "recovery": "Read README and latest register and snapshots. Check desk, current active workers and exact open proof path before resuming."
+}
