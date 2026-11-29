@@ -45,3 +45,7 @@ Use the supplied manifest (mathlib 0df444a360eaa60ab8c11dca51a86af692955474), le
 Each individual command, toolchain identity, and compiler output are saved in the fresh output directory. The relevant audits permit propext, Classical.choice, and Quot.sound. Output from failed exploratory invocations can be distinguished from the passing source audits by its attempt filename.
 
 The next open step is to build or bound an actual covering forest using uniqueness of simple suppliers, and to use small-root exclusions or exact closure to improve a uniform bound on R or W. In particular, a two-parent merge cannot be treated as an ordinary edge without verifying its odd cofactor.
+
+## Companion finite-simple-prime theorem
+
+The elementary reciprocal product step is a Weierstrass product inequality. The complementary [finite-list theorem by Mason’s odd-prime researcher](https://github.com/masonhargrave/open-math-agents/blob/431acce87a67f2d3b39dd88b095c9f4e5b33bff6/research/Erdos1052/exponent13/automation/coverage/passes/20261129T030447Z/finite-complement/FiniteComplement.lean#L93) reuses MassForest.inverse_identity and works with the exact deficit 1/(p+1). For k simple factors it proves p≤3693k−2 for at least one factor. The forest results instead bound a root using path count, maximum width, or a root count and degree bound, even if the total number of vertices is unbounded.
