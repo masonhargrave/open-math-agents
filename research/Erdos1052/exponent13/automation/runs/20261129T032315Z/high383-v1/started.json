@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-11-29T03:23:15Z",
+  "owner": "masonhargrave",
+  "assignment": "shared high-even 383, V1",
+  "priority_target": "EvenW383091C03",
+  "canonical_index_git": "c28530fd76c9b08339ac53eae933836170c3abfa",
+  "branch_head": "31da6801da0de5f87d71e9a162c8188889e30111",
+  "command": "Use the pinned checkpoint.py restore, source replay.py --target EvenW383091C03 --object-audit, then checkpoint.py build. Preserve immutable snapshot and merge after verifying source and current snapshot receipts.",
+  "status": "started, no new pass counted"
+}
