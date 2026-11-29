@@ -68,9 +68,16 @@ def main():
         wanted.add(n)
     for n in ([a.target] if a.target else modules['targets']):visit(n)
     done=0
-    for name in order:
-        if name not in wanted or name in info['modules']:continue
-        if done and (done>=a.max_modules or time.monotonic()-begin>=a.soft_seconds):break
+    while done<a.max_modules:
+        missing=wanted-set(info['modules'])
+        if not missing or (done and time.monotonic()-begin>=a.soft_seconds):break
+        ready=[n for n in missing if set(modules['modules'][n]['imports']) <= set(info['modules'])]
+        if not ready:raise RuntimeError('No unverified module has verified prerequisites.')
+        # Preserve the full dependency graph. Choose a small ready step instead of
+        # repeatedly timing out while rebuilding the first monolithic ancestor.
+        name=min(ready,key=lambda n:(n!=a.target,
+            not n.startswith(('EvenSharp383','EvenW383')),
+            (project/modules['modules'][n]['source']).stat().st_size,n))
         previous=git_hash(idx.read_bytes())
         command([sys.executable,project/'replay.py','--target',name,'--mathlib-root',mathroot,'--object-audit'],cwd=project)
         command([sys.executable,TOOLS/'checkpoint.py','build',*settings,'--state',project/'replay-state'])
@@ -82,7 +89,15 @@ def main():
             for h in set(updated['blobs'])-set(info['blobs']):
                 f=h+'.bin';shutil.copy2(cache/'blobs'/f,stage/folder/'cache/blobs'/f)
             # The saved snapshot may advance in parallel. Never replace a newer checkpoint.
-            commit,_=publish(stage,'Checkpoint '+folder+' module '+name,expected={index_path:previous})
+            try:
+                commit,_=publish(stage,'Checkpoint '+folder+' module '+name,expected={index_path:previous})
+            except RuntimeError as exc:
+                if not any(word in str(exc) for word in ('changed','Concurrent')):raise
+                from merge_to_fork import reconcile
+                commit,_=reconcile(folder,cache,src,mathroot,lean,work/'merge')
+                print('Merged concurrent proof checkpoints.',flush=True)
+                print('Durably saved '+name+' at '+commit,flush=True)
+                return
         print('Durably saved '+name+' at '+commit,flush=True)
         info=updated;done+=1
     print('Completed and published '+str(done)+' new modules.',flush=True)
