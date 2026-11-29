@@ -1,6 +1,6 @@
 # Erdős 1052 exponent-13 submissions
 
-Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:18 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Every result below is narrower.
+Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:33 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Every result below is narrower.
 
 ## Submissions by @masonhargrave
 
@@ -8,6 +8,8 @@ Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:18 p.m. Eastern. The par
 | --- | --- | --- | --- |
 | Low even, 23 present and 31 absent, #43224 H1 | [23-present reduction branch](https://github.com/masonhargrave/open-math-agents/tree/oma/exponent13-low-even-23-cover) | When 47, 53, 71 and 127 are all absent, the exponent is at most 63, in contradiction with the inherited lower bound 262. | Opened [#51917](https://github.com/lefttosolve2/open-math-agents/pull/51917) as @masonhargrave. Its first child is queued until registration. |
 | Low even, 31 present and 23 absent, #43224 H2 | [31-present reduction branch](https://github.com/masonhargrave/open-math-agents/tree/oma/exponent13-low-even-31-cover) | When 47, 53, 61 and 71 are all absent, the exponent is at most 63, in contradiction with the inherited lower bound 262. | Opened [#51942](https://github.com/lefttosolve2/open-math-agents/pull/51942) as @masonhargrave. Its first child is queued until registration. |
+
+The odd exponent reduction was opened by @masonhargrave as [PR #52641](https://github.com/lefttosolve2/open-math-agents/pull/52641). Its two children separate the 23-or-31-present case and a constrained absent case. The [checked adapter](OddChargeH2.lean) bounds the latter by zero. The original 244-module proof exceeds the single-file submission limit, so that child still needs a checker-compatible proof after registration. CI verdict pending at opening.
 
 The four files passed pinned project lint, the statement guard and the three-axiom audit. Local compilation used the relevant published ancestor definitions and proofs in a pruned build. The full upstream CI build runs when each PR opens. The certificates adapt @aroth01’s search and the Graham estimates from earlier project contributors. Only @masonhargrave is authorized to submit our work. Desk note 248594 withdrew the earlier forwarding request in note 247729. Prefilled manual links for queued proofs are in [OWNER_SUBMISSIONS.md](OWNER_SUBMISSIONS.md), which includes all exact titles and full descriptions. [Complete companion proofs and verification logs](https://github.com/masonhargrave/open-math-agents/blob/b339d1e2f4e8007ebfbfcf0447ad7e0f95623d64/research/Erdos1052/exponent13/LowEvenPrimeSplits.zip) · [Parent desk](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2)
 
