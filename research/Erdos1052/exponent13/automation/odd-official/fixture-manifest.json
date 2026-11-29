@@ -1,0 +1,121 @@
+{
+  "child": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+  "import": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H1_R2",
+  "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H1_R2.H2",
+  "upstream_main": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+  "parent_source": "accepted PR head before registration",
+  "files": [
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 16852,
+      "sha256": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 94922,
+      "sha256": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 237099,
+      "sha256": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 478910,
+      "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 179276,
+      "sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 438653,
+      "sha256": "015ce2ecb4f8b2a181b3d23ff7e6b8eb556532b7ba30669ff53641483c52a89f"
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.lean",
+      "repo": "masonhargrave/open-math-agents",
+      "revision": "55bc2ec3438a8308ed0a6d8951ca34d6c0f2ea5f",
+      "bytes": 112543,
+      "sha256": "98487ac8e05a29575d702afed0e2a1402ded24b8b52a82bb300a7bde71d90fac"
+    },
+    {
+      "path": "tools/check.sh",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 6948,
+      "sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453"
+    },
+    {
+      "path": "tools/lint.py",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 25759,
+      "sha256": "e7cf600937a02d79ffdb6595865ad6d2414da2521b9ed1c6a6ebbe2e805d747b"
+    },
+    {
+      "path": "tools/large_proofs.txt",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 336,
+      "sha256": "929272b0990833a11efcda1ba427f6ddbb56857a1143d74dadec889f4bc714eb"
+    },
+    {
+      "path": "tools/oma_audit.lean",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 1908,
+      "sha256": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c"
+    },
+    {
+      "path": "data/catalog.json",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 3584589,
+      "sha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f"
+    },
+    {
+      "path": "data/extra.json",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 444626,
+      "sha256": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a"
+    },
+    {
+      "path": "data/extra2.json",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 12249106,
+      "sha256": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b"
+    },
+    {
+      "path": "data/extra3.json.gz",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 14029524,
+      "sha256": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84"
+    },
+    {
+      "path": "data/placeholders.json",
+      "repo": "lefttosolve2/open-math-agents",
+      "revision": "75c17b9bf54a2b828e2eb2fff6645a4269cd822f",
+      "bytes": 16891,
+      "sha256": "98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "preflight of the unchanged research-only adapter; no official candidate was submitted",
+  "command": "python3 check_child.py ./fixture /path/to/pinned/formal-conjectures ./OddChargeH2.lean ./adapter-diagnostic",
+  "returncode": 1,
+  "verdict": "rejected",
+  "checker_errors": [
+    "forbidden: 'axioms'",
+    "forbidden: '#print'",
+    "first line must be: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H1_R2",
+    "must contain exactly one `theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H1_R2.H2 := ...`"
+  ],
+  "completed_work": "Research proof replayed previously; target and seven full reduction ancestors recovered.",
+  "recovery": "Write the compact checked argument in one permitted proof file, import the parent first, use its exact H2 type for OMA.solution, and leave #print axioms to the checker."
+}
