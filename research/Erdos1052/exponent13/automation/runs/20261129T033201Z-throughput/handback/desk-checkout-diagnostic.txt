@@ -1,0 +1,1 @@
+The registered exact child is open and the file has no upstream submission. The exact child lease route returned HTTP 404, including the canonical retry. Proceed using the registered owner branch and official PR target, without an invented lease. The separately leased exponent-13 parent has its own handback note.

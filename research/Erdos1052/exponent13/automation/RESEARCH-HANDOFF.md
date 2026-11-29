@@ -1,5 +1,7 @@
 # Start here to continue the exponent-13 proof
 
+The parent has been handed back. See the [completed handback, submitted PR and desk receipts](HANDBACK.md).
+
 Odd H2 is the publication priority. The [complete checker-format candidate](https://github.com/masonhargrave/open-math-agents/blob/0c7b0b0664be691031332b15146c7bc6bb1ad047/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean) is 521,930 bytes and passed static lint. It is on the separate owner submission branch proof/erdos1052-odd-h2. Its first official full local gate started at 11:10 p.m. Eastern on November 28. At this checkpoint Lean was building the registered parent; the assembled file had no full verdict and no upstream PR. See the [immutable input and local gate receipts](odd-official/submission-candidate).
 
 The active desk received interim note **#277981**. The [note and receipt](runs/20261129T033201Z-throughput/desk) and [addendum template for the eventual release](HANDBACK-ADDENDUM.md) preserve the project handback convention. Pending experimental files in coverage/transfers/in-progress currently have no proof status.

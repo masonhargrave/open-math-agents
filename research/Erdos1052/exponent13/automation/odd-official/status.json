@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T04:15:00Z",
+  "last_checked_utc": "2026-11-29T04:30:55Z",
   "parent_pr": 52641,
   "parent_verdict": "accepted",
   "parent_merge_state": "merged",
@@ -9,7 +9,7 @@
   "submit_branch": "proof/erdos1052-odd-h2",
   "target_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean",
   "source_cap_bytes": 524288,
-  "assigned_work": "Finish the official proof and axiom check of this exact candidate. If accepted, use the existing owner fork branch; recheck exact target, changed path, owner, and current upstream state immediately before submission.",
+  "assigned_work": "Monitor the existing owner PR for its official verdict. This assignment has been handed back.",
   "complete_research_proof": "OddExponent13Forces23Or31.tar.xz",
   "research_archive_sha256": "be06ff433a49feb63ea613e34af6334421219b04efbd36096137a80e97f4eff2",
   "research_bound": 0,
@@ -39,6 +39,9 @@
   "candidate_sha256": "c00400524211c1c13323e15c844bbabce71974ffd0fdd8fb0f00943bdded34e9",
   "candidate_commit": "0c7b0b0664be691031332b15146c7bc6bb1ad047",
   "candidate_bytes": 521930,
-  "candidate_status": "Official lint passed; full local official checker started 04:10:32 UTC at its imported-module build stage.",
-  "upstream_pr": null
+  "candidate_status": "Published for checking. Official lint passed. The local official checker returned a dependency-build fault before checking OMA.solution.",
+  "upstream_pr": 61607,
+  "submission": "https://github.com/lefttosolve2/open-math-agents/pull/61607",
+  "upstream_check": "queued",
+  "upstream_run": 46225105209
 }

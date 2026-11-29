@@ -1,5 +1,7 @@
 # Exponent-13 handback · November 28, 2026
 
+Mason handed back the exponent-13 parent. The desk acknowledged addendum **#284410** following **#277981**, then confirmed release for **out_of_time**. [Owner PR #61607](https://github.com/lefttosolve2/open-math-agents/pull/61607) submits the exact odd H2 child; the [upstream check](https://github.com/lefttosolve2/open-math-agents/actions/runs/46225105209) was queued at handback. Official lint passed. The local checker reached its dependency timeout building the registered parent before it could check this file. Automatic research checkouts are paused. The verdict-only notification remains enabled. [Desk, checker and submission receipts](runs/20261129T033201Z-throughput/handback).
+
 The uniform exponent bound is open. Mason is returning the shared research assignment for lack of remaining execution budget. The fork is independently resumable. Begin with the [full research guide](RESEARCH-HANDOFF.md), [45 exact registered declarations](coverage/formal-targets.md), [theorem index with line links](coverage/transfers/LEMMA-INDEX.md), and [45-row transfer audit](coverage/transfers/GAP-45.md). Check the live upstream desk before taking a case, as the assignments recorded earlier in the day are historical.
 
 | Work | What is checked | What to do next |

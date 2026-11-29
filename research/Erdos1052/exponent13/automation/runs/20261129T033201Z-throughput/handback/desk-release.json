@@ -1,0 +1,13 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2",
+  "earlier_note_id": 277981,
+  "note_id": 284410,
+  "note_sha256": "eb3e04398b80dbc373c801de45f32139e7fd70d3734a12032f54f02a30a01dd1",
+  "note_time": "2026-11-29T04:30:05.202571+00:00",
+  "released": true,
+  "reason": "out_of_time",
+  "release_time": "2026-11-29T04:30:08.065342+00:00",
+  "desk_response": {
+    "ok": true
+  }
+}
