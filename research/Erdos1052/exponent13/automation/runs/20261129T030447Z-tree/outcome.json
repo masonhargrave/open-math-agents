@@ -1,0 +1,92 @@
+{
+  "started_utc": "2026-11-29T03:04:47Z",
+  "checkpoint_utc": "2026-11-29T03:16:00Z",
+  "status": "submission_and_verification_checkpoint",
+  "fork_start_commit": "67074352186baebb9ae3c09c863be00e0fe58434",
+  "owner": "masonhargrave",
+  "parent_reductions": [
+    {
+      "pr": 51917,
+      "merged": true,
+      "merged_at": "2026-11-29T02:52:36Z",
+      "official_parent_verdict": "accepted"
+    },
+    {
+      "pr": 51942,
+      "merged": true,
+      "merged_at": "2026-11-29T02:52:58Z",
+      "official_parent_verdict": "accepted"
+    },
+    {
+      "pr": 52641,
+      "merged": true,
+      "merged_at": "2026-11-29T03:09:07Z",
+      "official_parent_verdict": "accepted"
+    }
+  ],
+  "owner_authentication": {
+    "earlier_submission_error": "HTTP 403: Resource not accessible by integration",
+    "startup_action": "Secure owner GitHub CLI authorization",
+    "verification_commands": [
+      "gh auth status --hostname github.com",
+      "gh api user --jq .login"
+    ],
+    "outcome": "Owner identity restored and independently verified. Both low-even child PRs exist on upstream under that identity."
+  },
+  "submitted": [
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1",
+      "pr": 57047,
+      "author": "masonhargrave",
+      "owner_fork": "masonhargrave/open-math-agents",
+      "head": "oma/exponent13-low-even-23-absence-proof",
+      "commit": "b7605828d4e971be6d172f4f7c5b6a00add3e601",
+      "files_changed": 1,
+      "local_verification": "Exact registered OMA.solution guard, merged immediate parent with reduced deeper ancestry; Lean 4.33.1, standard three-axiom audit passed.",
+      "upstream_state": "open",
+      "checker_run": 46219159072,
+      "upstream_checker": "queued",
+      "upstream_verdict": null
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1",
+      "pr": 57045,
+      "author": "masonhargrave",
+      "owner_fork": "masonhargrave/open-math-agents",
+      "head": "oma/exponent13-low-even-31-absence-proof",
+      "commit": "9bbe712f27e9b4ab3e2b5e6641a52afa92e9c85f",
+      "files_changed": 1,
+      "local_verification": "Exact registered OMA.solution guard, merged immediate parent with reduced deeper ancestry; Lean 4.33.1, standard three-axiom audit passed.",
+      "upstream_state": "open",
+      "checker_run": 46219157673,
+      "upstream_checker": "queued",
+      "upstream_verdict": null
+    }
+  ],
+  "odd_h2": {
+    "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+    "registered": true,
+    "upstream_solved": false,
+    "research_proof": "complete in 244-module research form",
+    "single_file": "pending full kernel replay and official checker evidence",
+    "recovery": "Restore automation/odd-official and the fork’s source archives before starting missing work."
+  },
+  "high_even_383": {
+    "total_source_modules": 444,
+    "validated_module_receipts": 310,
+    "overlapping_receipts": 306,
+    "snapshot": "automation/high-even/snapshots/815bbd7508269d6e0d8001c6e4e6ce391927482614096d0e0c0418b3c32c0e44.json",
+    "status": "Verified union of completed modules. Classifier and final theorem remain incomplete.",
+    "conditional_bridge": "Local fresh standard-axiom replay under the three published high-even hypotheses and absence of both primes."
+  },
+  "coverage_register": {
+    "path": "automation/coverage/REGISTER.md",
+    "status": "in preparation at this checkpoint"
+  },
+  "next_actions": [
+    "Check #57045 and #57047 via actual upstream workflow verdict artifacts and merge state; update SUBMISSIONS.md.",
+    "Maintain dedicated work on registered #52641 H2 until the compact proof passes the checker.",
+    "Restore the high-even checkpoint, take only an unclaimed next module, and publish exact new receipts.",
+    "Publish the separately maintained full case register; preserve each research role and outstanding verification obligations."
+  ]
+}
