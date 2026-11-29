@@ -1,5 +1,7 @@
 # Start here to continue the exponent-13 proof
 
+The active desk received interim note **#277981**. The [note and receipt](runs/20261129T033201Z-throughput/desk) and [addendum template for the eventual release](HANDBACK-ADDENDUM.md) preserve the project handback convention. Pending experimental files in coverage/transfers/in-progress currently have no proof status.
+
 Prepared November 28, 2026, Eastern time, during active research. The goal is to bound a=v₂(n) for all unitary perfect n whose only repeated odd prime is 3 and for which v₃(n)=13. The overall bound remains open. Mason retains the active assignments and authority to submit under @masonhargrave.
 
 ## First ten minutes from a new machine
