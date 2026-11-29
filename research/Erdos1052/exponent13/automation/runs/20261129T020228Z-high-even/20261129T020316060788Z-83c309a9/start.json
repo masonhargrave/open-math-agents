@@ -1,0 +1,25 @@
+{
+  "run_id": "20261129T020228Z-high-even",
+  "stage": "restore from fork and check distinct Fermat certificate Extend24G004",
+  "started_utc": "2026-11-29T02:03:16.061162+00:00",
+  "cwd": "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN",
+  "argv": [
+    "python3",
+    "tools/high_even_pass.py",
+    "--work",
+    "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof",
+    "--mathlib-root",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures",
+    "--max-modules",
+    "1",
+    "--target",
+    "Extend24G004"
+  ],
+  "command": "python3 tools/high_even_pass.py --work /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --max-modules 1 --target Extend24G004",
+  "completed_work": [
+    "Public backlog and recovery instructions read; 70 passed high-even classifier outputs observed; three owner-authored reductions accepted"
+  ],
+  "recovery": "Restore high-even/sources.zip and the latest cache in a new directory, check the exact failing command, rerun Extend24G004 and save its canonical checkpoint. If the index changed concurrently, rebase the saved module on the newest verified cache.",
+  "timeout_seconds": 415,
+  "status": "started"
+}
