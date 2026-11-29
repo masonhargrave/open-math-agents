@@ -1,0 +1,21 @@
+{
+  "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.lean",
+  "type": "reduction",
+  "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1",
+  "hypotheses": [
+    "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    n.factorization 3 = 13 \u2192\n    padicValNat 2 n % 16 = 8 \u2192\n    262 \u2264 padicValNat 2 n \u2192\n    (\u2200 d, 1 \u2264 d \u2192 d \u2264 400 \u2192 d \u2209 ({1, 3, 5, 7, 8, 269, 353, 383} : Finset \u2115) \u2192\n      padicValNat 2 n % (2 * d) \u2260 d) \u2192\n    (\u2200 p \u2208 ({5, 7, 11, 13, 17, 19, 43, 103, 257, 617, 398581} : Finset \u2115), p \u2223 n) \u2192\n    23 \u2223 n \u2192 \u00ac 31 \u2223 n \u2192 \u00ac (47 \u2223 n \u2227 53 \u2223 n) \u2192 \u00ac (47 \u2223 n \u2227 71 \u2223 n) \u2192 \u00ac (47 \u2223 n \u2227 127 \u2223 n) \u2192\n    (\u2200 p \u2208 ({47, 53, 71, 127} : Finset \u2115), \u00ac p \u2223 n) \u2192\n    padicValNat 2 n \u2264 A",
+    "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    n.factorization 3 = 13 \u2192\n    padicValNat 2 n % 16 = 8 \u2192\n    262 \u2264 padicValNat 2 n \u2192\n    (\u2200 d, 1 \u2264 d \u2192 d \u2264 400 \u2192 d \u2209 ({1, 3, 5, 7, 8, 269, 353, 383} : Finset \u2115) \u2192\n      padicValNat 2 n % (2 * d) \u2260 d) \u2192\n    (\u2200 p \u2208 ({5, 7, 11, 13, 17, 19, 43, 103, 257, 617, 398581} : Finset \u2115), p \u2223 n) \u2192\n    23 \u2223 n \u2192 \u00ac 31 \u2223 n \u2192 \u00ac (47 \u2223 n \u2227 53 \u2223 n) \u2192 \u00ac (47 \u2223 n \u2227 71 \u2223 n) \u2192 \u00ac (47 \u2223 n \u2227 127 \u2223 n) \u2192\n    (\u2203 p \u2208 ({47, 53, 71, 127} : Finset \u2115), p \u2223 n) \u2192\n    padicValNat 2 n \u2264 A"
+  ],
+  "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R2_H1_R1",
+  "ok": true,
+  "kind": "open",
+  "polarity": "proof",
+  "theorem": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R2_H1_R1.main",
+  "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R2",
+  "errors": [],
+  "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R2.H1",
+  "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R2_H1_R1.main' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+}
