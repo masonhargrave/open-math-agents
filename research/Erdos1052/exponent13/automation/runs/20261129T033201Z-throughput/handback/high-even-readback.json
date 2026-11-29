@@ -1,0 +1,36 @@
+{
+  "release_commit": "28f9cf72ec247e40e60778bb16174a5a68676a62",
+  "released": "2026-11-29T04:30:23.911562+00:00",
+  "source_git_blob": "275cf6169d767db238017a52a3068948313af2fc",
+  "canonical_commit": "5fe1573c49ef927b13e7a7e083fe2362a099f2a6",
+  "canonical_count": 439,
+  "canonical_index_sha256": "b36d8fbb768d317fdfbee631c811fc08c856ffaf8e3af93a8b6389a2b74576c6",
+  "source_family": "2093d75b6ba55cb1ec1341600f76beb2f5eda64364a8d9b8bf607b23eb18978b",
+  "same_rows": {
+    "same_v1_rows": true,
+    "same_donor_rows": true
+  },
+  "local_committed": "98d95486e4aa401c84e4ea48b1697b65f28004b1",
+  "local_sealed_index_sha256": "8bb1c64848bc96a4cc928818b2a6d3c5b21ae2a9ca01c265d12a5f79efb7cdbb",
+  "local_count": 437,
+  "receipt": "high-even/receipts/ht-20261129T0332Z/8bb1c64848bc96a4cc928818b2a6d3c5b21ae2a9ca01c265d12a5f79efb7cdbb/6f9dc54bf2e39ba841c98e90ee7d96c59fa11cbceab931d584b36922ba371254/receipt.json",
+  "remaining": [
+    "EvenSharp383Final",
+    "EvenSharp383Group45",
+    "EvenSharp383Large099",
+    "EvenSharp383Large100",
+    "HighEvenFinal"
+  ],
+  "immediately_ready": [
+    "EvenSharp383Group45",
+    "EvenSharp383Large099",
+    "EvenSharp383Large100"
+  ],
+  "official_targets": [
+    "ProjectOnly383",
+    "EvenSharp383Final",
+    "HighEvenFinal"
+  ],
+  "recovery": "python3 tools/high_even_pass.py --branch high-even --work /tmp/new-383-pass --run-id UNIQUE_FRESH_ID --jobs 1 --max-modules 5 --soft-seconds 7200",
+  "status": "Research released. No remaining kernels run in this handback."
+}
