@@ -122,6 +122,7 @@ def main():
     parser.add_argument('--interval',type=int,default=10)
     parser.add_argument('--watch-seconds',type=int,default=7200)
     parser.add_argument('--max-batch',type=int,default=12)
+    parser.add_argument('--seed-cache',type=Path,action='append',default=[],help='Optional read-only compatible cache to seed the publication mirror')
     parser.add_argument('--producer-done',type=Path,help='Marker created after producer exit and final outbox write')
     parser.add_argument('--max-final-retries',type=int,default=3)
     a=parser.parse_args()
@@ -134,6 +135,11 @@ def main():
     import checkpoint
     a.ck=checkpoint
     a.journal.mkdir(parents=True,exist_ok=True)
+    # The publisher reads this local journal marker afresh for every isolated batch.
+    mirror_config=a.journal/'publication-cache.json'
+    if not mirror_config.exists() or a.seed_cache:
+        checkpoint.atomic(mirror_config,canonical({'mirror':str(a.journal/'immutable-mirror'),
+                                                   'seeds':[str(p.resolve()) for p in a.seed_cache]}))
     lock=(a.journal/'lock').open('a')
     fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
     baseline=a.baseline.read_bytes()

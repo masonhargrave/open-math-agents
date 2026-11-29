@@ -197,12 +197,17 @@ def publish(a,fs,ck,official_merge):
             if current_raw == raw_index or same_record(idx,current):
                 final = base
                 break
+            changes={INDEX:raw_index}
             if not same_record(current,idx):
-                # Reuse the official payload-verified, canonical-output-preserving union.
-                final,_ = official_merge(FAMILY,frozen,a.source,a.mathlib_root,a.lean,tmp/'merge')
-                break
+                import warm_reconcile
+                config=warm_reconcile.configuration(a)
+                if config is None:
+                    final,_ = official_merge(FAMILY,frozen,a.source,a.mathlib_root,a.lean,tmp/'merge')
+                    break
+                combined=warm_reconcile.union(a,fs,ck,sys.modules[__name__],base,current_raw,frozen,config)
+                changes={INDEX:combined,FAMILY+'/snapshots/'+sha256(combined)+'.json':combined}
             try:
-                final = commit_files(fs,base,{INDEX:raw_index},'Advance high-even verified batch '+a.run_id)
+                final = commit_files(fs,base,changes,'Advance high-even verified batch '+a.run_id)
                 break
             except RuntimeError as e:
                 if not retryable(e):
@@ -224,6 +229,8 @@ def main():
     for name in ('cache','source','mathlib-root','lean','evidence','work'):
         p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--run-id',required=True)
+    p.add_argument('--publication-cache',type=Path,help='Persistent, content-verified immutable pack mirror')
+    p.add_argument('--seed-cache',type=Path,action='append',default=[],help='Optional local cache to seed missing mirror packs')
     p.add_argument('--tools',type=Path,help='Directory containing the pinned automation Python tools')
     a=p.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,127}',a.run_id):
