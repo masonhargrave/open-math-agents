@@ -1,5 +1,7 @@
 # Lemmas you can use
 
+For a complete residual finite set satisfying an exact integer balance, [small_of_balance](integer-gap/TailGap.lean#L38) derives the least-factor bound from an integer comparison. [transfer_margin](integer-gap/TailGap.lean#L45) propagates that comparison from a single cutoff. [Replay instructions and evidence](integer-gap/REPLAY.md). On the broad absence case, see [the checked zero-witness adapter](https://github.com/masonhargrave/open-math-agents/blob/dad3c3c1a52d414927925022f2ca6a42d1570562/research/Erdos1052/exponent13/automation/r3/interfaces/v1/RegisteredBoundary.lean) and [the original import diagnostic](https://github.com/masonhargrave/open-math-agents/blob/dad3c3c1a52d414927925022f2ca6a42d1570562/research/Erdos1052/exponent13/automation/r3/interfaces/v1/DirectImportProbe.log).
+
 In every row, follow the declaration to check the exact variables, inequalities and coverage assumptions before importing it.
 
 | If you need to… | Lean declaration and hypotheses | What it gives you |

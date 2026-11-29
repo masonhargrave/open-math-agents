@@ -1,0 +1,16 @@
+[
+  {
+    "name": "OMA.TailGap.small_of_balance",
+    "source": "TailGap.lean",
+    "line": 38,
+    "verification": "Lean 4.33.1 compiler exit 0; independent leanchecker exit 0",
+    "application": "Exact natural balance for all remaining simple factors, plus a strict integer margin. Converts to a list-free least-prime bound."
+  },
+  {
+    "name": "OMA.TailGap.transfer_margin",
+    "source": "TailGap.lean",
+    "line": 45,
+    "verification": "Lean 4.33.1 compiler exit 0; independent leanchecker exit 0",
+    "application": "A strict integer margin at a cutoff propagates to larger dyadic parameters."
+  }
+]

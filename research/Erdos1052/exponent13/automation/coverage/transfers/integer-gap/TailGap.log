@@ -1,0 +1,3 @@
+'OMA.TailGap.small_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TailGap.transfer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TailGap
