@@ -1,0 +1,4 @@
+'OMA.Erdos1052.JointOddWindow.S991.window2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 1.80
+user 1.12
+sys 0.65
