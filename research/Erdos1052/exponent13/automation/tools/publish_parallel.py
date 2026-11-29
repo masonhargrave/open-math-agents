@@ -190,6 +190,8 @@ def publish(a,fs,ck,official_merge):
         print(json.dumps({'stage':'durable','commit':archived,'snapshot':snapshot,'receipt':prefix+'receipt.json',
                           'verified_seconds':elapsed_verify,'archive_seconds':archive_time}),flush=True)
         t = time.monotonic()
+        previous_input=None
+        previous_union=None
         for _ in range(8):
             base,_ = fs.head()
             current_raw = contents(fs,INDEX,base)
@@ -204,7 +206,16 @@ def publish(a,fs,ck,official_merge):
                 if config is None:
                     final,_ = official_merge(FAMILY,frozen,a.source,a.mathlib_root,a.lean,tmp/'merge')
                     break
-                combined=warm_reconcile.union(a,fs,ck,sys.modules[__name__],base,current_raw,frozen,config)
+                if previous_input==current_raw and previous_union is not None:
+                    if fs.inventory(base).get(FAMILY+'/sources.zip')!=fs.git_hash(a.source.read_bytes()):
+                        raise ValueError('Source archive changed during a canonical-head retry')
+                    combined=previous_union
+                    print(json.dumps({'stage':'reuse_warm_union','canonical_input':base,
+                                      'identical_index_sha256':sha256(current_raw),'union_index_sha256':sha256(combined)}),flush=True)
+                else:
+                    combined=warm_reconcile.union(a,fs,ck,sys.modules[__name__],base,current_raw,frozen,config)
+                    previous_input=current_raw
+                    previous_union=combined
                 changes={INDEX:combined,FAMILY+'/snapshots/'+sha256(combined)+'.json':combined}
             try:
                 final = commit_files(fs,base,changes,'Advance high-even verified batch '+a.run_id)

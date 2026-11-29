@@ -1,0 +1,156 @@
+[
+  {
+    "input_snapshot": "6cf87489e3927a2b74d58d251343a53a469b131e0ac7aabc71595467822cf24e",
+    "phases": [
+      {
+        "archive_seconds": 76.07826039800057,
+        "commit": "90e8a5a7ff318c99e71e2defb34369246fcf794b",
+        "receipt": "high-even/receipts/ht-20261129T0332Z/6cf87489e3927a2b74d58d251343a53a469b131e0ac7aabc71595467822cf24e/aa9a8759f683f1cc38704042e40919fc6c17063d984a8042707071eaf6b0d8a6/receipt.json",
+        "snapshot": "6cf87489e3927a2b74d58d251343a53a469b131e0ac7aabc71595467822cf24e",
+        "stage": "durable",
+        "verified_seconds": 2.468450596999901
+      },
+      {
+        "commit": "704e27f2a909f48d7cff7d7eb7c4354cc93cde4a",
+        "merge_seconds": 100.3609015209986,
+        "modules": 324,
+        "stage": "canonical",
+        "total_seconds": 178.9229895690005
+      }
+    ]
+  },
+  {
+    "input_snapshot": "52820ea0ba92c0b143675ad1b00653928fce5f49e4a495a047eb576e10002a8d",
+    "phases": [
+      {
+        "archive_seconds": 80.43830819800132,
+        "commit": "ae6b43f0ca29954af715f808c29f63c92cf1573a",
+        "receipt": "high-even/receipts/ht-20261129T0332Z/52820ea0ba92c0b143675ad1b00653928fce5f49e4a495a047eb576e10002a8d/3ca262ffc5acb0705a13b58892c96abb4026c042a2d89935b3a9bbeee8723a3c/receipt.json",
+        "snapshot": "52820ea0ba92c0b143675ad1b00653928fce5f49e4a495a047eb576e10002a8d",
+        "stage": "durable",
+        "verified_seconds": 4.797979299997678
+      },
+      {
+        "canonical_input": "ae6b43f0ca29954af715f808c29f63c92cf1573a",
+        "fetched": 0,
+        "local": 12,
+        "mirror": 53,
+        "modules": 373,
+        "network_bytes": 0,
+        "source_index_sha256": "0775c4209e57232c33ab3e0cb549808ea54e26a59c8f65c70f94a7ec62622581",
+        "stage": "warm_union",
+        "union_index_sha256": "415e45e4e3a7948c24014c81a80cc2a4ab5277615cfba59b0e173b920926c384",
+        "wall_seconds": 22.728
+      },
+      {
+        "canonical_input": "baf071d9f9cccaae2aaebb5524a4c0fdd263fcd4",
+        "identical_index_sha256": "0775c4209e57232c33ab3e0cb549808ea54e26a59c8f65c70f94a7ec62622581",
+        "stage": "reuse_warm_union",
+        "union_index_sha256": "415e45e4e3a7948c24014c81a80cc2a4ab5277615cfba59b0e173b920926c384"
+      },
+      {
+        "commit": "8032323ce16f856cc387898cc715d76e57eaed2f",
+        "merge_seconds": 86.33466709799904,
+        "modules": 373,
+        "stage": "canonical",
+        "total_seconds": 171.91487957499703
+      }
+    ]
+  },
+  {
+    "input_snapshot": "63750347e99f50fbcfd280274dbfbb902bde10585f40a68ccc839666e4f46e7f",
+    "phases": [
+      {
+        "archive_seconds": 87.4969538080004,
+        "commit": "9286b923223b1bf3901d37edf5349368d4515c09",
+        "receipt": "high-even/receipts/ht-20261129T0332Z/63750347e99f50fbcfd280274dbfbb902bde10585f40a68ccc839666e4f46e7f/2bfd46775e26e04840d35a01eadca2401fd58559258265f1c98cc10f85415f40/receipt.json",
+        "snapshot": "63750347e99f50fbcfd280274dbfbb902bde10585f40a68ccc839666e4f46e7f",
+        "stage": "durable",
+        "verified_seconds": 6.250730648000172
+      },
+      {
+        "canonical_input": "9286b923223b1bf3901d37edf5349368d4515c09",
+        "fetched": 1,
+        "local": 52,
+        "mirror": 0,
+        "modules": 361,
+        "network_bytes": 2513510,
+        "source_index_sha256": "76ef7f4b77ddd5d6b26931bee344cd04042af11acc620413d84d435e7ce5989a",
+        "stage": "warm_union",
+        "union_index_sha256": "0775c4209e57232c33ab3e0cb549808ea54e26a59c8f65c70f94a7ec62622581",
+        "wall_seconds": 22.226
+      },
+      {
+        "canonical_input": "f02308098a3a80a95ae48f665f4b1554fe9622e2",
+        "fetched": 0,
+        "local": 0,
+        "mirror": 53,
+        "modules": 361,
+        "network_bytes": 0,
+        "source_index_sha256": "76ef7f4b77ddd5d6b26931bee344cd04042af11acc620413d84d435e7ce5989a",
+        "stage": "warm_union",
+        "union_index_sha256": "0775c4209e57232c33ab3e0cb549808ea54e26a59c8f65c70f94a7ec62622581",
+        "wall_seconds": 18.623
+      },
+      {
+        "canonical_input": "2032ce366aff70638a0726a36fd3722c2c86d17f",
+        "fetched": 0,
+        "local": 0,
+        "mirror": 53,
+        "modules": 361,
+        "network_bytes": 0,
+        "source_index_sha256": "76ef7f4b77ddd5d6b26931bee344cd04042af11acc620413d84d435e7ce5989a",
+        "stage": "warm_union",
+        "union_index_sha256": "0775c4209e57232c33ab3e0cb549808ea54e26a59c8f65c70f94a7ec62622581",
+        "wall_seconds": 35.148
+      },
+      {
+        "commit": "8651249d2037d4617ae5469897a62bf1a8e7fdb2",
+        "merge_seconds": 165.91950631700092,
+        "modules": 361,
+        "stage": "canonical",
+        "total_seconds": 259.88158588100123
+      }
+    ]
+  },
+  {
+    "input_snapshot": "729051caff4711849f3c22533ee8a07666387f4e00039546e7f7095e354056e2",
+    "phases": [
+      {
+        "archive_seconds": 25.485136143001,
+        "commit": "f792c49a51f363c3daa348c163950b71696d8578",
+        "receipt": "high-even/receipts/ht-20261129T0332Z/729051caff4711849f3c22533ee8a07666387f4e00039546e7f7095e354056e2/d76abe6b4dad733f0de430aaa8b8c761d932c0a06e71e44af558036be8684de8/receipt.json",
+        "snapshot": "729051caff4711849f3c22533ee8a07666387f4e00039546e7f7095e354056e2",
+        "stage": "durable",
+        "verified_seconds": 3.1308484910005063
+      },
+      {
+        "commit": "250b550f636344058c9ce217202d08ad59814b9d",
+        "merge_seconds": 233.47954952999862,
+        "modules": 349,
+        "stage": "canonical",
+        "total_seconds": 262.12328161700134
+      }
+    ]
+  },
+  {
+    "input_snapshot": "ba3d9cc48dfb6fbb3f5cfefb289c9a79b78b7e799a1f626e6d31250c2e2ab7f9",
+    "phases": [
+      {
+        "archive_seconds": 26.444648979002523,
+        "commit": "3aed95164e00fba4ff7d4ab7d4da6077956afa21",
+        "receipt": "high-even/receipts/ht-20261129T0332Z/ba3d9cc48dfb6fbb3f5cfefb289c9a79b78b7e799a1f626e6d31250c2e2ab7f9/d1d07d696b7fdf977ce084d4c09942b3498ddf539dd1e408bf648f139e0c083c/receipt.json",
+        "snapshot": "ba3d9cc48dfb6fbb3f5cfefb289c9a79b78b7e799a1f626e6d31250c2e2ab7f9",
+        "stage": "durable",
+        "verified_seconds": 2.4528462899979786
+      },
+      {
+        "commit": "c11c8948dfcfcfc516a87fdfdcbc3564de16bbff",
+        "merge_seconds": 84.04081002500243,
+        "modules": 336,
+        "stage": "canonical",
+        "total_seconds": 112.96259704099793
+      }
+    ]
+  }
+]
