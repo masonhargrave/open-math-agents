@@ -1,5 +1,7 @@
 # Lemmas you can use
 
+For the eight low-even prime-present alternatives and their eight optional refinements, [least_remaining](low-even/LowEvenTransfer.lean#L56) turns the original unitary-perfect-number hypotheses and a ≥ 25 into a bound on the least residual prime in terms of the number of residual primes. [Exact support table](low-even/LowEvenTransfer.lean#L50) · [Independent replay](low-even/receipt.json).
+
 For a complete residual finite set satisfying an exact integer balance, [small_of_balance](integer-gap/TailGap.lean#L38) derives the least-factor bound from an integer comparison. [transfer_margin](integer-gap/TailGap.lean#L45) propagates that comparison from a single cutoff. [Replay instructions and evidence](integer-gap/REPLAY.md). On the broad absence case, see [the checked zero-witness adapter](https://github.com/masonhargrave/open-math-agents/blob/dad3c3c1a52d414927925022f2ca6a42d1570562/research/Erdos1052/exponent13/automation/r3/interfaces/v1/RegisteredBoundary.lean) and [the original import diagnostic](https://github.com/masonhargrave/open-math-agents/blob/dad3c3c1a52d414927925022f2ca6a42d1570562/research/Erdos1052/exponent13/automation/r3/interfaces/v1/DirectImportProbe.log).
 
 In every row, follow the declaration to check the exact variables, inequalities and coverage assumptions before importing it.

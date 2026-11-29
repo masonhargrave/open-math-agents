@@ -1,0 +1,12 @@
+{
+  "input_sha256": "2f9ebaed595846c3b19425317f6274b9c7d68cbe03ac0dc2cd77881c8d656a30",
+  "compile": "lean -j1 -o LowEvenTransfer.olean LowEvenTransfer.lean",
+  "compile_exit": 0,
+  "independent_kernel": "leanchecker -v LowEvenTransfer",
+  "kernel_exit": 0,
+  "inputs": {
+    "TailGap": "be836a0f8e93e3ff5dd21583aaa2f507ae5db849",
+    "LowEvenFloorTable": "9b325452f53d0b5c07a7c0770dc337a425ec07f8"
+  },
+  "claims": "16 fixed support/denominator pairs yield a further prime at most (d+1)k\u22122 for the full residual support, at a\u226525. The separate four-factor generic theorem has not yet been combined in Lean."
+}
