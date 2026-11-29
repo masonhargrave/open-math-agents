@@ -1,0 +1,1 @@
+Orientation31 passed both standard-axiom audits. The analytic tail and path result await full Lean verification.

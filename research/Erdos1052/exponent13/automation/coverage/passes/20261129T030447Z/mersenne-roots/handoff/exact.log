@@ -1,0 +1,16 @@
+Eligible exponents below 17: [13]
+Odd-exponent dyadic tail from 17: 1/98304
+Total Mersenne-root cost upper bound: 1/7560
+Path-covered cost upper bound: 1/3780
+Excess cost needed: 29/4653180
+Allowing root 127, ordinary growing cost upper bound: 61/3780
+Accounting for the first prime successor of 127: 41/3780
+odd-only23 pure cover cost cap 41/3780 required cost > 1/20 pure cover ruled out True
+odd-only31 pure cover cost cap 41/3780 required cost > 1/16 pure cover ruled out True
+no47-least53 pure cover cost cap 1/3780 required cost > 1/292 pure cover ruled out True
+no47-least61 pure cover cost cap 1/3780 required cost > 1/171 pure cover ruled out True
+no47-least71 pure cover cost cap 41/3780 required cost > 1/124 pure cover ruled out False
+no47-least107 pure cover cost cap 41/3780 required cost > 1/79 pure cover ruled out True
+no47-least127 pure cover cost cap 1/3780 required cost > 1/71 pure cover ruled out True
+no47-least131 pure cover cost cap 41/3780 required cost > 1/70 pure cover ruled out True
+no47-least137 pure cover cost cap 41/3780 required cost > 1/68 pure cover ruled out True
