@@ -1,0 +1,3 @@
+FourRemaining.lean:77:26: warning: exponent 262 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'OMA.FourRemaining.four_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FourRemaining

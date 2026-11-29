@@ -1,0 +1,22 @@
+{
+  "theorem": "OMA.FourRemaining.four_remaining",
+  "time_utc": "2026-11-29T04:51:45.950597+00:00",
+  "compiler": "Lean 4.33.1",
+  "commands": [
+    "lean -j1 -o FourRemaining.olean FourRemaining.lean",
+    "leanchecker -v FourRemaining"
+  ],
+  "compile_exit": 0,
+  "kernel_exit": 0,
+  "sha256": {
+    "FourRemaining.lean": "04e7f1c0cabd5155d26a649bf71069f03039959adb5f69979e3f74fe9c5ea797",
+    "four-01.log": "307dfab33e82b7accf126e1737e105df4ea8036efa7e74cdc6fd0d090d893c55",
+    "LowEvenTransfer.lean": "2f9ebaed595846c3b19425317f6274b9c7d68cbe03ac0dc2cd77881c8d656a30",
+    "SmallTail.lean": "e1a0c61fb4580c73ffcca8e131d2a3f120506779b127f1720fe550bfa0cb64a8"
+  },
+  "imports": {
+    "LowEvenTransfer": "b6cae3e8aa163be5286136195a00d77028360281",
+    "SmallTail": "659406d3ef24452caa876d210fc4960cba08e0dc"
+  },
+  "scope": "All sixteen published support rows; unitary-perfect n, 3 its unique repeated odd prime, v3(n)=13, core and row primes divide n, v2(n)>=262. At least four distinct primes of n occur outside {2,3}, the core and the row. No upper bound on v2(n) follows here."
+}
