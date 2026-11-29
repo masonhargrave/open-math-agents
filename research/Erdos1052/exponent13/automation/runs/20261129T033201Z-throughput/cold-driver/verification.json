@@ -1,0 +1,19 @@
+{
+  "driver_commit": "9ee3dca1b7b36c6fb158198ea5206dd31d5d0a01",
+  "restored_research_commit": "4b18de0030dbc3041ee5c0f1cd93f360748d0aef",
+  "restored_modules": 349,
+  "restored_index_sha256": "76ef7f4b77ddd5d6b26931bee344cd04042af11acc620413d84d435e7ce5989a",
+  "cold_source": "tools fetched at immutable owner commit, bundled source and cached packs verified by Git and SHA256",
+  "validations": {
+    "wrapper_unit_tests": 8,
+    "publication_race": "310 + two distinct 311-module snapshots gives 312; idempotent second pass",
+    "warm_union": "matches canonical 324-module SHA256 in two independent merges",
+    "zero_outbox_pump": "clean exit without submitting an artifact",
+    "real_restore_only": "source, compatible snapshots and products verified; no Lean candidate compiled"
+  },
+  "logs": {
+    "cold-driver-check.log": "5d1abebc708a8348309b5fc6c24c7c6a2138d77a4ec2f031dc65c58532f6f16f",
+    "cold-warm-check.log": "f2355901a91673f7458b595c67c049f0a1b48e69aca702f3d43d64d013599e26",
+    "cold-pump-check.log": "44ed6fcfdf4bd949c7bad5a07766c10570e7251939c93e64cf1a58a2ca412eb0"
+  }
+}

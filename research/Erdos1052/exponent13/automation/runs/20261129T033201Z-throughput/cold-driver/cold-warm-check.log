@@ -1,0 +1,70 @@
+Verified tools imported from /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/tools/warm_reconcile.py
+{
+  "added_modules": [
+    "Floor20Group00",
+    "Floor20Group01",
+    "Floor20Group02",
+    "Floor24Group00",
+    "Floor24Group01",
+    "EvenSharp383Large000Data",
+    "EvenW383000C05",
+    "EvenW383000C07",
+    "EvenW383000C11",
+    "EvenW383000C14",
+    "EvenW383000C17",
+    "EvenW383000C19"
+  ],
+  "added_blobs": [
+    "0559a770535b9da47ea1ae044b19d5a0bf54acfbc9c7900efb3b0fcba02db370",
+    "0996988e729abd798366f5c863347e3428f6ff6dd0d39e3a2f9d1f384a27c1ef",
+    "3003356c75b29fd4bc39d9d8aa6a02c6f8973ec7e9e69c90ef956eafeb077a10",
+    "469ce5573b9388548c3ac45693b167c958683115ca8b11e601026a65552715c9",
+    "5e94f4d59d53068733abc4cbc74f533b3ade4c208f2ad334b407b75ba623e050",
+    "7170ef8e0b4eb0d0d6e8e347325ae4ce9ea01384afdbc341b3c8fe7787f782c7",
+    "acdd17be6eab0d76e1521935a809a277a4c5a369cd6cfafdedd2bc4b1fdfff6e",
+    "b13ac3ee3773c6739854fc8b416558bcc13033c2a8bdc74ba4f496afe3b8d15c",
+    "c15fcefa19b9ac1266c2ca1db721622c0980b1b642761d4ce256190a8c8d99a7",
+    "c30ed4d28dbb02e4d52a6d1f6510710c6c56c701835130d6c7c773e0b623a4dc",
+    "f540d53da872bb1cb4df0ed2459502f56f81bbf8fca82d682258fbd91e8e0214",
+    "fa2c9d0930ceadb752ca08c0603b5e69b1d79d6266bdfcb742f5499fbec89c9f"
+  ],
+  "retained_primary_outputs_on_overlap": [],
+  "total_modules": 324,
+  "index_sha256": "d4e2c14c78f5248ec713f6abf6f4e2cc64ae7e1ec04552522f6645d0f069822b"
+}
+{"stage": "warm_union", "canonical_input": "offline-known-312", "modules": 324, "source_index_sha256": "9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079", "union_index_sha256": "d4e2c14c78f5248ec713f6abf6f4e2cc64ae7e1ec04552522f6645d0f069822b", "wall_seconds": 9.116, "mirror": 0, "local": 16, "fetched": 0, "network_bytes": 0}
+{
+  "added_modules": [
+    "Floor20Group00",
+    "Floor20Group01",
+    "Floor20Group02",
+    "Floor24Group00",
+    "Floor24Group01",
+    "EvenSharp383Large000Data",
+    "EvenW383000C05",
+    "EvenW383000C07",
+    "EvenW383000C11",
+    "EvenW383000C14",
+    "EvenW383000C17",
+    "EvenW383000C19"
+  ],
+  "added_blobs": [
+    "0559a770535b9da47ea1ae044b19d5a0bf54acfbc9c7900efb3b0fcba02db370",
+    "0996988e729abd798366f5c863347e3428f6ff6dd0d39e3a2f9d1f384a27c1ef",
+    "3003356c75b29fd4bc39d9d8aa6a02c6f8973ec7e9e69c90ef956eafeb077a10",
+    "469ce5573b9388548c3ac45693b167c958683115ca8b11e601026a65552715c9",
+    "5e94f4d59d53068733abc4cbc74f533b3ade4c208f2ad334b407b75ba623e050",
+    "7170ef8e0b4eb0d0d6e8e347325ae4ce9ea01384afdbc341b3c8fe7787f782c7",
+    "acdd17be6eab0d76e1521935a809a277a4c5a369cd6cfafdedd2bc4b1fdfff6e",
+    "b13ac3ee3773c6739854fc8b416558bcc13033c2a8bdc74ba4f496afe3b8d15c",
+    "c15fcefa19b9ac1266c2ca1db721622c0980b1b642761d4ce256190a8c8d99a7",
+    "c30ed4d28dbb02e4d52a6d1f6510710c6c56c701835130d6c7c773e0b623a4dc",
+    "f540d53da872bb1cb4df0ed2459502f56f81bbf8fca82d682258fbd91e8e0214",
+    "fa2c9d0930ceadb752ca08c0603b5e69b1d79d6266bdfcb742f5499fbec89c9f"
+  ],
+  "retained_primary_outputs_on_overlap": [],
+  "total_modules": 324,
+  "index_sha256": "d4e2c14c78f5248ec713f6abf6f4e2cc64ae7e1ec04552522f6645d0f069822b"
+}
+{"stage": "warm_union", "canonical_input": "offline-known-312", "modules": 324, "source_index_sha256": "9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079", "union_index_sha256": "d4e2c14c78f5248ec713f6abf6f4e2cc64ae7e1ec04552522f6645d0f069822b", "wall_seconds": 8.607, "mirror": 16, "local": 0, "fetched": 0, "network_bytes": 0}
+PASS two official warm merges match the previously published canonical 324 index, with zero network bytes.

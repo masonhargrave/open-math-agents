@@ -1,0 +1,31 @@
+Fresh tool blobs match 9ee3dca1b7b36c6fb158198ea5206dd31d5d0a01 13
+test_active_coordinator_guard (test_portable_pass.PortableTests.test_active_coordinator_guard) ... ok
+test_argument_routing (test_portable_pass.PortableTests.test_argument_routing) ... ok
+test_fork_conflict_ends_before_any_restore (test_portable_pass.PortableTests.test_fork_conflict_ends_before_any_restore) ... Existing replay prior already covers the requested modules.
+ok
+test_lease_overlap_expiry_and_honest_release (test_portable_pass.PortableTests.test_lease_overlap_expiry_and_honest_release) ... ok
+test_previous_defaults_and_explicit_budgets (test_portable_pass.PortableTests.test_previous_defaults_and_explicit_budgets) ... ok
+test_restore_checks_pinned_canonical_before_using_immutable_sibling (test_portable_pass.PortableTests.test_restore_checks_pinned_canonical_before_using_immutable_sibling) ... ok
+test_supervisor_forwards_flags_and_drains (test_portable_pass.PortableTests.test_supervisor_forwards_flags_and_drains) ... $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/tmpi6htkh_4/tools/checkpoint_pump.py --work /tmp/tmpi6htkh_4 --tools /tmp/tmpi6htkh_4/tools --source /tmp/tmpi6htkh_4/source --lean /tmp/tmpi6htkh_4/unexecuted-lean --mathlib-root /tmp/tmpi6htkh_4 --baseline /tmp/tmpi6htkh_4/runs/demo/baseline.json --publisher /tmp/tmpi6htkh_4/tools/publish_parallel.py --launcher /tmp/tmpi6htkh_4/tools/parallel_high_even.py --journal /tmp/tmpi6htkh_4/runs/demo/publication --run-id demo --watch-seconds 2147483647 --producer-done /tmp/tmpi6htkh_4/runs/demo/producer-done --max-final-retries 3
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/tmpi6htkh_4/tools/parallel_high_even.py --work /tmp/tmpi6htkh_4 --tools /tmp/tmpi6htkh_4/tools --source /tmp/tmpi6htkh_4/source --lean /tmp/tmpi6htkh_4/unexecuted-lean --mathlib-root /tmp/tmpi6htkh_4 --jobs 3 --budget-seconds 300 --max-modules 1 --target A --reserve C
+ok
+test_target_closure (test_portable_pass.PortableTests.test_target_closure) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.034s
+
+OK
+PASS ambiguous response: successful readback, changed-head retry, unchanged exact diagnostic
+two independent saved modules ['EvenW383091C03', 'EvenW383168C03']
+{"stage": "durable", "commit": "1", "snapshot": "5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247", "receipt": "high-even/receipts/race-test/5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247/355740813fb9d7135fd7d7343ede1370d192f34551f81667c2e34fbb609d5eba/receipt.json", "verified_seconds": 7.940878787001566, "archive_seconds": 0.8982262460012862}
+{"stage": "canonical", "commit": "3", "modules": 312, "merge_seconds": 16.121285762998014, "total_seconds": 24.975740781999775}
+{"stage": "durable", "commit": "3", "snapshot": "5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247", "receipt": "high-even/receipts/race-test/5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247/355740813fb9d7135fd7d7343ede1370d192f34551f81667c2e34fbb609d5eba/receipt.json", "verified_seconds": 3.159262511999259, "archive_seconds": 0.584733782998228}
+{"stage": "canonical", "commit": "3", "modules": 312, "merge_seconds": 0.006017515999701573, "total_seconds": 3.7563048789997993}
+PASS canonical 310 + distinct workers 311,311 → 312, preserving every receipt; repeated run made zero writes
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/real-restore/project/audit.py
+444 Lean source files; all 148 saved input fingerprints match; 48/148 classifier replay receipts at capture; all source hashes, target imports and both replay orders verified.
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/tools/checkpoint.py restore --source /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/real-restore/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/real-restore/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --destination /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-throughput/release-cold/real-restore/project
+Restored 349 modules. 95 requested prerequisites require source replay.
+First required source rebuild: Floor20Group11
+Verified fork snapshot 4b18de0030dbc3041ee5c0f1cd93f360748d0aef
+PASS no candidate was compiled; isolated fork restore and checksum/receipt checks completed
