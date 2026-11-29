@@ -1,0 +1,10 @@
+{
+  "stage": "publish updated research backlog",
+  "recorded_at": "2026-11-29T02:12:03.911537+00:00",
+  "command": "python .oma/current-check/owner-submit/preserve.py 'Record audited high-even progress, recovered dependency and the exact remaining R3 milestone' .oma/current-check/SUBMISSIONS.md",
+  "error": "gh: Update is not a fast forward (HTTP 422)",
+  "completed_work": [
+    "Branch advanced concurrently; the scientific work and checkpoint archive were already preserved."
+  ],
+  "recovery": "Read current branch and retry on its new head while preserving every unrelated update. Commit the journal and updated backlog together."
+}
