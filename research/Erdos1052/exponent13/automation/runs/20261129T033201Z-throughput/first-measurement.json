@@ -1,0 +1,35 @@
+{
+  "initial_modules": 311,
+  "initial_classifier": 75,
+  "local_new_modules": 45,
+  "local_new_classifier": 27,
+  "elapsed_warm_seconds": 526.405953,
+  "local_modules_per_hour": 307.7,
+  "median_seconds": {
+    "compiler_s": 13.315,
+    "kernel_s": 13.564,
+    "checkpoint_s": 2.356
+  },
+  "aggregate_work_s": 1510.1,
+  "last_module": "EvenSharp383Large000Part025",
+  "local_total": 356,
+  "local_classifier": 102,
+  "init_validation_s": 9.508,
+  "errors": [],
+  "pump_stages": [
+    {
+      "stage": "published",
+      "count": 323,
+      "new": 12,
+      "canonical_commit": "704e27f2a909f48d7cff7d7eb7c4354cc93cde4a",
+      "utc": "2026-11-29T03:41:44.379685+00:00"
+    },
+    {
+      "stage": "published",
+      "count": 335,
+      "new": 12,
+      "canonical_commit": "c11c8948dfcfcfc516a87fdfdcbc3564de16bbff",
+      "utc": "2026-11-29T03:43:49.072794+00:00"
+    }
+  ]
+}
