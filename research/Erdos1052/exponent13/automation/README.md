@@ -1,5 +1,7 @@
 # Resuming the exponent-13 research
 
+[New researcher start here](RESEARCH-HANDOFF.md) · [Find a checked lemma by use](coverage/transfers/LEMMA-INDEX.md) · [Review new theorems across cases](coverage/transfers/WORKFLOW.md)
+
 The authoritative copy is the research/erdos1052-exponent13 branch of masonhargrave/open-math-agents. Start each run from a newly resolved commit on this branch. The research directory is research/Erdos1052/exponent13. SUBMISSIONS.md tracks upstream targets, verified proofs, verdicts and open cases.
 
 ## Proof allocation

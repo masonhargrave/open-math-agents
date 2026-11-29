@@ -1,5 +1,7 @@
 # Erdős 1052 exponent-13 submissions
 
+The official checker has accepted both of Mason’s low-even H1 submissions, [31 only (#57045)](https://github.com/lefttosolve2/open-math-agents/pull/57045) and [23 only (#57047)](https://github.com/lefttosolve2/open-math-agents/pull/57047). Both remained open in the November 28 10:51 p.m. Eastern check. See the [two upstream verdict artifacts and recorded file identities](automation/runs/20261129T033201Z-throughput/official), [research handoff](automation/RESEARCH-HANDOFF.md), and [source-linked lemma directory](automation/coverage/transfers/LEMMA-INDEX.md).
+
 The official checker accepted Mason’s 23-only low-even child [#57047](https://github.com/lefttosolve2/open-math-agents/pull/57047). Artifact 15293534346 in [workflow 46219159072](https://github.com/lefttosolve2/open-math-agents/actions/runs/46219159072) states accepted and ok for the exact proof file. GitHub showed the PR open at 10:45 p.m. Eastern. The 31-only child [#57045](https://github.com/lefttosolve2/open-math-agents/pull/57045) was in its own official check.
 
 The [active allocation and hourly queue](automation/coverage/ALLOCATION.md) records the mathematical work dispatched after the 45-child inventory. High-even is at 311/444 modules (75/148 classifiers), the joint-47 frontier has thirteen remaining roots, and a shared local theorem covers prime floors in all eight low-even H2 alternatives.
