@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-29T03:30:22.048735+00:00",
+  "owner_auth": "gh auth status and gh api user both passed in a fresh shell and blank working directory using private tmpfs. No persistent keyring verified.",
+  "research_slots": 7,
+  "scheduled_task": "Existing hourly proof task resumed. Next scheduled 11 p.m. Eastern on November 28.",
+  "joint71": {
+    "build": "lean -j1 -o Joint71.olean Joint71.lean",
+    "check": "leanchecker -v Joint71",
+    "exit": 0,
+    "diagnostic": "Notice for exponent 1276 during reduction; compiler exit 0. Three standard axiom reports.",
+    "sha256": {
+      "Joint71.lean": "f9ce0c24be845de0642efb28d4b0a205435d24e7c8a6a4a7223906953dadcde2",
+      "Joint71.log": "0beb44aa7bf187047faef45e66509a7993a1f8ae01611c9fc912a4ffdd7b7c30",
+      "kernel.log": "e078fc8d1e11f539a91a709fd555c41028437bb9e0cbd4f435dd1ebd1094f908",
+      "README.md": "f51b71ecf74b7b2e307ee1859029c2ce16445e44e455f429a9c7d866a68ef65e",
+      "replay.sh": "ee888d6c60079a997c2ffd1e1666d0474e4e76efc96e907478774bc94d43e210",
+      "audit.sh": "15116e7fc841a607859f8c348f70e50229a5a0979f7826860f8d7389724e8fea"
+    }
+  },
+  "high_even": "311/444 all modules and 75/148 high-even classifiers independently saved on fork",
+  "low": "both low PRs submitted, all eight complement prime-floor lemmas passed their source replay",
+  "joint47": "2591 is covered by existing lean result, 13 root certificates suffice, 991 windows advancing",
+  "odd_h2": "Registered, compact standalone certificate incomplete",
+  "recovery": "Fetch automation/coverage/ALLOCATION.md, allocation.json, due.py and the latest journal. Follow the active math obligations and submit only as Mason."
+}

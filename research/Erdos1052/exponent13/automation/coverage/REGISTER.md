@@ -6,6 +6,15 @@
 
 **Source of record.** [All 45 exact child IDs, public desk and PR matches](formal-targets.md) · [All exact statements, individual source lines and desk receipts](out/formal-cases.json) · [Public PR metadata and complete changed file paths](out/submission-watch.json) · [Upstream snapshot](https://github.com/lefttosolve2/open-math-agents/tree/3537befce80c8927bbb5732f58e8c8a606573ac1). “Local Lean” below refers to archived proofs. “Pooled” means a named rotation has the remaining task and no dedicated process is claimed. No research role in this register asserts a project lease.
 
+## Active allocation
+
+[Current proof assignments, six workflow categories and scheduled turns](ALLOCATION.md) · [Hourly allocation selector](due.py). The seven-slot team began active proof work in these lanes. This section supersedes older counters in the dated inventory below.
+
+- High-even 383 has 311/444 validated modules and 75/148 classifier modules in the [owner checkpoint](https://github.com/masonhargrave/open-math-agents/commit/61536e5ff8630efe4a51d9fbeb63b585087d138b).
+- The joint-47 classifier can omit root 2591 by the existing local original-number theorem. Thirteen high root refutations suffice; [the bridge and files](https://github.com/masonhargrave/open-math-agents/commit/7ce048d024f788be92162229d1140fa2ed0ad0f4) document what is still conditional.
+- All eight low-even complement choices have [kernel-checked further-prime floors](https://github.com/masonhargrave/open-math-agents/commit/9b325452f53d0b5c07a7c0770dc337a425ec07f8). Their total abundance bounds remain open. 
+- In the joint no-47 rotation the 71-present case has [a kernel-checked supplier classification and two next-edge bounds](passes/20261129T030447Z/Joint71.md).
+
 ## Original-number cases
 
 | Prime divisors and parity | Internal steward and state | Verified result or active overlap | Open obligation and next test |

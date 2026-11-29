@@ -1,0 +1,792 @@
+{
+  "upstream": "3537befce80c8927bbb5732f58e8c8a606573ac1",
+  "epoch_utc": "2026-11-29T03:00:00+00:00",
+  "categories": [
+    "Actively being researched",
+    "Awaiting computational verification",
+    "Awaiting Lean verification",
+    "Awaiting publication",
+    "Covered by another proof",
+    "Queued due to resource constraints"
+  ],
+  "roles": {
+    "O": "Odd H2 packaging (replay383)",
+    "V": "High-even absence (even_present)",
+    "J": "Odd joint 47 (odd_only23)",
+    "L": "Low-even complements (low_even_verifier)",
+    "P": "Normalized prime-present transport (cross_branch_watch)",
+    "S": "Structural finiteness (prime_power_transfer)",
+    "R": "Original-number suppliers and publication (Mason’s lead agent)"
+  },
+  "cycle": {
+    "O": [
+      {
+        "key": "odd-H2",
+        "work": "Link the compact certificate under the registered parent, prove ordinary-kernel obligations, and run the official exact one-file checker."
+      }
+    ],
+    "V": [
+      {
+        "key": "high-even-383",
+        "work": "Advance one unclaimed, source-hash-matched classifier module and promote its compiler and axiom receipts in the common 383 cache."
+      }
+    ],
+    "J": [
+      {
+        "key": "joint47-991",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 991. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1103",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1103. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1151",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1151. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1187",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1187. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1471",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1471. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1487",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1487. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-1583",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 1583. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-2111",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 2111. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-2161",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 2161. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-2207",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 2207. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-2851",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 2851. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-3167",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 3167. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      },
+      {
+        "key": "joint47-3967",
+        "work": "Odd a≥64, 23,31,47 present and least optional prime 3967. Reuse the exact row certificate if present. Otherwise certify its residual abundance windows for a>400."
+      }
+    ],
+    "L": [
+      {
+        "key": "low-23-47",
+        "work": "Only 23 present, a≡8 mod 16, inherited H2 conditions, 47 first present in [47, 53, 71, 127]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-31-47",
+        "work": "Only 31 present, a≡8 mod 16, inherited H2 conditions, 47 first present in [47, 53, 61, 71]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-23-53",
+        "work": "Only 23 present, a≡8 mod 16, inherited H2 conditions, 53 first present in [47, 53, 71, 127]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-31-53",
+        "work": "Only 31 present, a≡8 mod 16, inherited H2 conditions, 53 first present in [47, 53, 61, 71]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-23-71",
+        "work": "Only 23 present, a≡8 mod 16, inherited H2 conditions, 71 first present in [47, 53, 71, 127]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-31-61",
+        "work": "Only 31 present, a≡8 mod 16, inherited H2 conditions, 61 first present in [47, 53, 61, 71]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-23-127",
+        "work": "Only 23 present, a≡8 mod 16, inherited H2 conditions, 127 first present in [47, 53, 71, 127]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      },
+      {
+        "key": "low-31-71",
+        "work": "Only 31 present, a≡8 mod 16, inherited H2 conditions, 71 first present in [47, 53, 61, 71]. Prove the remaining abundance margin or an explicit support contradiction from n."
+      }
+    ],
+    "P": [
+      {
+        "key": "high-20-31",
+        "work": "v₂(a)=20, 31 present. Translate the normalized-31 least-support restriction after splitting on 43; justify the full original-number support."
+      },
+      {
+        "key": "high-20-23",
+        "work": "v₂(a)=20, 23 present. Control the zero-charge cofactors with the normalized-23 or normalized-43 balance."
+      },
+      {
+        "key": "high-20-both-with-47",
+        "work": "v₂(a)=20, both with 47 present. Use the exact five-charge budget and the ≥929 floor to bound off-chain abundance."
+      },
+      {
+        "key": "high-20-both-without-47",
+        "work": "v₂(a)=20, both without 47 present. Use the high-even first-present alternatives 53,61,71,107,127,131,137,191; separate ordinary versus seed supply."
+      },
+      {
+        "key": "high-24-31",
+        "work": "v₂(a)=24, 31 present. Translate the normalized-31 least-support restriction after splitting on 43; justify the full original-number support."
+      },
+      {
+        "key": "high-24-23",
+        "work": "v₂(a)=24, 23 present. Control the zero-charge cofactors with the normalized-23 or normalized-43 balance."
+      },
+      {
+        "key": "high-24-both-with-47",
+        "work": "v₂(a)=24, both with 47 present. Use the exact five-charge budget and the ≥929 floor to bound off-chain abundance."
+      },
+      {
+        "key": "high-24-both-without-47",
+        "work": "v₂(a)=24, both without 47 present. Use the high-even first-present alternatives 53,61,71,107,127,131,137,191; separate ordinary versus seed supply."
+      },
+      {
+        "key": "high-33-31",
+        "work": "2^33 divides a, 31 present. Translate the normalized-31 least-support restriction after splitting on 43; justify the full original-number support."
+      },
+      {
+        "key": "high-33-23",
+        "work": "2^33 divides a, 23 present. Control the zero-charge cofactors with the normalized-23 or normalized-43 balance."
+      },
+      {
+        "key": "high-33-both-with-47",
+        "work": "2^33 divides a, both with 47 present. Use the exact five-charge budget and the ≥929 floor to bound off-chain abundance."
+      },
+      {
+        "key": "high-33-both-without-47",
+        "work": "2^33 divides a, both without 47 present. Use the high-even first-present alternatives 53,61,71,107,127,131,137,191; separate ordinary versus seed supply."
+      },
+      {
+        "key": "high-joint-no47-first-53",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 53. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-61",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 61. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-71",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 71. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-107",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 107. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-127",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 127. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-131",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 131. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-137",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 137. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      },
+      {
+        "key": "high-joint-no47-first-191",
+        "work": "Across all three high residues, joint presence with 47 absent and first present 191. Prove a common cofactor lemma; separate residue-dependent seed inputs explicitly."
+      }
+    ],
+    "S": [
+      {
+        "key": "two-path",
+        "work": "Prove a bound on branching at a cut with fixed path roots, then seek a decreasing quantity that bounds depth."
+      },
+      {
+        "key": "exponent-window-present",
+        "work": "On the registered odd exponent-factor window children, exploit a forced prime in [401,3613] or [401,3673], tracking multiplicities."
+      },
+      {
+        "key": "exponent-window-absent",
+        "work": "For the two complementary odd windows, estimate multiple large cyclotomic factors and bound same-prime exponent growth."
+      },
+      {
+        "key": "normalized47",
+        "work": "Audit the normalized-47 target from arbitrary admissible sets U; bound path branches without assuming an original-number converse."
+      },
+      {
+        "key": "prime-count",
+        "work": "Derive the total prime-count hypothesis needed by Subbarao–Warren; test whether cut branching can still have unbounded depth."
+      },
+      {
+        "key": "low-residue",
+        "work": "Low-even residual-window route, after using two covered parent proofs. Derive a uniform bound or checked bridge for the four remaining congruence cells."
+      }
+    ],
+    "R": [
+      {
+        "key": "odd-joint-71",
+        "work": "Odd joint no47, first present 71. Find a mandatory successor and bound its remaining abundance with original-number hypotheses."
+      },
+      {
+        "key": "odd23-common-small",
+        "work": "Only 23, no 43, common supplier of 11 and 23. Test the five surviving q≤100000 by exact abundance and finite support."
+      },
+      {
+        "key": "odd31-61",
+        "work": "Odd, 31 only, 43 either way, least supplier 61. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd-joint-107",
+        "work": "Odd joint no47, first present 107. Find a mandatory successor and bound its remaining abundance with original-number hypotheses."
+      },
+      {
+        "key": "odd23-common-tail",
+        "work": "Same common supplier, q>100000. Bound all remaining factors under the exact balance."
+      },
+      {
+        "key": "odd31-557",
+        "work": "Odd, 31 only, 43 either way, least supplier 557. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd43-prime-a",
+        "work": "43 present, odd a and exactly one of 23/31. Reuse the normalized primality theorem, then bound the prime a itself."
+      },
+      {
+        "key": "odd-joint-127",
+        "work": "Odd joint no47, first present 127. Find a mandatory successor and bound its remaining abundance with original-number hypotheses."
+      },
+      {
+        "key": "odd23-distinct",
+        "work": "Only 23, no 43, distinct suppliers of 11 and 23. Bound the product on two independent chains."
+      },
+      {
+        "key": "odd31-743",
+        "work": "Odd, 31 only, 43 either way, least supplier 743. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd-joint-131",
+        "work": "Odd joint no47, first present 131. Find a mandatory successor and bound its remaining abundance with original-number hypotheses."
+      },
+      {
+        "key": "odd31-991",
+        "work": "Odd, 31 only, 43 either way, least supplier 991. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd-joint-137",
+        "work": "Odd joint no47, first present 137. Find a mandatory successor and bound its remaining abundance with original-number hypotheses."
+      },
+      {
+        "key": "odd31-1487",
+        "work": "Odd, 31 only, 43 either way, least supplier 1487. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd-joint-53-317 present",
+        "work": "Odd joint no47 first present 53, 317 present. Extend the certified supplier floor with exact off-path abundance."
+      },
+      {
+        "key": "odd31-2293",
+        "work": "Odd, 31 only, 43 either way, least supplier 2293. Use the forced larger supplier to charge an additional edge."
+      },
+      {
+        "key": "odd-joint-53-317 absent, 953 present",
+        "work": "Odd joint no47 first present 53, 317 absent, 953 present. Extend the certified supplier floor with exact off-path abundance."
+      },
+      {
+        "key": "odd31-tail",
+        "work": "Odd, 31 only, 43 either way, least supplier ≥3347. Bound the remainder in the exact product."
+      },
+      {
+        "key": "odd-joint-53-317 and 953 absent",
+        "work": "Odd joint no47 first present 53, 317 and 953 absent. Extend the certified supplier floor with exact off-path abundance."
+      },
+      {
+        "key": "odd-joint-61-487 present",
+        "work": "Odd joint no47 first present 61, 487 present. Extend the certified supplier floor with exact off-path abundance."
+      },
+      {
+        "key": "odd-joint-61-487 absent, 1097 present",
+        "work": "Odd joint no47 first present 61, 487 absent, 1097 present. Extend the certified supplier floor with exact off-path abundance."
+      },
+      {
+        "key": "odd-joint-61-487 and 1097 absent",
+        "work": "Odd joint no47 first present 61, 487 and 1097 absent. Extend the certified supplier floor with exact off-path abundance."
+      }
+    ]
+  },
+  "release_rule": {
+    "O": "Oldest unstaffed R task, then single-prime normalized 23 or 31. Publication remains with Mason.",
+    "V": "Oldest outstanding high-prime-present computation in P, including zero-charge support.",
+    "J": "Oldest uncovered R task after all joint-47 rows have passed.",
+    "L": "Oldest unresolved P task.",
+    "P": "Oldest unresolved R task.",
+    "S": "Stay with structural simplification or the unsolved exponent-window sibling.",
+    "R": "Pick oldest due unowned obligation, independently check an eligible proof, and publish as Mason."
+  },
+  "targets": [
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2",
+      "suffix": "ROOT",
+      "category": "Actively being researched",
+      "owner": "R",
+      "queue_key": "odd-joint-71",
+      "next": "Lead synthesis with seven lanes; J, L, P and R attack different prime-presence subcases.",
+      "exact_hypotheses": null,
+      "line": null
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "suffix": "R1.H1",
+      "category": "Actively being researched",
+      "owner": "R",
+      "queue_key": "odd-joint-71",
+      "next": "Aggregate odd result depends on O, J and the only-23/only-31 subcases. R develops prime-present suppliers.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean#L49",
+      "line": 49
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1",
+      "suffix": "R1.H1.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-present",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L11",
+      "line": 11
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "suffix": "R1.H1.R1.H1.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-present",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L37",
+      "line": 37
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2",
+      "suffix": "R1.H1.R1.H1.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-absent",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L52",
+      "line": 52
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2",
+      "suffix": "R1.H1.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-present",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L27",
+      "line": 27
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+      "suffix": "R1.H1.R1.H2.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-present",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L37",
+      "line": 37
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2",
+      "suffix": "R1.H1.R1.H2.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "exponent-window-absent",
+      "next": "Inspect the exact window in the linked statement; use its appropriate presence/absence plan.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L54",
+      "line": 54
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H1",
+      "suffix": "R1.H1.R2.H1",
+      "category": "Actively being researched",
+      "owner": "R",
+      "queue_key": "odd-joint-71",
+      "next": "Aggregate odd result depends on O, J and the only-23/only-31 subcases. R develops prime-present suppliers.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.lean#L2120",
+      "line": 2120
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+      "suffix": "R1.H1.R2.H2",
+      "category": "Awaiting Lean verification",
+      "owner": "O",
+      "queue_key": "odd-H2",
+      "next": "Dedicated compiler and packaging effort. Full original proof local; retry the single-file target.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.lean#L2131",
+      "line": 2131
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+      "suffix": "R1.H2",
+      "category": "Actively being researched",
+      "owner": "L",
+      "queue_key": "low-23-47",
+      "next": "Shared support and mass lemma for both H2 complements; the detailed first-present queue gives all eight children.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean#L61",
+      "line": 61
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      "suffix": "R1.H2.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean#L31",
+      "line": 31
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+      "suffix": "R1.H2.R1.H1.R1.H1",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H1.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "suffix": "R1.H2.R1.H1.R1.H1.R1.H1",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H1.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2",
+      "suffix": "R1.H2.R1.H1.R1.H1.R1.H2",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H1.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2",
+      "suffix": "R1.H2.R1.H1.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+      "suffix": "R1.H2.R1.H1.R1.H2.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2",
+      "suffix": "R1.H2.R1.H1.R1.H2.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+      "suffix": "R1.H2.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean#L52",
+      "line": 52
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "suffix": "R1.H2.R1.H2.R1.H1",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H2.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+      "suffix": "R1.H2.R1.H2.R1.H1.R1.H1",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H2.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2",
+      "suffix": "R1.H2.R1.H2.R1.H1.R1.H2",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R1.H2.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "suffix": "R1.H2.R1.H2.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "suffix": "R1.H2.R1.H2.R1.H2.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L35",
+      "line": 35
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "suffix": "R1.H2.R1.H2.R1.H2.R1.H2",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "low-residue",
+      "next": "Alternative congruence route. Use L wherever its original hypotheses cover the number. Revisit the exact remaining congruences in the structural rotation.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L56",
+      "line": 56
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1",
+      "suffix": "R1.H2.R2.H1",
+      "category": "Actively being researched",
+      "owner": "L",
+      "queue_key": "low-23-47",
+      "next": "Shared support and mass lemma for both H2 complements; the detailed first-present queue gives all eight children.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.lean#L20",
+      "line": 20
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1",
+      "suffix": "R1.H2.R2.H1.R1.H1",
+      "category": "Awaiting Lean verification",
+      "owner": "Owner publication; independent CI",
+      "queue_key": null,
+      "next": "Read official verdict on #57047; repair only a real checker diagnostic. Already submitted.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.lean#L7",
+      "line": 7
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H2",
+      "suffix": "R1.H2.R2.H1.R1.H2",
+      "category": "Actively being researched",
+      "owner": "L",
+      "queue_key": "low-23-47",
+      "next": "Shared support and mass lemma for both H2 complements; the detailed first-present queue gives all eight children.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.lean#L20",
+      "line": 20
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2",
+      "suffix": "R1.H2.R2.H2",
+      "category": "Actively being researched",
+      "owner": "L",
+      "queue_key": "low-31-47",
+      "next": "Shared support and mass lemma for both H2 complements; the detailed first-present queue gives all eight children.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.lean#L33",
+      "line": 33
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1",
+      "suffix": "R1.H2.R2.H2.R1.H1",
+      "category": "Awaiting Lean verification",
+      "owner": "Owner publication; independent CI",
+      "queue_key": null,
+      "next": "Read official verdict on #57045; repair only a real checker diagnostic. Already submitted.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.lean#L7",
+      "line": 7
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.H2",
+      "suffix": "R1.H2.R2.H2.R1.H2",
+      "category": "Actively being researched",
+      "owner": "L",
+      "queue_key": "low-31-47",
+      "next": "Shared support and mass lemma for both H2 complements; the detailed first-present queue gives all eight children.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.lean#L20",
+      "line": 20
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H3",
+      "suffix": "R1.H2.R2.H3",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R1.H2.R2.H3 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.lean#L46",
+      "line": 46
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3",
+      "suffix": "R1.H3",
+      "category": "Actively being researched",
+      "owner": "P",
+      "queue_key": "high-20-31",
+      "next": "P develops the prime-present part across residues; V checks the complementary shared absence theorem.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean#L72",
+      "line": 72
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1",
+      "suffix": "R1.H3.R1.H1",
+      "category": "Actively being researched",
+      "owner": "P",
+      "queue_key": "high-20-31",
+      "next": "P develops the prime-present part across residues; V checks the complementary shared absence theorem.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean#L11",
+      "line": 11
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2",
+      "suffix": "R1.H3.R1.H2",
+      "category": "Actively being researched",
+      "owner": "P",
+      "queue_key": "high-24-31",
+      "next": "P develops the prime-present part across residues; V checks the complementary shared absence theorem.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean#L19",
+      "line": 19
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3",
+      "suffix": "R1.H3.R1.H3",
+      "category": "Actively being researched",
+      "owner": "P",
+      "queue_key": "high-33-31",
+      "next": "P develops the prime-present part across residues; V checks the complementary shared absence theorem.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean#L27",
+      "line": 27
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1",
+      "suffix": "R2.H1",
+      "category": "Actively being researched",
+      "owner": "R",
+      "queue_key": "odd-joint-71",
+      "next": "Lead synthesis with seven lanes; J, L, P and R attack different prime-presence subcases.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean#L317",
+      "line": 317
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1",
+      "suffix": "R2.H1.R1.H1",
+      "category": "Queued due to resource constraints",
+      "owner": "R",
+      "queue_key": "odd43-prime-a",
+      "next": "Normalized 43: reuse the independent prime-exponent result for odd a and tackle its remaining size. P handles even original-number cases.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean#L3568",
+      "line": 3568
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H2",
+      "suffix": "R2.H1.R1.H2",
+      "category": "Actively being researched",
+      "owner": "P",
+      "queue_key": "high-20-31",
+      "next": "Prove the checked transport into the normalized-31 result. The arbitrary-set converse needs a separate proof.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean#L3577",
+      "line": 3577
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H3",
+      "suffix": "R2.H1.R1.H3",
+      "category": "Queued due to resource constraints",
+      "owner": "R",
+      "queue_key": "odd23-distinct",
+      "next": "Normalized 23: split ordinary suppliers; carry both odd and high-even hypotheses explicitly.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean#L3586",
+      "line": 3586
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H4",
+      "suffix": "R2.H1.R1.H4",
+      "category": "Queued due to resource constraints",
+      "owner": "S",
+      "queue_key": "normalized47",
+      "next": "Treat the exact abstract support in its own domain; reuse the certificate only after matching premises.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean#L3595",
+      "line": 3595
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2",
+      "suffix": "R2.H2",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R2.H2 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean#L334",
+      "line": 334
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1",
+      "suffix": "R2.H2.R1.H1",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R2.H2.R1.H1 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean#L8",
+      "line": 8
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+      "suffix": "R2.H2.R1.H2",
+      "category": "Covered by another proof",
+      "owner": "Upstream",
+      "queue_key": null,
+      "next": "Reuse upstream proof R2.H2.R1.H2 under the exact ancestor hypotheses.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean#L20",
+      "line": 20
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3.H1",
+      "suffix": "R3.H1",
+      "category": "Actively being researched",
+      "owner": "R",
+      "queue_key": "odd-joint-71",
+      "next": "Lead synthesis with seven lanes; J, L, P and R attack different prime-presence subcases.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3.lean#L2264",
+      "line": 2264
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3.H2",
+      "suffix": "R3.H2",
+      "category": "Awaiting Lean verification",
+      "owner": "V",
+      "queue_key": "high-even-383",
+      "next": "Combine the registered low absence result and local odd contradiction once V completes the shared high absence certificate.",
+      "exact_hypotheses": "https://github.com/lefttosolve2/open-math-agents/blob/3537befce80c8927bbb5732f58e8c8a606573ac1/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3.lean#L2281",
+      "line": 2281
+    }
+  ]
+}

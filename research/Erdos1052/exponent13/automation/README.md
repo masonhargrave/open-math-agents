@@ -2,6 +2,10 @@
 
 The authoritative copy is the research/erdos1052-exponent13 branch of masonhargrave/open-math-agents. Start each run from a newly resolved commit on this branch. The research directory is research/Erdos1052/exponent13. SUBMISSIONS.md tracks upstream targets, verified proofs, verdicts and open cases.
 
+## Proof allocation
+
+Begin with [active assignments](coverage/ALLOCATION.md) and run `python3 coverage/due.py`. Resume the named proof effort or the oldest unserved slot. Carry finished results to verification and publication, then reassign the worker. Use targeted overlap checks when choosing a new exact proof.
+
 ## Community work and literature
 
 Consult the [exponent-13 coverage review](coverage/README.md) during each scheduled pass. It records open regions, which exact statements other contributors have proved, and published theorems that can replace work. Refresh a different open region in depth on successive passes and keep the certificate and submission queues moving. Use the [live case register](coverage/REGISTER.md) to assign open mathematical cells and check the exact official child index. Rotate the next available researcher onto the oldest unattended cell. Check other contributors’ exact hypotheses, current ownership and recent failed attempts before assigning a new subcase.

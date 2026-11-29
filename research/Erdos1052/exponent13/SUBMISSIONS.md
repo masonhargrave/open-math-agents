@@ -1,5 +1,7 @@
 # Erdős 1052 exponent-13 submissions
 
+The [active allocation and hourly queue](automation/coverage/ALLOCATION.md) records the mathematical work dispatched after the 45-child inventory. High-even is at 311/444 modules (75/148 classifiers), the joint-47 frontier has thirteen remaining roots, and a shared local theorem covers prime floors in all eight low-even H2 alternatives.
+
 Maintained for @masonhargrave. Publication and verification checkpoint for November 28, 2026, at 10:16 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Each result below has narrower hypotheses.
 
 ## Submissions by @masonhargrave
