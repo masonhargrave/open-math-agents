@@ -1,0 +1,119 @@
+{
+  "registered_modules": 263,
+  "high_modules": 444,
+  "shared_all_unchanged": [
+    "AdaptiveParent",
+    "AdaptiveStage",
+    "BasePrime",
+    "BoundedSupport",
+    "CertifiedParentFloor",
+    "CollisionBase",
+    "CompletedRow",
+    "ConcreteSupport",
+    "EdgePrimes",
+    "Edges383",
+    "FastSupport",
+    "MersenneLeafTail",
+    "OuterCover",
+    "OuterData",
+    "Packet383_00",
+    "Packet383_01",
+    "Packet383_02",
+    "Packet383_03",
+    "Packet383_04",
+    "Packet383_05",
+    "Packet383_06",
+    "Packet383_07",
+    "Packet383_08",
+    "Packet383_09",
+    "Packet383_10",
+    "Packet383_11",
+    "Packet383_12",
+    "Packet383_13",
+    "Packet383_14",
+    "Packet383_15",
+    "Packet383_16",
+    "Packet383_17",
+    "Packet383_18",
+    "Packet383_19",
+    "Packet383_20",
+    "Packet383_21",
+    "Packet383_22",
+    "R281Transitions0",
+    "R281Transitions1",
+    "R281Transitions2",
+    "R281Transitions3",
+    "R281Transitions4",
+    "Sharp383TransitionViews",
+    "SharpLeafTail",
+    "Stage383Bad",
+    "Stage383Primes",
+    "StagePacket",
+    "StateEnvelope",
+    "SupportEnumeration",
+    "SupportEnvelope",
+    "SupportProduct",
+    "UnchargedParentCutoff"
+  ],
+  "differing_same_named": {},
+  "dual_roots": {
+    "Count": [
+      "Base"
+    ],
+    "JoinedArithmetic": [
+      "Count"
+    ],
+    "Upper": [
+      "Base"
+    ],
+    "Saturation": [
+      "Count"
+    ],
+    "CoreFifteen": [
+      "Base"
+    ],
+    "LowTarget": [
+      "Count"
+    ],
+    "AbsentTarget": [
+      "Count"
+    ],
+    "Registered01": [
+      "Count"
+    ]
+  },
+  "base_verified_contiguous": {
+    "legacy_first": 24,
+    "high_first": 38,
+    "identical_lines": 2012
+  },
+  "cross_name_lexical": {
+    "Base": 120,
+    "Count": 11,
+    "JoinedArithmetic": 7
+  },
+  "joined_arithmetic": {
+    "OMA.E1052.Thirteen.saturated_complete": [
+      "VerifyRelease"
+    ],
+    "OMA.ChainCertificate.large_charged_aux": [
+      "VerifyRelease"
+    ],
+    "OMA.ChainCertificate.odd_charged_prime_bound": [
+      "VerifyRelease"
+    ],
+    "OMA.ChainCertificate.seed_one_charge": [
+      "Erdos1052OddExponentStructure"
+    ],
+    "OMA.ChainCertificate.normalized_upper_at": [
+      "Erdos1052OddExponentStructure"
+    ],
+    "OMA.ChainCertificate.peel_ancestors": [
+      "VerifyRelease"
+    ],
+    "OMA.ChainCertificate.saturated_impossible_peel": [
+      "VerifyRelease"
+    ]
+  },
+  "interpretation": "Source inventory, not an environment-wide kernel equality assertion. CoalescedR3Target.lean and its standard axiom audit verify the exact registered H2 and logical transfer load in the high environment."
+}
