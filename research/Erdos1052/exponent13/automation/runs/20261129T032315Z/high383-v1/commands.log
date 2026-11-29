@@ -1,0 +1,35 @@
++++ dirname .oma/full-coverage/high383-pass/run.sh
+++ cd .oma/full-coverage/high383-pass
+++ pwd
++ here=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass
+++ cd /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/../../..
+++ pwd
++ workspace=/workspace/scratch/3f23a8e73ac5
++ export PATH=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback
++ PATH=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback
++ formal=/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures
++ sourcezip=/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip
++ cache=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache
++ project=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project
++ lean=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean
++ target=EvenW383091C03
+++ git hash-object /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip
++ test 275cf6169d767db238017a52a3068948313af2fc = 275cf6169d767db238017a52a3068948313af2fc
++ mkdir -p /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project
++ cp --reflink=auto /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/../high-bridge-audit/primary/index.json /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache/index.json
+++ git hash-object /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache/index.json
++ test c28530fd76c9b08339ac53eae933836170c3abfa = c28530fd76c9b08339ac53eae933836170c3abfa
++ cp -al /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/../high-bridge-audit/primary/blobs /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache/blobs
++ python -m zipfile -e /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project
++ python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project/audit.py
+444 Lean source files; all 148 saved input fingerprints match; 48/148 classifier replay receipts at capture; all source hashes, target imports and both replay orders verified.
++ python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/tools/checkpoint.py restore --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --destination /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project --target EvenW383091C03
+Restored 28 modules. 1 requested prerequisites require source replay.
+First required source rebuild: EvenW383091C03
++ python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project/replay.py --target EvenW383091C03 --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --object-audit
+Checking EvenW383091C03
+1 modules compiled, 28 verified cached modules. Targets: EvenW383091C03
+replaying EvenW383091C03
++ python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/tools/checkpoint.py build --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --state /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/project/replay-state --report /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-pass/build-report.json
+311/444 cached modules, 1 added, 15 immutable blobs, 89421687 compressed bytes
+index sha256 85f07b664753116d8ec0c7836bb18da70506aaa0f69d6178d5665093352c6bf7
