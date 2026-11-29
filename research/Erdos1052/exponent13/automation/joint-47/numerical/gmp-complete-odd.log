@@ -1,0 +1,14 @@
+row 991 floor 14620 reserve 1 amin 401 status closed nodes 235694 over 11649 under 58573 splits 70221 advances 95251 bits 59
+row 1103 floor 5856 reserve 1 amin 401 status closed nodes 518837 over 28023 under 125904 splits 153926 advances 210984 bits 61
+row 1151 floor 4795 reserve 1 amin 401 status closed nodes 3386862 over 160178 under 835041 splits 995218 advances 1396425 bits 68
+row 1187 floor 4258 reserve 1 amin 401 status closed nodes 145272 over 7294 under 35252 splits 42545 advances 60181 bits 57
+row 1471 floor 2516 reserve 1 amin 401 status closed nodes 23099598 over 1066653 under 5694500 splits 6761152 advances 9577293 bits 75
+row 1487 floor 2471 reserve 1 amin 401 status closed nodes 1325005 over 61024 under 326394 splits 387417 advances 550170 bits 58
+row 1583 floor 2245 reserve 1 amin 401 status closed nodes 1795527 over 85148 under 438040 splits 523187 advances 749152 bits 61
+row 2111 floor 2112 reserve 1 amin 401 status closed nodes 3513346 over 167593 under 853796 splits 1021388 advances 1470569 bits 64
+row 2161 floor 2162 reserve 1 amin 401 status closed nodes 3468539 over 167960 under 842860 splits 1010819 advances 1446900 bits 75
+row 2207 floor 2208 reserve 1 amin 401 status closed nodes 16688979 over 775518 under 4083917 splits 4859434 advances 6970110 bits 74
+row 2591 floor 2592 reserve 1 amin 401 status closed nodes 22658 over 1098 under 5550 splits 6647 advances 9363 bits 51
+row 2851 floor 2852 reserve 1 amin 401 status closed nodes 534389 over 25495 under 130401 splits 155895 advances 222598 bits 67
+row 3167 floor 3168 reserve 1 amin 401 bound refined status closed nodes 2100668 over 92485 under 512540 splits 605024 advances 890619 bits 69
+row 3967 floor 3968 reserve 1 amin 401 status closed nodes 186384 over 7901 under 46898 splits 54798 advances 76787 bits 52
