@@ -1,0 +1,63 @@
+{
+  "owner": "masonhargrave",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+  "parent_pr": 52641,
+  "parent_source_sha256": "98487ac8e05a29575d702afed0e2a1402ded24b8b52a82bb300a7bde71d90fac",
+  "parent_registered": true,
+  "desk_observed_utc": "2026-11-29T03:14:42.346083+00:00",
+  "desk": {
+    "solved": false,
+    "live_agents": 0,
+    "proof_file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean"
+  },
+  "upstream_proof_at_check": "404",
+  "open_neighboring_diffs": {
+    "retrieved": 21,
+    "complete": 18,
+    "exact_path_found": false
+  },
+  "archive": "OddCompactDepthReplay.zip",
+  "sha256": "9bb88282123115c127fce082252dff08f0701682faf36a114b06bd3d6bceeb7e",
+  "bytes": 1313704,
+  "reproduction": "REPRODUCE_DEPTH.py passed in a new empty directory; 348 stages, 978 blocks and all 1789 depths regenerated",
+  "stage_status": {
+    "all_ordinary_evaluations": true,
+    "complete_single_leaf_kernel_stages": 26,
+    "complete_encoded_block_kernel_count": 6,
+    "remaining_encoded_block_kernel_count": 972,
+    "global_hint_validity": "pending concrete kernel replay",
+    "original_number_bridge": "original research proof available, single-file adapter pending",
+    "official_verdict": null
+  },
+  "entrypoints": [
+    "python REPRODUCE_DEPTH.py",
+    "python build_objects.py --project /path/to/pinned-project AllDepth AllDepthSound",
+    "cd /path/to/pinned-project && lake env python /path/to/checkpoint/replay_depth.py --row 25 --block 3"
+  ],
+  "kernel_checks": [
+    [
+      25,
+      0
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      25,
+      238
+    ],
+    [
+      297,
+      0
+    ],
+    [
+      305,
+      0
+    ]
+  ]
+}
