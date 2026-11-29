@@ -1,7 +1,7 @@
 import CutBoundary
 
 namespace OMA.CutBoundary
-open Finset
+open Finset Classical
 
 private theorem fixed_values :
     (3^8*11*31:ℕ).factorization 3=8 ∧

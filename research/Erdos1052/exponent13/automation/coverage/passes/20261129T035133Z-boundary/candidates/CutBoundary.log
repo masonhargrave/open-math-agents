@@ -1,0 +1,30 @@
+CutBoundary.lean:19:30: error(lean.unknownIdentifier): Unknown constant `Finset.prod_pos`
+CutBoundary.lean:20:34: error(lean.unknownIdentifier): Unknown constant `Finset.prod_pos`
+CutBoundary.lean:39:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 1
+  i ≥ 1
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e + f - h ≤ -1
+  d ≥ 0
+  d - e - f ≤ 0
+  c ≥ 0
+  b ≥ 1
+  a ≥ 1
+where
+ a := ↑X
+ b := ↑Y
+ c := ↑Y * ↑(∏ q ∈ U, q)
+ d := ↑(∑ x ∈ U, x.succ.factorization r)
+ e := ↑(Y.factorization r)
+ f := ↑(∑ p ∈ U, p.factorization r)
+ g := ↑(∑ q ∈ U, (q + 1).factorization r)
+ h := ↑(#(suppliers U r))
+ i := ↑(∏ q ∈ U, (q + 1))
+ j := ↑(∏ q ∈ U, q)
+'OMA.CutBoundary.normalized_budget' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OMA.CutBoundary.crossing_uses_tip' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

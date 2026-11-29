@@ -1,11 +1,14 @@
 {
-  "checked_utc": "2026-11-29T04:03:04.774242+00:00",
-  "verified": [],
+  "checked_utc": "2026-11-29T04:05:20.426280+00:00",
+  "verified": [
+    "Obstruction"
+  ],
   "candidate": [
     "CutBoundary",
     "RootCount",
     "RootMass",
-    "SeedCharge"
+    "SeedCharge",
+    "SeedRootCount"
   ],
   "command": "lean -j1 -o MODULE.olean MODULE.lean using stock 4.33.1 and pinned mathlib, in order CutBoundary, RootCount, RootMass; for RootMass also restore the earlier eight-module forest archive.",
   "parent_package": "4b18de0030dbc3041ee5c0f1cd93f360748d0aef",
