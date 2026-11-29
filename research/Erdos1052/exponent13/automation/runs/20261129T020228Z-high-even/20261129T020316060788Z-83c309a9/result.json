@@ -1,0 +1,32 @@
+{
+  "run_id": "20261129T020228Z-high-even",
+  "stage": "restore from fork and check distinct Fermat certificate Extend24G004",
+  "started_utc": "2026-11-29T02:03:16.061162+00:00",
+  "cwd": "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN",
+  "argv": [
+    "python3",
+    "tools/high_even_pass.py",
+    "--work",
+    "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof",
+    "--mathlib-root",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures",
+    "--max-modules",
+    "1",
+    "--target",
+    "Extend24G004"
+  ],
+  "command": "python3 tools/high_even_pass.py --work /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --max-modules 1 --target Extend24G004",
+  "completed_work": [
+    "Public backlog and recovery instructions read; 70 passed high-even classifier outputs observed; three owner-authored reductions accepted"
+  ],
+  "recovery": "Restore high-even/sources.zip and the latest cache in a new directory, check the exact failing command, rerun Extend24G004 and save its canonical checkpoint. If the index changed concurrently, rebase the saved module on the newest verified cache.",
+  "timeout_seconds": 415,
+  "status": "failed",
+  "returncode": 1,
+  "finished_utc": "2026-11-29T02:08:29.788492+00:00",
+  "error": "$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/project/audit.py\n444 Lean source files; all 148 saved input fingerprints match; 48/148 classifier replay receipts at capture; all source hashes, target imports and both replay orders verified.\n$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/checkpoint.py restore --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --destination /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/project\nRestored 274 modules. 170 requested prerequisites require source replay.\nFirst required source rebuild: Erdos1052OddExponentStructure\n$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/project/replay.py --target Extend24G004 --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --object-audit\nChecking Extend24G004\n1 modules compiled, 2 verified cached modules. Targets: Extend24G004\nreplaying Extend24G004\n$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/checkpoint.py build --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --state /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/project/replay-state\n275/444 cached modules, 1 added, 9 immutable blobs, 72655067 compressed bytes\nindex sha256 2d4360f58ef08658335a698837e3f81feaa8dc59835e452fda3cef5c1bfcaf52\nTraceback (most recent call last):\n  File \"/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/high_even_pass.py\", line 94, in <module>\n    main()\n  File \"/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/high_even_pass.py\", line 85, in main\n    commit,_=publish(stage,'Checkpoint '+folder+' module '+name,expected={index_path:previous})\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/fork_sync.py\", line 114, in publish\n    raise RuntimeError('Checkpoint changed since checkout: '+n)\nRuntimeError: Checkpoint changed since checkout: high-even/cache/index.json\n",
+  "last_command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/tools/checkpoint.py build --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --state /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/project/replay-state",
+  "output_parts": [
+    "command-output.gz.part000"
+  ]
+}
