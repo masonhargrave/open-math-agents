@@ -1,0 +1,56 @@
+[
+  {
+    "label": "high-even C091-03 restore and check",
+    "wall_seconds": 40.222,
+    "evidence": ".oma/full-coverage/high383-pass/run.log",
+    "result": "index sha256 85f07b664753116d8ec0c7836bb18da70506aaa0f69d6178d5665093352c6bf7"
+  },
+  {
+    "label": "high-even C091-03 publish",
+    "wall_seconds": 53.355,
+    "evidence": ".oma/full-coverage/high383-pass/publish.log",
+    "result": "Commit 8a01b8c85ca091abfb514694df67eb088027d8d2 files 10"
+  },
+  {
+    "label": "joint-47 P991C2 canonical publication + readback",
+    "wall_seconds": 34.216,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C2.log",
+    "CAS_conflicts": 0,
+    "result": "verified P991C2 971 40536df81aab6b4edeea092bccdd5bdfdd33b2ec"
+  },
+  {
+    "label": "joint-47 P991C5 canonical publication + readback",
+    "wall_seconds": 67.979,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C5.log",
+    "CAS_conflicts": 2,
+    "result": "verified P991C5 972 af1df3333760f7da67559974fc71ff7f5174d7cf"
+  },
+  {
+    "label": "joint-47 P991C24 canonical publication + readback",
+    "wall_seconds": 32.228,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C24.log",
+    "CAS_conflicts": 0,
+    "result": "verified P991C24 973 890b7497a550bd3caed82754bcd7c893078cef60"
+  },
+  {
+    "label": "joint-47 P991C168 canonical publication + readback",
+    "wall_seconds": 33.087,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C168.log",
+    "CAS_conflicts": 0,
+    "result": "verified P991C168 974 666623342ed27371533606c2cc7e7e1cda1ca1e5"
+  },
+  {
+    "label": "joint-47 P991C1 canonical publication + readback",
+    "wall_seconds": 53.243,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C1.log",
+    "CAS_conflicts": 1,
+    "result": "verified P991C1 975 b32ca7ea81922dcf273ededf2ca4374cd60978f1"
+  },
+  {
+    "label": "joint-47 P991C3 canonical publication + readback",
+    "wall_seconds": 83.503,
+    "source": ".oma/full-coverage/joint47-row991/publish-P991C3.log",
+    "CAS_conflicts": 2,
+    "result": "verified P991C3 976 a29b7586eef4f4c3ccc12a2d3d3f1fda0d253545"
+  }
+]

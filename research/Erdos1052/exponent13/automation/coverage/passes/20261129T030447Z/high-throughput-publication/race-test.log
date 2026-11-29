@@ -1,0 +1,7 @@
+PASS ambiguous response: successful readback, changed-head retry, unchanged exact diagnostic
+two independent saved modules ['EvenW383091C03', 'EvenW383168C03']
+{"stage": "durable", "commit": "1", "snapshot": "5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247", "receipt": "high-even/receipts/race-test/5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247/355740813fb9d7135fd7d7343ede1370d192f34551f81667c2e34fbb609d5eba/receipt.json", "verified_seconds": 2.789818141998694, "archive_seconds": 0.32977355900220573}
+{"stage": "canonical", "commit": "3", "modules": 312, "merge_seconds": 10.899535813998227, "total_seconds": 14.021724801998062}
+{"stage": "durable", "commit": "3", "snapshot": "5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247", "receipt": "high-even/receipts/race-test/5774a353681cae6ad69b3ac843a25f7a7ffbadee466a9ffa7b2c523d291bd247/355740813fb9d7135fd7d7343ede1370d192f34551f81667c2e34fbb609d5eba/receipt.json", "verified_seconds": 2.363258385001245, "archive_seconds": 0.4508948880029493}
+{"stage": "canonical", "commit": "3", "modules": 312, "merge_seconds": 0.00988748400050099, "total_seconds": 2.827319083000475}
+PASS canonical 310 + distinct workers 311,311 → 312, preserving every receipt; repeated run made zero writes
