@@ -1,0 +1,5 @@
+/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean -j1 -o /workspace/scratch/3f23a8e73ac5/.oma/current-check/odd-control/pilot-replay/CompactSearch.olean CompactSearch.lean
+/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean -j1 -o /workspace/scratch/3f23a8e73ac5/.oma/current-check/odd-control/pilot-replay/CompactDecode.olean CompactDecode.lean
+/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean -j1 -o /workspace/scratch/3f23a8e73ac5/.oma/current-check/odd-control/pilot-replay/CompactWeights.olean CompactWeights.lean
+/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean -j1 -o /workspace/scratch/3f23a8e73ac5/.oma/current-check/odd-control/pilot-replay/CompactPilot.olean CompactPilot.lean
+/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean -j1 -o /workspace/scratch/3f23a8e73ac5/.oma/current-check/odd-control/pilot-replay/Audit.olean Audit.lean

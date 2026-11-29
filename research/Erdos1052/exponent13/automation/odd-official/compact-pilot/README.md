@@ -1,0 +1,7 @@
+# Compact odd 383 pilot
+
+This checkpoint shows that one concrete 383 upper-bound leaf can be replayed by the kernel with the compact verifier. The theorem `excludes_actual_row` proves the Boolean check for the fixed 17-prime row, 23 possible primes, cutoff 10,000,000,000 and lower exponent bound 262 written in CompactPilot.lean. The separate `upper_sound` theorem states the arithmetic hypotheses under which a passing check excludes a residual support. The proof that every remaining row is covered still needs the single-file replay.
+
+The decoder now implements the data encoder's even leaf tags and odd prime indices, accepts exactly one postfix tree and returns failure for invalid primes or malformed stacks. Its examples include missing descendants, extra roots, invalid prime indices and an incomplete varint. The data and generator are preserved in ../compact-v1.
+
+From a clean directory restore the full odd proof archive and Lean 4.33.1 prerequisites described in ../compact-v1/README.md. With LEAN_BIN and ODD_LEAN_PATH set as there, run `bash replay.sh /tmp/odd-h2-pilot-objects`. The original compiler commands and outputs are under logs/. The command rebuilt all five files and audited three declarations. The next work is to check every required numerical row, prove the concrete data cover the states in the theorem, and join the compact proof to the exact official H2 target. When forming the final upstream file, keep axiom-audit commands in the separate audit and give local options their allowed declaration scope.

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T02:25:50.478219+00:00",
+  "last_checked_utc": "2026-11-29T02:30:50.216277+00:00",
   "parent_pr": 52641,
   "parent_verdict": "accepted",
   "parent_merge_state": "open",
@@ -21,5 +21,19 @@
     "GitHub parent merge event",
     "ongoing registry and candidate checks"
   ],
-  "recovery": "Restore the full research archive, latest packaging checkpoint and this directory. Recheck live parent, desk child, current checker and existing exact-path proofs. Continue the compact certificate; run check_child.py on the final candidate before submission."
+  "recovery": "Restore the full research archive, latest packaging checkpoint and this directory. Recheck live parent, desk child, current checker and existing exact-path proofs. Continue the compact certificate; run check_child.py on the final candidate before submission.",
+  "compact_progress": {
+    "reproducible_decision_data": "compact-v1",
+    "stage_count": 295,
+    "binary_splits": 3808,
+    "compact_json_bytes": 109062,
+    "field_data_bytes": 108953,
+    "latest_verified": "compact-pilot",
+    "verified_declarations": [
+      "OMA.CompactOdd.Tree.check_sound",
+      "OMA.CompactOdd.upper_sound",
+      "OMA.CompactOdd.excludes_actual_row"
+    ],
+    "scope": "One concrete 383 upper-bound leaf replayed on the revised weights; full candidate remains pending."
+  }
 }

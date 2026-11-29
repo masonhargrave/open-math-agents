@@ -1,0 +1,3 @@
+'OMA.CompactOdd.Tree.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.CompactOdd.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.CompactOdd.excludes_actual_row' depends on axioms: [propext, Classical.choice, Quot.sound]
