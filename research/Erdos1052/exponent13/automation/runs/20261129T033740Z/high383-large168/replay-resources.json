@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python",
+    "/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-large168/project/replay.py",
+    "--target",
+    "EvenSharp383Large168",
+    "--mathlib-root",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures",
+    "--object-audit"
+  ],
+  "start_utc": "2026-11-29T03:38:47.747626+00:00",
+  "finish_utc": "2026-11-29T03:42:57.577796+00:00",
+  "exit": 0,
+  "wall_seconds": 249.83,
+  "user_seconds": 233.045,
+  "system_seconds": 16.018,
+  "max_rss_kib": 3707244
+}
