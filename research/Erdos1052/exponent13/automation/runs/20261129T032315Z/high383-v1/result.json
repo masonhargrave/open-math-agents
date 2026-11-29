@@ -12,6 +12,7 @@
   ],
   "result": "Canonical Lean replay succeeded from 28 validated restored ancestors, leanchecker -v replayed the declaration successfully, and the canonical checkpoint builder independently validated the new receipt.",
   "module_count": 311,
-  "classifier_count": 25,
-  "recovery": "Read automation/README.md from this commit, fetch the archived high-even/sources.zip, restore this exact high-even/snapshots/85f07b664753116d8ec0c7836bb18da70506aaa0f69d6178d5665093352c6bf7.json with its immutable blobs using tools/checkpoint.py restore. Recheck the current canonical index and live leases, then use the canonical high_even_pass.py for another not-yet-replayed leaf."
+  "classifier_count": 75,
+  "recovery": "Read automation/README.md from this commit, fetch the archived high-even/sources.zip, restore this exact high-even/snapshots/85f07b664753116d8ec0c7836bb18da70506aaa0f69d6178d5665093352c6bf7.json with its immutable blobs using tools/checkpoint.py restore. Recheck the current canonical index and live leases, then use the canonical high_even_pass.py for another not-yet-replayed leaf.",
+  "classifier_manifest": "audit/classifier-order.txt"
 }
