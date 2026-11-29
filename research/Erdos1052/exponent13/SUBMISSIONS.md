@@ -1,6 +1,6 @@
 # Erdős 1052 exponent-13 submissions
 
-Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:15 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Every result below is narrower.
+Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:18 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Every result below is narrower.
 
 ## Submissions by @masonhargrave
 
@@ -24,7 +24,7 @@ The three acceptance records were read from the workflow verdict artifacts for P
 
 ## Research and publication queue
 
-- **Odd, neither 23 nor 31.** The audited original-number theorem forces 383 after eliminating 281. Its [complete source](https://github.com/masonhargrave/open-math-agents/blob/ffedd218193e3cffba77f475b9ea1a53e1a013e0/research/Erdos1052/exponent13/Only383Sources.zip) is public. The remaining 383 classifications are in kernel replay.
+- **Odd, neither 23 nor 31.** The complete branch is impossible. In the original exponent-13 family where 3 is the only repeated odd prime, odd valuation at 2 implies that 23 or 31 divides n. The final 383 exclusion has 270 kernel-checked classifiers. Both the theorem about n and the reduction to bounds on the two present-prime cases have only the three standard axioms. [281 and original-number sources](Only383Sources.zip) · [complete 383 replay](Sharp383Replay-complete.tar.xz) · [final theorem](OddAbsent.lean) · [axiom report](OddAbsent.log). Translation to the project’s single-file upstream format is under review.
 - **High even, neither 23 nor 31.** Each of the three project high-exponent conditions forces 281 or 383. [Original-number theorem and replay](https://github.com/masonhargrave/open-math-agents/blob/20d31d5af0e097b4eff74440a6ee5be190a6465c/research/Erdos1052/exponent13/HighEvenProjectTwoRows.zip). Lean now proves that 383 divides the original number and 281 does not in all three high-even families. The source and its standard-axiom audit are in [HighEvenOnly383.zip](HighEvenOnly383.zip). The 383 residual branch remains under replay. The 260-trillion seed floor is also kernel-checked and published in [HighFermat260.zip](HighFermat260.zip).
 - **Both 23 and 31.** At exponent at least 64 a single divisor must come from nine explicit primes, or eight if the exponent is odd. If 47 occurs, a further prime must lie from 929 through 6144 and 971 is excluded for either parity. The Lean theorem derives its conclusion from the original number. [Source and audits](Joint47Frontier.zip). The remaining 47-present supports require additional work.
 - **Additional registered odd-parent reduction.** The compact candidate separates the 23-or-31-present case from a unique residual source of valuation one and size at most 220199. Local normalization and lint have passed. Check the guarded final namespace and duplicates before submission.
