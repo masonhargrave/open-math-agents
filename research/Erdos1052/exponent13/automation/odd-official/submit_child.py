@@ -11,7 +11,7 @@ from urllib.parse import quote, urlencode
 from prepare_checker import CHILD, PARENT, UPSTREAM, FORK, get
 
 OWNER='masonhargrave'
-BRANCH='oma/exponent13-odd-absent-h2'
+BRANCH='proof/erdos1052-odd-h2'
 PROOF='proofs/'+CHILD+'.lean'
 
 def gh(*args, data=None):

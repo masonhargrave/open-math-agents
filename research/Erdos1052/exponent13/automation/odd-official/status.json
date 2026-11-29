@@ -1,15 +1,15 @@
 {
-  "last_checked_utc": "2026-11-29T02:30:50.216277+00:00",
+  "last_checked_utc": "2026-11-29T04:15:00Z",
   "parent_pr": 52641,
   "parent_verdict": "accepted",
-  "parent_merge_state": "open",
-  "desk_child_status": "not registered (404)",
+  "parent_merge_state": "merged",
+  "desk_child_status": "registered, open",
   "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
   "owner": "masonhargrave",
-  "submit_branch": "oma/exponent13-odd-absent-h2",
+  "submit_branch": "proof/erdos1052-odd-h2",
   "target_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean",
   "source_cap_bytes": 524288,
-  "assigned_work": "Implement a compact, kernel-verifiable representation of the 281 and 383 numerical proof components in the official one-file proof. Work independently of high-even.",
+  "assigned_work": "Finish the official proof and axiom check of this exact candidate. If accepted, use the existing owner fork branch; recheck exact target, changed path, owner, and current upstream state immediately before submission.",
   "complete_research_proof": "OddExponent13Forces23Or31.tar.xz",
   "research_archive_sha256": "be06ff433a49feb63ea613e34af6334421219b04efbd36096137a80e97f4eff2",
   "research_bound": 0,
@@ -35,5 +35,10 @@
       "OMA.CompactOdd.excludes_actual_row"
     ],
     "scope": "One concrete 383 upper-bound leaf replayed on the revised weights; full candidate remains pending."
-  }
+  },
+  "candidate_sha256": "c00400524211c1c13323e15c844bbabce71974ffd0fdd8fb0f00943bdded34e9",
+  "candidate_commit": "0c7b0b0664be691031332b15146c7bc6bb1ad047",
+  "candidate_bytes": 521930,
+  "candidate_status": "Official lint passed; full local official checker started 04:10:32 UTC at its imported-module build stage.",
+  "upstream_pr": null
 }
