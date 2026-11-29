@@ -1,0 +1,12 @@
+{
+  "base": "17d6fe12190afa05b1d94073740db1147ff2a7b7",
+  "tree": "9eb56e3cd6981543b89685ae01f242040e3463de",
+  "blob": "c9fa43b89db6c781736b8034d013e3bb01109fab",
+  "commit": "0c7b0b0664be691031332b15146c7bc6bb1ad047",
+  "branch": "proof/erdos1052-odd-h2",
+  "sourceSHA256": "c00400524211c1c13323e15c844bbabce71974ffd0fdd8fb0f00943bdded34e9",
+  "bytes": 521930,
+  "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean",
+  "upstreamPR": null,
+  "verified": true
+}
