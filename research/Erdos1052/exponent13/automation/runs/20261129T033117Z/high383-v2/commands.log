@@ -1,0 +1,44 @@
++++[2026-11-29T03:32:19.406Z] dirname .oma/full-coverage/high383-v2/run.sh
+++[2026-11-29T03:32:19.413Z] cd .oma/full-coverage/high383-v2
+++[2026-11-29T03:32:19.415Z] pwd
++[2026-11-29T03:32:19.422Z] here=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2
+++[2026-11-29T03:32:19.424Z] cd /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../../..
+++[2026-11-29T03:32:19.426Z] pwd
++[2026-11-29T03:32:19.428Z] workspace=/workspace/scratch/3f23a8e73ac5
++[2026-11-29T03:32:19.430Z] export PATH=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback
++[2026-11-29T03:32:19.432Z] PATH=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback
++[2026-11-29T03:32:19.434Z] formal=/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures
++[2026-11-29T03:32:19.435Z] sourcezip=/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip
++[2026-11-29T03:32:19.437Z] cache=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache
++[2026-11-29T03:32:19.439Z] project=/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project
++[2026-11-29T03:32:19.448Z] lean=/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean
++[2026-11-29T03:32:19.450Z] target=EvenW383168C03
+++[2026-11-29T03:32:19.452Z] git hash-object /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip
++[2026-11-29T03:32:19.462Z] test 275cf6169d767db238017a52a3068948313af2fc = 275cf6169d767db238017a52a3068948313af2fc
++[2026-11-29T03:32:19.464Z] mkdir -p /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project
++[2026-11-29T03:32:19.478Z] cp --reflink=auto /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../high383-pass/cache/index.json /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache/index.json
+++[2026-11-29T03:32:19.485Z] git hash-object /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache/index.json
++[2026-11-29T03:32:19.498Z] test 29d88b50a6b3ae998c4f672363a1910eea5aca5c = 29d88b50a6b3ae998c4f672363a1910eea5aca5c
++[2026-11-29T03:32:19.502Z] cp -al /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../high383-pass/cache/blobs /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache/blobs
++[2026-11-29T03:32:19.511Z] python -m zipfile -e /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project
++[2026-11-29T03:32:19.729Z] mkdir -p /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay-state
++[2026-11-29T03:32:19.732Z] for x in objects stamps logs
++[2026-11-29T03:32:19.733Z] cp -al /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../high383-pass/project/replay-state/objects /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay-state/objects
++[2026-11-29T03:32:19.747Z] for x in objects stamps logs
++[2026-11-29T03:32:19.749Z] cp -al /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../high383-pass/project/replay-state/stamps /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay-state/stamps
++[2026-11-29T03:32:19.767Z] for x in objects stamps logs
++[2026-11-29T03:32:19.769Z] cp -al /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/../high383-pass/project/replay-state/logs /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay-state/logs
++[2026-11-29T03:32:19.774Z] python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/audit.py
+444 Lean source files; all 148 saved input fingerprints match; 48/148 classifier replay receipts at capture; all source hashes, target imports and both replay orders verified.
++[2026-11-29T03:32:20.489Z] python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/tools/checkpoint.py restore --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --destination /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project --target EvenW383168C03
+Restored 0 modules. 1 requested prerequisites require source replay.
+First required source rebuild: EvenW383168C03
++[2026-11-29T03:32:23.455Z] python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay.py --target EvenW383168C03 --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --object-audit
+Checking EvenW383168C03
+1 modules compiled, 28 verified cached modules. Targets: EvenW383168C03
+replaying EvenW383168C03
++[2026-11-29T03:32:45.145Z] python /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/tools/checkpoint.py build --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/cache --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --state /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/project/replay-state --report /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/build-report.json
+312/444 cached modules, 1 added, 16 immutable blobs, 89499429 compressed bytes
+index sha256 9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079
++[2026-11-29T03:33:05.374Z] date -u +%FT%T.%3NZ
+2026-11-29T03:33:05.376Z

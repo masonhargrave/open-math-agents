@@ -1,0 +1,7 @@
+Startup inspected the pinned owner backlog and 6 high-even fork snapshots. None contained 168C03. All pinned source/tool git blob hashes matched. Initial optional local mirror refresh command: git --git-dir=.oma/full-coverage/high-bridge-audit/pub.git fetch -q --filter=blob:none --depth=1 origin b32ca7ea81922dcf273ededf2ca4374cd60978f1. The mirror has no URL configured for origin; git reported "fatal: 'origin' does not appear to be a git repository" and "fatal: Could not read from remote repository." Recovery succeeded by resolving the connector-confirmed pin directly from the local promisor object database with git ls-tree and git cat-file; verified the complete snapshot directory at the pin. No lease or outstanding run for the target was seen. Reproduction requires only the fork's pinned sources, log, cache and official automation tooling.
+Traceback (most recent call last):
+  File "/workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high383-v2/publish.py", line 14, in <module>
+    assert set(saved['modules'])-set(prior['modules'])=={target}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+An initial python publish.py was invoked before checkpoint.py build had finished atomically installing the new receipt. The exact AssertionError above prevented all GitHub writes. After the build report was committed locally and its module diff was checked, the identical publisher was retried; the target was not recompiled.

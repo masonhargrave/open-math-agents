@@ -1,0 +1,17 @@
+{
+  "run": "20261129T033117Z",
+  "step": "high383-v2",
+  "completed_at": "2026-11-29T03:33:13.659876+00:00",
+  "inputs_git": {
+    "source": "275cf6169d767db238017a52a3068948313af2fc",
+    "index": "29d88b50a6b3ae998c4f672363a1910eea5aca5c"
+  },
+  "snapshot_sha256": "9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079",
+  "completed": [
+    "EvenW383168C03"
+  ],
+  "result": "Canonical Lean replay succeeded from validated restored ancestors, leanchecker -v replayed the declaration successfully, and the canonical checkpoint builder independently validated the new receipt.",
+  "module_count": 312,
+  "classifier_count": 76,
+  "recovery": "Read automation/README.md from this commit, fetch the archived high-even/sources.zip, restore this exact high-even/snapshots/9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079.json with its immutable blobs using tools/checkpoint.py restore. Recheck the current canonical index and live leases, then use the canonical high_even_pass.py for another not-yet-replayed leaf."
+}
