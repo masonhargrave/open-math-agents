@@ -1,10 +1,10 @@
 {
-  "checked_utc": "2026-11-29T04:05:20.426280+00:00",
+  "checked_utc": "2026-11-29T04:09:10.539280+00:00",
   "verified": [
+    "CutBoundary",
     "Obstruction"
   ],
   "candidate": [
-    "CutBoundary",
     "RootCount",
     "RootMass",
     "SeedCharge",
@@ -12,5 +12,18 @@
   ],
   "command": "lean -j1 -o MODULE.olean MODULE.lean using stock 4.33.1 and pinned mathlib, in order CutBoundary, RootCount, RootMass; for RootMass also restore the earlier eight-module forest archive.",
   "parent_package": "4b18de0030dbc3041ee5c0f1cd93f360748d0aef",
-  "recovery": "Use the repository toolchain. During shared-run load the local Lake environment lookup stalled and was interrupted before compiler startup. A direct call to the identical pinned Lean binary and dependency paths was used for the retry. See exact error logs on individual candidate modules if any."
+  "recovery": "Use the repository toolchain. During shared-run load the local Lake environment lookup stalled and was interrupted before compiler startup. A direct call to the identical pinned Lean binary and dependency paths was used for the retry. See exact error logs on individual candidate modules if any.",
+  "source_sha256": {
+    "CutBoundary": "1e5c32c60f3c3a5fef4195f2727d52b9bb7ba579503e25f9dc748d6dc6b8e935",
+    "RootCount": "5fb1e3280f2a32b8384771fb0a85f98233685b5897628e6fb6672b85848e8f1b",
+    "RootMass": "f4f36e7761421ff4120dfe7d67d1ece20bf87143226e26723a62ece5c4d13ed7",
+    "SeedCharge": "e94ce359bbdcd297754e79ece17e5ee8c5fc15b03cefefe7cb041705e8ec8184",
+    "SeedRootCount": "eb82a4a4ddabe5dab96682e2a8083e708480f41bebc0ac602d873d25e30a2cf7",
+    "Obstruction": "75deba7941df225c511b65a3feb9258c6987075648447a3fed32fe98f7dcbae7"
+  },
+  "passed_log_sha256": {
+    "CutBoundary": "8ab4c2ea1a3b0c35152feb8c148df5e8875a8d3e76c8407dff6f5225d17b021c",
+    "Obstruction": "a53b519f77f8538f24b82a3798a59a04dd1e6c08c8fa8822a8e8381370a7f82b"
+  },
+  "checked_replay": "MATHLIB_ROOT=/path/to/pinned/formal-conjectures bash replay.sh /path/to/new-output-directory"
 }

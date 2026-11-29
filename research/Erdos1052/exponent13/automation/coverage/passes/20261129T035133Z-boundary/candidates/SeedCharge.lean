@@ -7,8 +7,8 @@ theorem reserved_budget {U : Finset ℕ} {X Y r : ℕ} (prime : ∀ p∈U,p.Prim
     (eqn : X*(∏ q∈U,(q+1))=Y*(∏ q∈U,q)) :
     X.factorization r + (suppliers U r).card ≤ Y.factorization r + (if r∈U then 1 else 0) := by
   classical
-  have nz : (∏ p∈U,p) ≠ 0 := (Finset.prod_pos fun p h => (prime p h).pos).ne'
-  have nu : (∏ p∈U,(p+1)) ≠ 0 := (Finset.prod_pos fun p _ => Nat.succ_pos p).ne'
+  have nz : (∏ p∈U,p) ≠ 0 := Finset.prod_ne_zero_iff.mpr (fun p h => (prime p h).ne_zero)
+  have nu : (∏ p∈U,(p+1)) ≠ 0 := Finset.prod_ne_zero_iff.mpr (fun p _ => Nat.succ_ne_zero p)
   have value := congrArg (fun v:ℕ=>v.factorization r) eqn
   simp only [Nat.factorization_mul px.ne' nu,Nat.factorization_mul py.ne' nz,
      Finsupp.add_apply,Nat.factorization_prod_apply (fun q (_ : q∈U) => Nat.succ_ne_zero q),
@@ -26,8 +26,9 @@ theorem reserved_budget {U : Finset ℕ} {X Y r : ℕ} (prime : ∀ p∈U,p.Prim
            intro q hq
            exact pr.factorization_pos_of_dvd (Nat.succ_ne_zero q) (Finset.mem_filter.mp hq).2
          _ ≤ _ := Finset.sum_le_sum_of_subset (Finset.filter_subset _ _)
+  change X.factorization r+(∑ q∈U,(q+1).factorization r)=Y.factorization r+(∑ q∈U,q.factorization r) at value
   rw [ones] at value
-  omega
+  exact (Nat.add_le_add_left low _).trans_eq value
 
 
 theorem three_reserved {U : Finset ℕ} {a : ℕ}

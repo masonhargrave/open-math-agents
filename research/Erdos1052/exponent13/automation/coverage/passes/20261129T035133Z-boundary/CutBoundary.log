@@ -1,0 +1,2 @@
+'OMA.CutBoundary.normalized_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.CutBoundary.crossing_uses_tip' depends on axioms: [propext, Classical.choice, Quot.sound]

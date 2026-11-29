@@ -39,7 +39,7 @@ theorem roots_with_odd_factor {C U tips : Finset ℕ} {a : ℕ}
   rw [f3] at b3; rw [f11] at b11; rw [f31] at b31
   have s3 : (S 3).card≤6 := by
     have b23 : 23∉S 3 := fun h=>c23 (mem_filter.mp h).1
-    have b47 : 47∉insert 23 (S 3) := by simpa [S,suppliers,c47]
+    have b47 : 47∉insert 23 (S 3) := by simp [S,suppliers,c47]
     have ss : insert 47 (insert 23 (S 3)) ⊆ suppliers U 3 := by
       apply insert_subset_iff.mpr
       refine ⟨mem_filter.mpr ⟨u47,by decide⟩,?_⟩
@@ -82,7 +82,7 @@ theorem ten_roots {U : Finset ℕ} {a : ℕ}
     (C.filter (fun q=>ordinaryRoot C q ∧ hasOddFactor q)).card ≤ 10 := by
   classical
   let tips:Finset ℕ:={23,47}
-  have ts : tips⊆U := by simp [tips,u23,u47]
+  have ts : tips⊆U := insert_subset_iff.mpr ⟨u23,singleton_subset_iff.mpr u47⟩
   apply (roots_with_odd_factor (C:=U \ tips) (tips:=tips) prime E sdiff_subset ts u23 u47
       (by simp [tips]) (by simp [tips]) ?_).trans
   · decide
