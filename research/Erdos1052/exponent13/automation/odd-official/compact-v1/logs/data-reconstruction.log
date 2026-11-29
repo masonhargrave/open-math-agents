@@ -1,0 +1,3 @@
+states 295 primes 619 edge labels 208 max edge 4861880680471
+trees Counter({'split': 3808, 'high': 1627, 'local': 1155, 'low': 1028, 'open': 293}) max local b 260
+field bytes {'primes': 2977, 'children': 2076, 'stateCutoffs': 4202, 'initialSupport': 6833, 'inventories': 12207, 'trees': 14490, 'leafFloors': 66168} total 108953
