@@ -210,14 +210,16 @@ def launch(a,work,src,mathroot,lean,baseline,heartbeat):
     pump=[sys.executable,pumpfile,*arg,'--baseline',base,'--publisher',TOOLS/'publish_parallel.py',
           '--launcher',launchfile,'--journal',run/'publication','--run-id',a.run_id,
           '--watch-seconds','2147483647','--producer-done',done,'--max-final-retries','3']
-    for path in (launchfile,pumpfile,TOOLS/'publish_parallel.py'):
+    guard=TOOLS/'replay_process_guard.py'
+    for path in (launchfile,pumpfile,TOOLS/'publish_parallel.py',guard):
         if not path.is_file():raise FileNotFoundError('Missing portable component '+str(path))
     print('$ '+shlex.join(map(str,pump)),flush=True)
-    publisher=subprocess.Popen(list(map(str,pump)),start_new_session=True)
+    guarded=[sys.executable,str(guard),str(os.getpid())]
+    publisher=subprocess.Popen(guarded+list(map(str,pump)),start_new_session=True)
     worker=None
     try:
         print('$ '+shlex.join(map(str,cmd)),flush=True)
-        worker=subprocess.Popen(list(map(str,cmd)),start_new_session=True)
+        worker=subprocess.Popen(guarded+list(map(str,cmd)),start_new_session=True)
         while worker.poll() is None:
             if publisher.poll() is not None: raise RuntimeError('Checkpoint pump exited before the coordinator: '+str(publisher.returncode))
             heartbeat()
