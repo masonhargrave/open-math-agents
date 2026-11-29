@@ -1,0 +1,24 @@
+{
+  "run_id": "diagnostic-20261128",
+  "stage": "deliberate error-recording test",
+  "started_utc": "2026-11-29T01:48:48.063216+00:00",
+  "cwd": "/workspace/scratch/3f23a8e73ac5",
+  "argv": [
+    "python3",
+    "-c",
+    "import sys; print(\"Intentional recovery drill: simulated Lean step failed\", file=sys.stderr); sys.exit(7)"
+  ],
+  "command": "python3 -c 'import sys; print(\"Intentional recovery drill: simulated Lean step failed\", file=sys.stderr); sys.exit(7)'",
+  "completed_work": [
+    "Public backlog and owner identity verified; both low-even verdicts recovered"
+  ],
+  "recovery": "This test intentionally exits 7. Normal research should restore high-even/sources.zip and the latest compatible cache before resuming the next unverified module.",
+  "timeout_seconds": 15,
+  "status": "failed",
+  "returncode": 7,
+  "finished_utc": "2026-11-29T01:49:30.451830+00:00",
+  "error": "Intentional recovery drill: simulated Lean step failed\n",
+  "output_parts": [
+    "command-output.gz.part000"
+  ]
+}
