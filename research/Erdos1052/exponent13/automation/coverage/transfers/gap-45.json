@@ -3568,7 +3568,7 @@
       "desk_solved": true,
       "checked_main": "ce90ac39b5b0f1102e81e07879970fe5c365b51a",
       "merged_proof": "https://github.com/lefttosolve2/open-math-agents/blob/ce90ac39b5b0f1102e81e07879970fe5c365b51a/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.lean",
-      "transfer": "The target constructs the very residual set and identity required to use the lemma.",
+      "transfer": "The original premises require 11∤n and the exponent-13 condition forces 11∣n. This also removes every proposed input to the existential support-construction task.",
       "arithmetic": [],
       "uniform_total_residual_count_ceiling": null,
       "next_action": "Reuse the upstream proof; no new gap calculation is needed."

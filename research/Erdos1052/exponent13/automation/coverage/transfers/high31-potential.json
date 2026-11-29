@@ -1,0 +1,49 @@
+[
+  {
+    "least_prime": 47,
+    "charged_budget": 6,
+    "multiplier": "174/173",
+    "check_small_q_strictly_below": 173,
+    "positive_excess_primes": [
+      53,
+      71,
+      131
+    ],
+    "product_of_excesses": "294896286652979/293219940556913",
+    "charged_upper": "513216/492953",
+    "zero_lower": "1604088298081689272320000000000000/1598717819721500622388024569850539",
+    "gap_denominator": 298
+  },
+  {
+    "least_prime": 53,
+    "charged_budget": 4,
+    "multiplier": "192/191",
+    "check_small_q_strictly_below": 191,
+    "positive_excess_primes": [
+      71,
+      131,
+      173
+    ],
+    "product_of_excesses": "424545412159/421808832512",
+    "charged_upper": "1653696/1609073",
+    "zero_lower": "47235280947767190487040000000000000/46362816771923518049252712525665631",
+    "gap_denominator": 54
+  },
+  {
+    "least_prime": 61,
+    "charged_budget": 7,
+    "multiplier": "282/281",
+    "check_small_q_strictly_below": 281,
+    "positive_excess_primes": [
+      71,
+      131,
+      173,
+      191,
+      263
+    ],
+    "product_of_excesses": "884486581469513026048/871268496186870493961",
+    "charged_upper": "23637957083136/22712826486529",
+    "zero_lower": "24174319262117549739868160000000000000/23969576271084458831463652375769131227",
+    "gap_denominator": 118
+  }
+]
