@@ -1,0 +1,19 @@
+# A literature check for the exponent-13 transfer
+
+Reviewed 2026-11-29 UTC. The target is a uniform bound on the exponent of 2 in unitary perfect numbers with the sole repeated odd prime power equal to 3^13.
+
+| Source | Exact role for this problem |
+| --- | --- |
+| [Subbarao and Warren (1966), Theorems 3 and 4](https://doi.org/10.4153/CMB-1966-018-4) | Finiteness for a fixed 2-component or a fixed number of distinct prime factors. For the second condition a bound on the total support suffices. For the first condition bounding the 2-component is precisely the present task. |
+| [Goto (2007)](https://doi.org/10.1216/rmjm/1194275935) | If n is unitary perfect and has k distinct prime divisors, then n < 2^(2^k). In particular v₂(n) < 2^k. A proof of a cap K on the total support would give the explicit bound 2^K on the exponent, including multiplicities. |
+| [Tang and Yang (2016)](https://doi.org/10.11845/sxjz.2014133b) | Equation (1) recalls Goto's component-count estimate. Theorem 2 bounds the number of unitary k-perfect integers of bounded support size. Neither supplies the missing bound on support size from the single repeated component. |
+| [Wall (1988)](https://www.fq.math.ca/Scanned/26-4/wall.pdf) | A new example must have at least nine odd prime-power components. The paper also bounds the smallest unknown component using a known partial abundancy and a cap on the remaining component count. |
+| [Graham (1989)](https://www.mathstat.dal.ca/FQ/Scanned/27-4/graham.pdf) | Exactly three unitary perfect numbers have squarefree odd part. Reverse chains from Mersenne prime divisors and upper bounds on their total abundancy are relevant to squarefree parts of a larger argument. |
+| [Jennifer DeBoer (1993), pp. 601–607](https://www.pme-math.org/journal/issues/PMEJ.Vol.9.No.9.pdf) | Classifies the sole repeated odd part 3², with remaining odd primes simple and different from 3. The only solution is 90. Forced cancellation, incompatible sources, splitting of the dyadic exponent into residue classes and a Mersenne-chain tail bound give a historically validated test. The case 3² is already acknowledged in the project's low-even notes and neighboring contributors' research. |
+| [Maciejewski, May 2026, v2, Sections 1–4](https://arxiv.org/html/2605.20475v2) | The enumeration imposes base primes ≤2000 and exponents ≤6. The bounded elimination stops at a=10000. Proposition 1 asserts that every support prime is 3-Higgs. Its proof uses p−1 dividing p^e+1 for odd e, which already fails for p=7 and e=1. The product identity only forces divisors of p^e+1. No unconditional all-support-3-Higgs premise is available from that step. The valuation accounting for components with certified exact exponents can be used independently. |
+
+The exact fixed-support bound is logically useful across all exponent-13 branches. A graph argument could aim to bound the total number of simple primes through a bound on both the number of roots and their descendant paths. Bounding only the number of distinct divisors of a, or the number of primes paying into the repeated prime, does not meet Goto's hypothesis.
+
+In the present arithmetic family, 3^13+1 = 4 × 398581 and 398581+1 = 2 × 17 × 19 × 617. The first odd factor is prime and simple under the hypotheses, so 17 must divide any hypothetical n. Since 17−1 = 2^4, the prime 17 is not 3-Higgs in the preprint's convention. A truly unconditional all-support-3-Higgs theorem would settle this family immediately. This observation supplies neither such a theorem nor a counterexample to it.
+
+Direct searches checked the terms unitary perfect, fixed number of components, largest odd component, one repeated odd prime, Graham, DeBoer, and unitary multiperfect, including available preprints. The reviewed papers did not give an unconditional uniform bound on v₂ in the sole-3^13 family. This records the scope of a literature search, not a priority claim.

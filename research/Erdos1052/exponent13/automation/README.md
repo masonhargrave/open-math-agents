@@ -2,6 +2,10 @@
 
 The authoritative copy is the research/erdos1052-exponent13 branch of masonhargrave/open-math-agents. Start each run from a newly resolved commit on this branch. The research directory is research/Erdos1052/exponent13. SUBMISSIONS.md tracks upstream targets, verified proofs, verdicts and open cases.
 
+## Community work and literature
+
+Consult the [exponent-13 coverage review](coverage/README.md) during each scheduled pass. It records open regions, which exact statements other contributors have proved, and published theorems that can replace work. Refresh a different open region in depth on successive passes and keep the certificate and submission queues moving.
+
 ## High-even 383
 
 In the automation directory, high-even/sources.zip contains all 444 local Lean modules, their dependency order, 148 original classifier fingerprints, verification logs, the Lean version and the Lake manifest. The external compiler and Mathlib packages are pinned to version and commit. The archive contains the original-number theorem conditional on the classifier, plus the proposed instantiation. A passing partial checkpoint certifies the listed modules. Verify the final theorem and its axiom report before calling the branch closed.

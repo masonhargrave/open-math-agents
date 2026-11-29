@@ -1,0 +1,2 @@
+'Exponent13Research.WallExample.exact_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exponent13Research.WallExample.sources_of_five' depends on axioms: [propext]
