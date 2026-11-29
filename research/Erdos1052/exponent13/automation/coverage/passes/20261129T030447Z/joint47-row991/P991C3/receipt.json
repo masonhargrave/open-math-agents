@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-29T03:33:01.877323+00:00",
+  "module": "P991C3",
+  "object_sha256": "aacd42304cafd38b24c62c0fed43c0bd74a578bcaa03e8cdab219e712a86a82d",
+  "source_sha256": "da78db28ee8793c53187bb16a86525c5baee6407a078788c20c1193ee1610f0b",
+  "key": "7baac4977446fe32b036271fd0568dfbf516f1d0ac56e4876fa59609b44c8444",
+  "command": "lean -j1 -o P991C3.olean P991C3.lean",
+  "base_index_sha": "0cec3d22dbf458f992a9c280973ecabd5a59b231",
+  "base_commit": "baf087323b4dce61e8e895373da917c4ddfba978",
+  "modules_in_updated_index": 976,
+  "source_blob": "7d56e3bbec8d38b9247348f9fadecab7a0704780",
+  "verification": "successful compiler exit, additional theorem axiom audit; exact original-number row remains open",
+  "recovery": "Restore automation/joint-47/sources.zip and cache/index.json, verify the immutable blob hashes and continue the next missing P991C module in manifest dependency order."
+}
