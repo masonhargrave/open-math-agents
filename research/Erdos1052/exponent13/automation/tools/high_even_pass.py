@@ -13,7 +13,7 @@ from zipfile import ZipFile
 from fork_sync import fetch, head, git_hash, publish, key
 
 TOOLS=Path(__file__).resolve().parent
-INDEX='high-even/cache/index.json'
+
 
 def command(argv,cwd=None):
     cmd=list(map(str,argv)); print('$ '+shlex.join(cmd),flush=True)
@@ -31,6 +31,7 @@ def unpack(source, dest):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--work',required=True,type=Path)
+    parser.add_argument('--branch',choices=('high-even','joint-47'),default='high-even')
     parser.add_argument('--mathlib-root',type=Path)
     parser.add_argument('--max-modules',type=int,default=2)
     parser.add_argument('--soft-seconds',type=int,default=300)
@@ -40,10 +41,13 @@ def main():
     if a.max_modules<1 or a.soft_seconds<1:parser.error('positive budgets required')
     begin=time.monotonic()
     work=a.work.resolve(); version=head()[0]; project=work/'project'; copy=work/'fork'
-    fetch(copy,['high-even/sources.zip',INDEX],version)
-    src=copy/'high-even/sources.zip';cache=copy/'high-even/cache'; idx=copy/INDEX
+    folder=a.branch
+    index_path=folder+'/cache/index.json'
+    source_path=folder+'/sources.zip'
+    fetch(copy,[source_path,index_path],version)
+    src=copy/source_path;cache=copy/folder/'cache'; idx=copy/index_path
     info=json.loads(idx.read_text())
-    payloads=['high-even/cache/blobs/'+h+'.bin' for h in info['blobs']]
+    payloads=[folder+'/cache/blobs/'+h+'.bin' for h in info['blobs']]
     if payloads:fetch(copy,payloads,version)
     unpack(src,project)
     command([sys.executable,project/'audit.py'],cwd=project)
@@ -73,12 +77,12 @@ def main():
         updated=json.loads(idx.read_text())
         if name not in updated['modules']:raise RuntimeError('Completed module missing from checkpoint: '+name)
         with tempfile.TemporaryDirectory(dir=work) as staging:
-            stage=Path(staging); (stage/'high-even/cache/blobs').mkdir(parents=True)
-            shutil.copy2(idx,stage/INDEX)
+            stage=Path(staging); (stage/folder/'cache/blobs').mkdir(parents=True)
+            shutil.copy2(idx,stage/index_path)
             for h in set(updated['blobs'])-set(info['blobs']):
-                f=h+'.bin';shutil.copy2(cache/'blobs'/f,stage/'high-even/cache/blobs'/f)
+                f=h+'.bin';shutil.copy2(cache/'blobs'/f,stage/folder/'cache/blobs'/f)
             # The saved snapshot may advance in parallel. Never replace a newer checkpoint.
-            commit,_=publish(stage,'Checkpoint high-even module '+name,expected={INDEX:previous})
+            commit,_=publish(stage,'Checkpoint '+folder+' module '+name,expected={index_path:previous})
         print('Durably saved '+name+' at '+commit,flush=True)
         info=updated;done+=1
     print('Completed and published '+str(done)+' new modules.',flush=True)

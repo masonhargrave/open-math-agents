@@ -188,6 +188,67 @@ def verified_state(state, name, key):
     return contents, log, "replay-stamp"
 
 
+# Pinned here because these original workers predate replay-state stamps.
+# Future portable workers use verified_state instead.
+LAUNCHER_SHA = "df25bbb58fcac98c0a77786d075d86831355936ea3411fac7020835fa6a6db30"
+WORKERS = {"parallel.py":"beea6bd5b1cbd83776bdf2e311ec8e6cf85519992844f15f3a4732bf8d2c0bfa",
+           "replay.py":"aa4334af5268cde0d081627f3936119eeed77421ae11d48e3e8351a072452ba7"}
+PASS = re.compile(r"PASS ([1-9][0-9]*)/148 ([A-Za-z_][A-Za-z0-9_]*) ([0-9]+(?:\.[0-9]+)?)s\Z")
+
+
+def classifier_sources(mods):
+    return {n:m["sha256"] for n,m in mods.items() if m["snapshot_result"].startswith("classifier replay")}
+
+
+def live_receipts(args, mods, roots):
+    folder=args.live_classifier
+    if not folder:
+        return {}, {}
+    folder=folder.resolve()
+    inputs=classifier_sources(mods)
+    insist(len(inputs)==148 and json.loads((folder/"input-manifest.json").read_bytes())==inputs,
+           "live classifier input manifest differs from the 148 frozen source hashes")
+    frozen=digest(canonical(inputs))
+    for n,h in inputs.items():
+        insist(digest((folder/(n+".lean")).read_bytes())==h, f"live classifier source mismatch: {n}")
+    insist(digest((folder.parent/"check.sh").read_bytes())==LAUNCHER_SHA,"live Lean launcher changed")
+    pinned=folder.parents[2]/"resume/lean-4.33.1-linux/bin/lean"
+    insist(pinned.samefile(args.lean),"live worker binary differs from the validated compiler")
+    # Four external imports are resolved by the original configured path order.
+    external={d for n in inputs for d in mods[n]["imports"] if d not in inputs}
+    for dep in external:
+        expected=mods[dep]["historical_object_sha256"]
+        file=next((root/(dep+".olean") for root in roots if (root/(dep+".olean")).is_file()),None)
+        insist(file and digest(file.read_bytes())==expected, f"live external import differs: {dep}")
+    good=set((folder/"replay-good.txt").read_text().splitlines())
+    insist(good<=inputs.keys() and all(set(mods[n]["imports"]).intersection(inputs)<=good for n in good),
+           "live completion list is not closed under classifier imports")
+    found={}
+    for script,wsha in WORKERS.items():
+        insist(digest((folder/script).read_bytes())==wsha,f"live worker changed: {script}")
+        logfile=folder/(Path(script).stem+".log")
+        if not logfile.exists():
+            continue
+        for line in logfile.read_text().splitlines():
+            match=PASS.fullmatch(line)
+            if match and int(match[1])<=148 and match[2] in good:
+                found[match[2]]={"worker":script,"worker_sha256":wsha,"launcher_sha256":LAUNCHER_SHA,
+                                 "source_manifest_sha256":frozen,"pass_line":line}
+    return found,inputs
+
+
+def compiler_outputs(folder,name):
+    source=folder/(name+".lean"); obj=folder/(name+".olean"); log=folder/(name+".log")
+    paths=[source,obj,log]
+    def stat():
+        return [(p.stat().st_size,p.stat().st_mtime_ns) for p in paths]
+    before=stat()
+    insist(before[1][0]>0 and before[0][1]<=before[1][1],f"unusable worker object: {name}")
+    payload=obj.read_bytes(); stdout=log.read_bytes()
+    insist(before==stat() and not has_bad_log(stdout),f"worker output changed during snapshot: {name}")
+    return {name+".olean":payload},stdout,"classifier-worker"
+
+
 def build(args, data):
     mods, order, keys, logs, pins, family = data
     roots = list(args.object_root or [])
@@ -197,6 +258,7 @@ def build(args, data):
         local=module_from_spec(spec)
         spec.loader.exec_module(local)
         roots += local.paths
+    live,live_inputs=live_receipts(args,mods,roots)
     cache=args.cache.resolve()
     with lock(cache / ".build.lock"):
         index = get_index(cache,family,pins)
@@ -209,6 +271,8 @@ def build(args, data):
                 continue
             row=mods[n]
             result=verified_state(args.state,n,keys[n])
+            if result is None and n in live:
+                result=compiler_outputs(args.live_classifier,n)
             if result is None:
                 ok=row["snapshot_result"] in {"compiled object recorded","classifier replay passed"}
                 if not ok or not row.get("historical_object_sha256") or n not in logs:
@@ -236,6 +300,8 @@ def build(args, data):
             products={f:w.put(raw) for f,raw in sorted(objects.items())}
             index["modules"][n]={"key":keys[n],"source":row["sha256"],"products":products,
                                  "log":w.put(log),"receipt":provenance}
+            if provenance=="classifier-worker":
+                index["modules"][n]["worker_receipt"]=live[n]
         w.flush()
         index["order"]=[n for n in order if n in index["modules"]]
         verify(cache,index,data,check_payload=True)
@@ -286,7 +352,15 @@ def verify(cache,index,data,check_payload):
         r=names[n]
         insist(r["key"]==keys[n] and r["source"]==mods[n]["sha256"],"source or dependency identity mismatch: "+n)
         check_products(n,r["products"])
-        insist(r["receipt"] in {"replay-stamp","archived-compiler-receipt"} and HASH.fullmatch(r["log"]),f"invalid receipt: {n}")
+        insist(r["receipt"] in {"replay-stamp","archived-compiler-receipt","classifier-worker"} and HASH.fullmatch(r["log"]),f"invalid receipt: {n}")
+        if r["receipt"]=="classifier-worker":
+            detail=r["worker_receipt"]
+            line=PASS.fullmatch(detail["pass_line"])
+            inputs=classifier_sources(mods)
+            insist(n in inputs and line and line[2]==n and int(line[1])<=len(inputs)
+                   and detail["launcher_sha256"]==LAUNCHER_SHA
+                   and detail["worker_sha256"]==WORKERS.get(detail["worker"])
+                   and detail["source_manifest_sha256"]==digest(canonical(inputs)),f"invalid worker receipt: {n}")
         if r["receipt"]=="archived-compiler-receipt" and mods[n].get("historical_object_sha256"):
             insist(r["products"][n+".olean"]==mods[n]["historical_object_sha256"],"historical object differs: "+n)
             if n in logs:
@@ -363,6 +437,7 @@ def main():
         q.add_argument("--lean",required=True,type=Path)
         q.add_argument("--mathlib-root",required=True,type=Path)
         if command=="build":
+            q.add_argument("--live-classifier",type=Path,help="original high-even classifier directory with pinned PASS receipts")
             q.add_argument("--inventory",type=Path,help="trusted local resolver defining a paths list")
             q.add_argument("--object-root",type=Path,action="append",help="local historical object directory")
             q.add_argument("--state",type=Path,help="existing replay-state with dependency-aware stamps")

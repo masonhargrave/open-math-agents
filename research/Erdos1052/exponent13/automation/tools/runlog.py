@@ -70,6 +70,9 @@ def run():
         log=safe_text(output.read().decode('utf-8',errors='replace'))
     record.update(status='completed' if code==0 else 'failed',returncode=code,finished_utc=now())
     if code!=0 and 'error' not in record:record['error']=log[-8000:] or f'Process exited with status {code} without diagnostic output.'
+    record['completed_work'] += [line for line in log.splitlines() if line.startswith('Durably saved ')]
+    commands=[line[2:] for line in log.splitlines() if line.startswith('$ ')]
+    if code!=0:record['last_command']=commands[-1] if commands else record['command']
     data=gzip.compress(log.encode(),mtime=0)
     parts=[]
     for i,offset in enumerate(range(0,len(data),8_000_000)):
