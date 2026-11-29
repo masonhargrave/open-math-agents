@@ -1,0 +1,16 @@
+test_active_coordinator_guard (test_portable_pass.PortableTests.test_active_coordinator_guard) ... ok
+test_argument_routing (test_portable_pass.PortableTests.test_argument_routing) ... ok
+test_fork_conflict_ends_before_any_restore (test_portable_pass.PortableTests.test_fork_conflict_ends_before_any_restore) ... Existing replay prior already covers the requested modules.
+ok
+test_lease_overlap_expiry_and_honest_release (test_portable_pass.PortableTests.test_lease_overlap_expiry_and_honest_release) ... ok
+test_previous_defaults_and_explicit_budgets (test_portable_pass.PortableTests.test_previous_defaults_and_explicit_budgets) ... ok
+test_restore_checks_pinned_canonical_before_using_immutable_sibling (test_portable_pass.PortableTests.test_restore_checks_pinned_canonical_before_using_immutable_sibling) ... ok
+test_supervisor_forwards_flags_and_drains (test_portable_pass.PortableTests.test_supervisor_forwards_flags_and_drains) ... $ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/tmpng4v4p__/tools/checkpoint_pump.py --work /tmp/tmpng4v4p__ --tools /tmp/tmpng4v4p__/tools --source /tmp/tmpng4v4p__/source --lean /tmp/tmpng4v4p__/unexecuted-lean --mathlib-root /tmp/tmpng4v4p__ --baseline /tmp/tmpng4v4p__/runs/demo/baseline.json --publisher /tmp/tmpng4v4p__/tools/publish_parallel.py --launcher /tmp/tmpng4v4p__/tools/parallel_high_even.py --journal /tmp/tmpng4v4p__/runs/demo/publication --run-id demo --watch-seconds 2147483647 --producer-done /tmp/tmpng4v4p__/runs/demo/producer-done --max-final-retries 3
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /tmp/tmpng4v4p__/tools/parallel_high_even.py --work /tmp/tmpng4v4p__ --tools /tmp/tmpng4v4p__/tools --source /tmp/tmpng4v4p__/source --lean /tmp/tmpng4v4p__/unexecuted-lean --mathlib-root /tmp/tmpng4v4p__ --jobs 3 --budget-seconds 300 --max-modules 1 --target A --reserve C
+ok
+test_target_closure (test_portable_pass.PortableTests.test_target_closure) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.016s
+
+OK
