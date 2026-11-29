@@ -1,0 +1,275 @@
+[
+  {
+    "critical_equiduration_depth": 12,
+    "direct_unfinished_consumers": 31,
+    "name": "EvenSharp383Large000Data",
+    "source_bytes": 452296,
+    "unfinished_cone_size": 33
+  },
+  {
+    "critical_equiduration_depth": 12,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C07",
+    "source_bytes": 24233,
+    "unfinished_cone_size": 12
+  },
+  {
+    "critical_equiduration_depth": 11,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C22",
+    "source_bytes": 23283,
+    "unfinished_cone_size": 12
+  },
+  {
+    "critical_equiduration_depth": 11,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C23",
+    "source_bytes": 25159,
+    "unfinished_cone_size": 11
+  },
+  {
+    "critical_equiduration_depth": 11,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C08",
+    "source_bytes": 25417,
+    "unfinished_cone_size": 11
+  },
+  {
+    "critical_equiduration_depth": 10,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C24",
+    "source_bytes": 25683,
+    "unfinished_cone_size": 10
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C01",
+    "source_bytes": 23907,
+    "unfinished_cone_size": 10
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C05",
+    "source_bytes": 24586,
+    "unfinished_cone_size": 10
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C02",
+    "source_bytes": 23176,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C06",
+    "source_bytes": 24058,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C03",
+    "source_bytes": 24803,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C11",
+    "source_bytes": 25521,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 9,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C04",
+    "source_bytes": 25590,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 8,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C17",
+    "source_bytes": 23658,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 8,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C27",
+    "source_bytes": 25620,
+    "unfinished_cone_size": 9
+  },
+  {
+    "critical_equiduration_depth": 8,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C25",
+    "source_bytes": 24007,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 8,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C19",
+    "source_bytes": 24254,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 8,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C26",
+    "source_bytes": 25664,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C15",
+    "source_bytes": 22872,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 3,
+    "name": "EvenW383000C14",
+    "source_bytes": 25093,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C20",
+    "source_bytes": 25710,
+    "unfinished_cone_size": 8
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C00",
+    "source_bytes": 21951,
+    "unfinished_cone_size": 7
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383000C18",
+    "source_bytes": 24152,
+    "unfinished_cone_size": 7
+  },
+  {
+    "critical_equiduration_depth": 7,
+    "direct_unfinished_consumers": 2,
+    "name": "EvenW383000C16",
+    "source_bytes": 25001,
+    "unfinished_cone_size": 7
+  },
+  {
+    "critical_equiduration_depth": 3,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383168C03",
+    "source_bytes": 4066,
+    "unfinished_cone_size": 3
+  },
+  {
+    "critical_equiduration_depth": 3,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenW383099C01",
+    "source_bytes": 25587,
+    "unfinished_cone_size": 3
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group36",
+    "source_bytes": 150320,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group37",
+    "source_bytes": 161887,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group38",
+    "source_bytes": 165600,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group39",
+    "source_bytes": 174398,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group40",
+    "source_bytes": 174969,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group41",
+    "source_bytes": 195247,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group42",
+    "source_bytes": 208718,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Large091",
+    "source_bytes": 215762,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group43",
+    "source_bytes": 216023,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group44",
+    "source_bytes": 229937,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group46",
+    "source_bytes": 280228,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Group45",
+    "source_bytes": 281099,
+    "unfinished_cone_size": 2
+  },
+  {
+    "critical_equiduration_depth": 2,
+    "direct_unfinished_consumers": 1,
+    "name": "EvenSharp383Large100",
+    "source_bytes": 659221,
+    "unfinished_cone_size": 2
+  }
+]
