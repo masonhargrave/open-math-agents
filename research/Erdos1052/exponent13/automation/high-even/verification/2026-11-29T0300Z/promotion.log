@@ -1,0 +1,15 @@
+Inputs verified. Fork high-even source archive SHA256 91705cf46f7a3e36577a35f07275654fdf0baac4bd72e8fcb00403c81eb9c7a5; 14 immutable packs
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/merge_checkpoint.py --cache /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-bridge-audit/primary --incoming /workspace/scratch/3f23a8e73ac5/.oma/full-coverage/high-bridge-audit/donor --source /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/sources.zip --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --index-sha256 c471fff4ce394314c276ee668509a9a1c1f16355c97eeb3011559315072013c6 --incoming-sha256 3ea3e03723cb28921590a5ca87132f0ec08105a10c20080effcc8e4e27ba2100
+{
+  "added_modules": [
+    "EvenSharp383Group35",
+    "EvenW383000C10",
+    "EvenW383000C30"
+  ],
+  "added_blobs": [
+    "37da1b2bc09fbe7a4b22c3f98d91a6ecd73d9d0be4fd8f5dffd2459e5fbeac6d"
+  ],
+  "retained_primary_outputs_on_overlap": [],
+  "total_modules": 310,
+  "index_sha256": "815bbd7508269d6e0d8001c6e4e6ce391927482614096d0e0c0418b3c32c0e44"
+}
