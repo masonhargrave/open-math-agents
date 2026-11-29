@@ -1,0 +1,29 @@
+{
+  "run_id": "manual-cold-20261128",
+  "stage": "cold high-even 383 research pass",
+  "started_utc": "2026-11-29T01:53:42.882531+00:00",
+  "cwd": "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/fork-cold-hz8b6p",
+  "argv": [
+    "python3",
+    "tools/high_even_pass.py",
+    "--work",
+    "/workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/fork-cold-hz8b6p/proof",
+    "--mathlib-root",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures",
+    "--max-modules",
+    "1"
+  ],
+  "command": "python3 tools/high_even_pass.py --work /workspace/scratch/3f23a8e73ac5/.oma/current-check/automation-resume/fork-cold-hz8b6p/proof --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --max-modules 1",
+  "completed_work": [
+    "Loaded four tools from commit c7eee08e6dd1f91c21140e57b6669a06a9bac210; only the external pinned Mathlib toolchain is preinstalled"
+  ],
+  "recovery": "Read the failed result and compiler output on the fork, fetch the latest source bundle and cache, then rerun the first unverified module with high_even_pass.py.",
+  "timeout_seconds": 600,
+  "status": "failed",
+  "error": "Research step exceeded its 600-second time budget.",
+  "returncode": 124,
+  "finished_utc": "2026-11-29T02:04:21.689286+00:00",
+  "output_parts": [
+    "command-output.gz.part000"
+  ]
+}
