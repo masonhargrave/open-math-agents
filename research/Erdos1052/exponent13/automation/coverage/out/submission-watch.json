@@ -1,0 +1,384 @@
+{
+  "checked_utc": "2026-11-29T03:16:30.900Z",
+  "search_note": "Public title search for open PRs capped at 100 fuzzy hits, followed by prefix filtering and independent PR metadata and full changed-file lookups. Other known PRs were checked explicitly. This is a positive inventory; recheck exact paths before new submissions.",
+  "pull_requests": [
+    {
+      "number": 44622,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "athenasgarden",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2",
+      "head_sha": "dc9be81a15cd93bd9a66aba1cf95c68f97ca5c5d",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/44622",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 42137,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "PianothShaveck",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1",
+      "head_sha": "e3b77ed1b454658350f3221c0ab93c6f3466edff",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/42137",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 56542,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "etgbrown",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H4",
+      "head_sha": "f50b70ddaf65063d6377b51beb58fd451cc74175",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/56542",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H4.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 53869,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "loud-whisper",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+      "head_sha": "17334c079fb802be6b550c056259686c97561f69",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/53869",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 56116,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "sobrien032",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H2.R1",
+      "head_sha": "6e21a866e9e92015ae4eda5132e886fdeb41a0ba",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/56116",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55808,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "archittyagi06",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H3.R1",
+      "head_sha": "450e162ac1d6fadf135868274810b34ab2637634",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55808",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H3.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 54823,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "rodolfoquint",
+      "title": "Proof: Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H4",
+      "head_sha": "7b6086fadb800cd26cde0d6c7dd80b791e7860f9",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/54823",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H4.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 54414,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "RGerhardt-Pressmind",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1",
+      "head_sha": "5343426cdb8134d6521b706ed9c3bd66b3d98eec",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/54414",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 51770,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "rodolfoquint",
+      "title": "Proof: Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1",
+      "head_sha": "4856d3ac7e2f74443205859802cb3c1794d9f43b",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51770",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 57047,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "masonhargrave",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1",
+      "head_sha": "b7605828d4e971be6d172f4f7c5b6a00add3e601",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/57047",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 57045,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "masonhargrave",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1",
+      "head_sha": "9bbe712f27e9b4ab3e2b5e6641a52afa92e9c85f",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/57045",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 56047,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "Rexarrior",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+      "head_sha": "eb5c3242d0a3d33b000ae46b50b9a1d76f66e0ec",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/56047",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55556,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1",
+      "head_sha": "581860ca6d596bf283bb52809a76804aa48910de",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55556",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55539,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1",
+      "head_sha": "edf28dd10770ca53585510bf5a9f69e1168014a4",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55539",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55519,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1",
+      "head_sha": "5035682bd1b04e88f7d434285a87e2313e4e3343",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55519",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55389,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1",
+      "head_sha": "361f4629731a99575162094a45089e4868c60a6b",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55389",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55357,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1",
+      "head_sha": "910391a5ff61a4af49bfa6c6e073c062d564f333",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55357",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55330,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1",
+      "head_sha": "b8ed0460a84232fca070c1460d23df069c9b5a09",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55330",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55302,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1",
+      "head_sha": "9e889e4677ff66398f86f176585ceffde944f835",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55302",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 55275,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "b-ionut-r",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1",
+      "head_sha": "f82d4e5ba681953efadd0e2c226fae3a00480419",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/55275",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 41677,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T22:39:46Z",
+      "author": "npnelson",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2",
+      "head_sha": "b15582b0141a0c20b950cf0f7a624f7135a66b43",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41677",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 47435,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T01:14:05Z",
+      "author": "lukezirngibl",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3",
+      "head_sha": "38b559b5e4aa5fe557a168b758a79c62ab623971",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47435",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R3.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 48667,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T01:46:03Z",
+      "author": "aroth01",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H3",
+      "head_sha": "b493e89f2eaf3b76171c4a7d228e89b69506d8eb",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48667",
+      "paths": [
+        "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H3.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 51917,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T02:52:36Z",
+      "author": "masonhargrave",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1",
+      "head_sha": "31f606b25d2d50abc5eb3c1ef942231aa826e82d",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51917",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 51942,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T02:52:58Z",
+      "author": "masonhargrave",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1",
+      "head_sha": "5c9eb2afd9215dc1c58ac197def7956f3d337ad6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51942",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2.R1.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 52641,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T03:09:07Z",
+      "author": "masonhargrave",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2",
+      "head_sha": "55bc2ec3438a8308ed0a6d8951ca34d6c0f2ea5f",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52641",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.lean"
+      ],
+      "changed_files": 1
+    },
+    {
+      "number": 48327,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-29T01:37:49Z",
+      "author": "RGerhardt-Pressmind",
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1",
+      "head_sha": "a028a9a634593167ff83fafd9b9c05532f4a7a29",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48327",
+      "paths": [
+        "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean"
+      ],
+      "changed_files": 1
+    }
+  ]
+}

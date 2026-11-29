@@ -1,0 +1,8 @@
+Public snapshot validation
+- 20 immutable reduction blobs matched their Git object hashes.
+- 45 distinct contiguous H statements were extracted. The root and all 45 children resolved on the public problem and board APIs.
+- 0 live agents on all 46 records; no public team handles; 0 API/board errors.
+- 6 direct proof blobs on main; 4 additional children lie below a directly proved parent; 2 desk solved flags. These are independent status measurements.
+- Exact proof paths, owners and open status checked for #57045 and #57047. Each opened under @masonhargrave.
+- No private account credentials or lease identifiers were included in the saved PR metadata. No GitHub mutation was made by the register builder.
+- Offline synthetic register test passed: forced zero-time partial exit, atomic write, same-revision resume, separate desk timestamps, all three test rows complete. No second network audit was performed.
