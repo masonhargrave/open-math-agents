@@ -2,8 +2,8 @@
   "run_id": "20261129T033201Z-throughput",
   "resource": "high-even-full",
   "state": "active",
-  "renewed_at": "2026-11-29T03:56:28.008782+00:00",
-  "expires_at": "2026-11-29T04:08:28.008782+00:00",
+  "renewed_at": "2026-11-29T03:59:33.075682+00:00",
+  "expires_at": "2026-11-29T04:11:33.075682+00:00",
   "journal": "automation/runs/20261129T033201Z-throughput",
   "included_external_shard": "EvenSharp383Large168",
   "recovery": "Restore the newest compatible union from high-even/snapshots. Each worker receipt includes separate compiler and kernel output."
