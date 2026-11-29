@@ -1,0 +1,83 @@
+{
+  "target": "EvenSharp383Large168",
+  "target_source": {
+    "historical_log": null,
+    "imports": [
+      "Edges383",
+      "HighSharpStrong",
+      "HighBoxes",
+      "Sharp383TransitionViews",
+      "HighBoxes",
+      "EvenW383168C00",
+      "EvenW383168C01",
+      "EvenW383168C02",
+      "EvenW383168C03"
+    ],
+    "sha256": "8f24cc2dbe66b59dbd301a2a9a0d3b43ab911ebff5b86f7d8e1b6702d190c83b",
+    "snapshot_result": "classifier replay pending",
+    "source": "src/EvenSharp383Large168.lean"
+  },
+  "source_archive_git": "275cf6169d767db238017a52a3068948313af2fc",
+  "fork_input_git": "0f524ffdc655f6c11ca34c17899daf7e43cf24df",
+  "verified_cell_inputs": {
+    "EvenW383168C00": {
+      "key": "ce6fdbf02bc839b518a69e60f96934baa4a2194a4e96d1abbc439b4899dda0dc",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "products": {
+        "EvenW383168C00.olean": "e8e711db6e68a9cfb2813039cf41de5bc733983be8002d5e4308108c53d89246"
+      },
+      "receipt": "classifier-worker",
+      "source": "6ab27ce0bb723e143af84ff855a6b4d1f9efb29840b43950bd31052e87ced2b7",
+      "worker_receipt": {
+        "launcher_sha256": "df25bbb58fcac98c0a77786d075d86831355936ea3411fac7020835fa6a6db30",
+        "pass_line": "PASS 59/148 EvenW383168C00 40.2s",
+        "source_manifest_sha256": "824c0ac080e6ae4bcbb4f7894a188e00b9a2c5d3d6bed062da754252f9568c76",
+        "worker": "parallel.py",
+        "worker_sha256": "beea6bd5b1cbd83776bdf2e311ec8e6cf85519992844f15f3a4732bf8d2c0bfa"
+      }
+    },
+    "EvenW383168C01": {
+      "key": "fc876315202f8642b2ba4627560f264f30e6475ac0f38796644c0a576a5b71ab",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "products": {
+        "EvenW383168C01.olean": "acfc987198f5914e81e14a58888fbe1999988dac2e011db7d072706ef2680a36"
+      },
+      "receipt": "classifier-worker",
+      "source": "d19d598c1f7407e393c937fb34a17a875b02ad4bea9779fd8679866091099a1f",
+      "worker_receipt": {
+        "launcher_sha256": "df25bbb58fcac98c0a77786d075d86831355936ea3411fac7020835fa6a6db30",
+        "pass_line": "PASS 55/148 EvenW383168C01 30.1s",
+        "source_manifest_sha256": "824c0ac080e6ae4bcbb4f7894a188e00b9a2c5d3d6bed062da754252f9568c76",
+        "worker": "parallel.py",
+        "worker_sha256": "beea6bd5b1cbd83776bdf2e311ec8e6cf85519992844f15f3a4732bf8d2c0bfa"
+      }
+    },
+    "EvenW383168C02": {
+      "key": "6d7fb693b315893751730da7b854ad3df1c12568911cc6ba717f18f8fdb94637",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "products": {
+        "EvenW383168C02.olean": "167495f8fb4c5b224f5113e423cc0e6f8c5ac9ad4e31f8624fe9aac5d29f5f6b"
+      },
+      "receipt": "classifier-worker",
+      "source": "08c2c4b4019229f6b2c8befc265dd801509e3d97dc9ba64e99d48b2877c885f0",
+      "worker_receipt": {
+        "launcher_sha256": "df25bbb58fcac98c0a77786d075d86831355936ea3411fac7020835fa6a6db30",
+        "pass_line": "PASS 49/148 EvenW383168C02 76.6s",
+        "source_manifest_sha256": "824c0ac080e6ae4bcbb4f7894a188e00b9a2c5d3d6bed062da754252f9568c76",
+        "worker": "parallel.py",
+        "worker_sha256": "beea6bd5b1cbd83776bdf2e311ec8e6cf85519992844f15f3a4732bf8d2c0bfa"
+      }
+    },
+    "EvenW383168C03": {
+      "key": "90f9c83dd109b48b5b1cedc819c98d3ebe4c9a54a68ec598051bc731099cf651",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "products": {
+        "EvenW383168C03.olean": "ae489650f0ccdc2279abbff0493d6b7fca3993b4809eddcc1575957ea3ff7424"
+      },
+      "receipt": "replay-stamp",
+      "source": "b53affcc2aca82e6122cd6485ddc21eeea4b0732e7c79abfbb67a433a3a35896"
+    }
+  },
+  "status": "Partial checkpoint as of 03:40:30 UTC. Pinned restore completed; source compilation began at 03:38:51.853 UTC. Lean is still processing the assembly, no completed module counted.",
+  "recovery": "Use high-even/sources.zip and the immutable cache snapshot 9db1ff25a2a4195f2cc529de4b2c5c698aaf0751d157dcdf578234f677dec079.json. Verify these hashes and restore the exact dependencies. Only after confirming no other worker is advancing Large168, invoke replay.py --target EvenSharp383Large168 --object-audit with matching Lean 4.33.1 and pinned Mathlib. Re-run uncompleted pending assembly from its original source."
+}
