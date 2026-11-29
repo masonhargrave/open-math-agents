@@ -1,0 +1,29 @@
+{
+  "run_id": "20261129T020228Z-high-even",
+  "stage": "reconcile the independently checked Fermat module with concurrent classifier progress",
+  "started_utc": "2026-11-29T02:08:34.566893+00:00",
+  "cwd": "/workspace/scratch/3f23a8e73ac5",
+  "argv": [
+    "python3",
+    ".oma/current-check/automation-resume/merge_to_fork.py",
+    "--branch",
+    "high-even",
+    "--incoming",
+    ".oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/cache",
+    "--source",
+    ".oma/current-check/high-even-support/HighEven383Resume.zip",
+    "--mathlib-root",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures",
+    "--lean",
+    "/workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean",
+    "--work",
+    ".oma/current-check/automation-resume/publish-live-297"
+  ],
+  "command": "python3 .oma/current-check/automation-resume/merge_to_fork.py --branch high-even --incoming .oma/current-check/automation-resume/pass-383-sbAkHN/proof/fork/high-even/cache --source .oma/current-check/high-even-support/HighEven383Resume.zip --mathlib-root /workspace/scratch/3f23a8e73ac5/.oma/resume/formal-conjectures --lean /workspace/scratch/3f23a8e73ac5/.oma/resume/lean-4.33.1-linux/bin/lean --work .oma/current-check/automation-resume/publish-live-297",
+  "completed_work": [
+    "Clean restore of 274 fork objects; ordinary Lean and target audit passed for Extend24G004; fork independently advanced to 297 verified objects"
+  ],
+  "recovery": "Read both verified indices and merge them with merge_to_fork.py, which preserves existing receipts and revalidates both stores. Do not restart the completed Lean proof.",
+  "timeout_seconds": 200,
+  "status": "started"
+}
