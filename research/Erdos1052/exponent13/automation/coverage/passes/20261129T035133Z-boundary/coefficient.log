@@ -1,0 +1,3 @@
+Incoming fixed coefficient: 2237301 Counter({3: 8, 11: 1, 31: 1})
+Stripped coefficient: 268724709 {3: 6, 11: 1, 23: 1, 31: 1, 47: 1} Ω=10
+Exact coefficient identity verified: parent·23·47 = 3²·child, (23+1)(47+1)=2^7·3².

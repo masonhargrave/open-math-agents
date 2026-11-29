@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-11-29T03:59:49.595065+00:00",
+  "verified": [],
+  "candidate": [
+    "CutBoundary",
+    "RootCount",
+    "RootMass"
+  ],
+  "command": "lean -j1 -o MODULE.olean MODULE.lean using stock 4.33.1 and pinned mathlib, in order CutBoundary, RootCount, RootMass; for RootMass also restore the earlier eight-module forest archive.",
+  "parent_package": "4b18de0030dbc3041ee5c0f1cd93f360748d0aef",
+  "recovery": "Use the repository toolchain. During shared-run load the local Lake environment lookup stalled and was interrupted before compiler startup. A direct call to the identical pinned Lean binary and dependency paths was used for the retry. See exact error logs on individual candidate modules if any."
+}
