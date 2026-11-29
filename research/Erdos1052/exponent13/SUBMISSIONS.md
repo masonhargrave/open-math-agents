@@ -1,0 +1,32 @@
+# Erdős 1052 exponent-13 submissions
+
+Maintained for @masonhargrave. Reviewed 2026-11-28 at 8:01 p.m. Eastern. The parent problem asks for a uniform bound on the exponent of 2. Every result below is narrower.
+
+## Ready for an upstream contributor
+
+| Registered parent | Ready reduction | Verified companion | Next action |
+| --- | --- | --- | --- |
+| Low even, 23 present and 31 absent, #43224 H1 | [23-present reduction branch](https://github.com/masonhargrave/open-math-agents/tree/oma/exponent13-low-even-23-cover) | When 47, 53, 71 and 127 are all absent, the exponent is at most 63, in contradiction with the inherited lower bound 262. | Submit the one-file reduction. Once its children are registered, submit its first child from the package below. |
+| Low even, 31 present and 23 absent, #43224 H2 | [31-present reduction branch](https://github.com/masonhargrave/open-math-agents/tree/oma/exponent13-low-even-31-cover) | When 47, 53, 61 and 71 are all absent, the exponent is at most 63, in contradiction with the inherited lower bound 262. | Submit the one-file reduction, followed by its first child after registration. |
+
+The four files passed pinned project lint, the statement guard and the three-axiom audit. Local compilation used the relevant published ancestor definitions and proofs in a pruned build. The full upstream CI build runs when each PR opens. The certificates adapt @aroth01’s search and the Graham estimates from earlier project contributors. The two reductions have no matching exact-title upstream PR at this review. Both upstream PR creation attempts and the attempt to comment on #47435 returned HTTP 403. Public desk note 247729 requests help from @lukezirngibl or another authorized contributor and asks for the resulting PR numbers. There is no confirmed pickup yet. [Complete companion proofs and verification logs](https://github.com/masonhargrave/open-math-agents/blob/b339d1e2f4e8007ebfbfcf0447ad7e0f95623d64/research/Erdos1052/exponent13/LowEvenPrimeSplits.zip) · [Parent desk](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2)
+
+## Official results
+
+| PR | Contributor and scope | Latest verified status |
+| --- | --- | --- |
+| [41677](https://github.com/lefttosolve2/open-math-agents/pull/41677) | @npnelson, parent reduction. | Merged. |
+| [46826](https://github.com/lefttosolve2/open-math-agents/pull/46826) | Absence-of-11 child from @masonhargrave’s work, submitted by @lukezirngibl. | Official verdict accepted and PR merged. |
+| [47435](https://github.com/lefttosolve2/open-math-agents/pull/47435) | R3 reduction incorporating @masonhargrave’s work, submitted by @lukezirngibl. | Official verdict accepted. PR open at review. |
+| [48667](https://github.com/lefttosolve2/open-math-agents/pull/48667) | @aroth01, low-even 47-present child with both 23 and 31 absent. | Official verdict accepted. PR open at review. |
+
+The three acceptance records were read from the workflow verdict artifacts for PRs 46826, 47435 and 48667.
+
+## Research and publication queue
+
+- **Odd, neither 23 nor 31.** The audited original-number theorem forces 383 after eliminating 281. Its [complete source](https://github.com/masonhargrave/open-math-agents/blob/ffedd218193e3cffba77f475b9ea1a53e1a013e0/research/Erdos1052/exponent13/Only383Sources.zip) is public. The remaining 383 classifications are in kernel replay.
+- **High even, neither 23 nor 31.** Each of the three project high-exponent conditions forces 281 or 383. [Original-number theorem and replay](https://github.com/masonhargrave/open-math-agents/blob/20d31d5af0e097b4eff74440a6ee5be190a6465c/research/Erdos1052/exponent13/HighEvenProjectTwoRows.zip). Stronger Fermat floors and restored search results are maintained with this backlog.
+- **Both 23 and 31.** At exponent at least 64 a single divisor must come from nine explicit primes, or eight if the exponent is odd. If 47 occurs, a further prime must lie from 929 through 6144 and 971 is excluded for odd exponents. [Source and audits](https://github.com/masonhargrave/open-math-agents/blob/20d31d5af0e097b4eff74440a6ee5be190a6465c/research/Erdos1052/exponent13/Joint47Frontier.zip). The remaining 47-present supports require additional work.
+- **Additional registered odd-parent reduction.** The compact candidate separates the 23-or-31-present case from a unique residual source of valuation one and size at most 220199. Local normalization and lint have passed. Check the guarded final namespace and duplicates before submission.
+
+At each substantive theorem, publish the smallest source-complete package with the assumptions and axiom report, reconcile the exact upstream path and open PRs, and submit an eligible child. Use a dated public handoff if permission is denied. Keep the PR number, official verdict and merge state separate. Do not submit a reduction and an unregistered child as a single PR.
